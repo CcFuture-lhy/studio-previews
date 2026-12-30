@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111318'/><text x='16' y='21' text-anchor='middle' font-size='13' font-weight='700' fill='%23FFFFFF' font-family='Georgia'>NB</text><rect x='6' y='25' width='20' height='2.5' fill='%23B01E32'/></svg>" />
+  <title>Nguyen | Ballato | Virginia Corporate &amp; Government Collections &amp; Commercial Litigation</title>
+  <meta name="description" content="Nguyen | Ballato — One of Virginia's largest corporate and government collections, commercial litigation, insurance subrogation, and creditors' rights law firms. Offices in Richmond &amp; Chesapeake, VA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --obsidian: #111318;
+      --charcoal: #1B1F27;
+      --crimson: #9E1B2D;
+      --crimson-dark: #7E1423;
+      --crimson-soft: #FBECEF;
+      --bg: #F6F6F8;
+      --paper: #FFFFFF;
+      --ink: #14171F;
+      --muted: #505764;
+      --border: #DCDFE6;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--crimson); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Top Bar */
+    .top-bar { background: var(--obsidian); color: #D4D8E1; font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .top-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .top-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .top-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .top-links a:hover { color: #F497A4; }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .nb-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background: var(--obsidian);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      border-bottom: 3px solid var(--crimson);
+      flex-shrink: 0;
+    }
+    .brand-name { font-family: 'Fraunces', Georgia, serif; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #2C323E;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .nav a:hover { color: var(--crimson); }
+    .nav a.btn { color: #FFFFFF; }
+    .nav a.btn:hover { color: #FFFFFF; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-crimson { background: var(--crimson); color: #FFFFFF; }
+    .btn-crimson:hover { background: var(--crimson-dark); }
+    .btn-dark { background: var(--obsidian); color: #FFFFFF; }
+    .btn-dark:hover { background: var(--charcoal); }
+    .btn-ghost { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); color: #FFFFFF; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.16); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0D0F14 0%, #191D26 65%, #2D151C 100%);
+      color: #FFFFFF;
+      padding: 64px 0 74px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #F7B4BE;
+      background: rgba(158, 27, 45, 0.25);
+      border: 1px solid rgba(244, 151, 164, 0.35);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(32px, 4.4vw, 52px);
+      line-height: 1.08;
+      margin: 0 0 18px;
+      letter-spacing: -0.02em;
+    }
+    .hero-lead { font-size: 16.5px; color: #D4D9E3; max-width: 56ch; margin: 0 0 28px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+    .office-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .off-city { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: #F497A4; font-weight: 700; }
+    .off-addr { font-size: 14px; color: #E4E8F0; margin-top: 3px; }
+
+    /* Interactive Matter Intake Widget */
+    .intake-card {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 26px;
+      border-top: 4px solid var(--crimson);
+      box-shadow: 0 22px 54px rgba(0,0,0,0.34);
+    }
+    .intake-card h2 { font-family: 'Fraunces', Georgia, serif; font-size: 22px; margin: 0 0 4px; }
+    .intake-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .off-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .off-btn {
+      min-height: 44px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .off-btn.active { background: var(--obsidian); color: #FFFFFF; border-color: var(--obsidian); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #262C36; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #C8CDD6;
+      border-radius: 6px;
+      font-size: 15px;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 64px; resize: vertical; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .confirm-box {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 8px;
+      background: var(--crimson-soft);
+      border: 1px solid #E5A9B2;
+      font-size: 14px;
+      color: #54101B;
+    }
+    .confirm-box.show { display: block; }
+    .confirm-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .sec-tag { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--crimson); margin-bottom: 8px; }
+    .sec-title { font-family: 'Fraunces', Georgia, serif; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; margin: 0 0 12px; }
+    .sec-lead { color: var(--muted); max-width: 66ch; margin: 0 0 34px; font-size: 15.5px; }
+
+    .svc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .svc-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+      border-top: 3px solid var(--obsidian);
+    }
+    .svc-card h3 { font-size: 16.5px; margin: 0 0 8px; color: var(--obsidian); line-height: 1.3; }
+    .svc-card p { font-size: 13.5px; color: var(--muted); margin: 0; }
+
+    /* Attorneys & Portals */
+    .white-band { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .attorney-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .atty-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .atty-name { font-family: 'Fraunces', Georgia, serif; font-size: 17px; font-weight: 700; margin: 0 0 4px; color: var(--obsidian); }
+    .atty-cred { font-size: 13px; color: var(--crimson); font-weight: 600; margin-bottom: 8px; }
+    .atty-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 13.5px; font-weight: 600; color: var(--obsidian); }
+    .atty-link:hover { color: var(--crimson); }
+
+    .portal-bar {
+      background: var(--obsidian);
+      color: #FFFFFF;
+      border-radius: 10px;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .portal-bar h3 { font-family: 'Fraunces', serif; font-size: 23px; margin: 0 0 4px; }
+    .portal-bar p { margin: 0; color: #C9CFD9; font-size: 14.5px; }
+    .portal-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    /* Footer */
+    footer { background: var(--obsidian); color: #CBD1DC; padding: 52px 0 34px; }
+    .f-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    footer h3 { font-family: 'Fraunces', serif; color: #FFFFFF; font-size: 17px; margin: 0 0 10px; }
+    footer p { margin: 0 0 8px; font-size: 14px; color: #B5BCC9; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; font-weight: 600; }
+    footer a:hover { color: #F497A4; }
+    .f-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #8D95A5;
+    }
+
+    @media (max-width: 1024px) {
+      .svc-grid, .attorney-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 960px) {
+      .hero-grid, .f-grid { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 48px; }
+      .svc-grid, .attorney-grid, .office-strip, .row2 { grid-template-columns: 1fr; }
+      .intake-card { padding: 20px; }
+      .hero-ctas .btn, .portal-btns .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <span>Commonwealth of Virginia &middot; Richmond &amp; Chesapeake Offices</span>
+      <div class="top-links">
+        <a href="tel:+18047887171">Phone: (804) 788-7171</a>
+        <a href="mailto:info@nblawplc.com">info@nblawplc.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="nb-mark" aria-hidden="true">NB</div>
+        <div>
+          <div class="brand-name">Nguyen | Ballato</div>
+          <div class="brand-sub">Corporate &amp; Government Collections &middot; Commercial Litigation</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Client Services</a>
+        <a href="#attorneys">Attorneys</a>
+        <a href="#portals">Client Portals</a>
+        <a href="#consult" class="btn btn-crimson">Request Counsel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="tag">Powered by Service &middot; Driven by Results</div>
+          <h1>Virginia Corporate &amp; Government Collections and Commercial Litigation.</h1>
+          <p class="hero-lead">
+            Founded in July 2020 through the merger of The Nguyen Law Firm, PLC (est. 2014) and The Ballato Law Firm, P.C. (est. 2010), Nguyen | Ballato is one of the largest corporate and government collections law firms in the Commonwealth of Virginia.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-crimson" href="tel:+18047887171">Call (804) 788-7171</a>
+            <a class="btn btn-ghost" href="#portals">Online Payments &amp; Client Login</a>
+          </div>
+          <div class="office-strip">
+            <div>
+              <div class="off-city">Richmond Office</div>
+              <div class="off-addr">409 E. Main St., Suite 301, Richmond, VA 23219</div>
+            </div>
+            <div>
+              <div class="off-city">Chesapeake Office</div>
+              <div class="off-addr">1403 Greenbrier Pkwy, Suite 501, Chesapeake, VA 23320</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="intake-card" id="consult" aria-label="Corporate and government legal intake">
+          <h2>Connect With Our Legal Team</h2>
+          <p class="intake-sub">Route your corporate, governmental, subrogation, or commercial litigation inquiry directly to our attorneys.</p>
+          <div class="off-tabs" role="group" aria-label="Preferred office">
+            <button type="button" class="off-btn active" data-office="Richmond Office">Richmond, VA</button>
+            <button type="button" class="off-btn" data-office="Chesapeake Office">Chesapeake, VA</button>
+          </div>
+          <form id="nbForm">
+            <div class="field">
+              <label for="nbService">Practice Area</label>
+              <select id="nbService">
+                <option>Insurance Subrogation and Recovery</option>
+                <option>Commercial Litigation</option>
+                <option>Creditor's Rights and Bankruptcy</option>
+                <option>Alternative Business Financing Litigation</option>
+                <option>Business and Corporate Services</option>
+                <option>Financial Services</option>
+                <option>Governmental Collections</option>
+                <option>Landlord / Tenant</option>
+              </select>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="nbName">Full Name *</label>
+                <input id="nbName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="nbOrg">Organization / Agency</label>
+                <input id="nbOrg" type="text" placeholder="Company or government unit" />
+              </div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="nbPhone">Phone Number *</label>
+                <input id="nbPhone" type="tel" required placeholder="(804) 555-0140" />
+              </div>
+              <div class="field">
+                <label for="nbEmail">Work Email *</label>
+                <input id="nbEmail" type="email" required placeholder="you@organization.com" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="nbNotes">Matter Summary (Optional)</label>
+              <textarea id="nbNotes" placeholder="Describe your recovery volume, litigation scope, or question..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-crimson" style="width:100%;">Prepare Matter Inquiry</button>
+          </form>
+          <div class="confirm-box" id="nbConfirm" role="status" aria-live="polite">
+            <strong id="nbTitle">Inquiry Prepared</strong>
+            <p id="nbSummary" style="margin:6px 0 0;"></p>
+            <div class="confirm-actions">
+              <a id="nbMailto" class="btn btn-crimson" href="mailto:info@nblawplc.com">Send to info@nblawplc.com</a>
+              <a class="btn btn-dark" href="tel:+18047887171">Call (804) 788-7171</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-tag">Client Services</div>
+        <h2 class="sec-title">Eight Focused Commercial &amp; Recovery Practice Areas</h2>
+        <p class="sec-lead">Delivering disciplined legal execution for corporate, institutional, financial, and governmental clients across Virginia.</p>
+        <div class="svc-grid">
+          <article class="svc-card"><h3>Insurance Subrogation &amp; Recovery</h3><p>Structured recovery representation for insurance carriers and claims teams across Virginia.</p></article>
+          <article class="svc-card"><h3>Commercial Litigation</h3><p>Focused courtroom advocacy and dispute resolution for corporate and institutional clients.</p></article>
+          <article class="svc-card"><h3>Creditor&rsquo;s Rights &amp; Bankruptcy</h3><p>Protecting secured and unsecured creditors through commercial recovery and bankruptcy proceedings.</p></article>
+          <article class="svc-card"><h3>Alternative Business Financing Litigation</h3><p>Specialized enforcement and commercial dispute representation for alternative finance providers.</p></article>
+          <article class="svc-card"><h3>Business &amp; Corporate Services</h3><p>Practical corporate legal guidance supporting Virginia businesses and executive teams.</p></article>
+          <article class="svc-card"><h3>Financial Services</h3><p>Compliant collections and litigation support tailored to financial institutions and lenders.</p></article>
+          <article class="svc-card"><h3>Governmental Collections</h3><p>Dedicated municipal and state-level revenue recovery services across the Commonwealth.</p></article>
+          <article class="svc-card"><h3>Landlord / Tenant</h3><p>Commercial and property-owner representation for lease enforcement and possession matters.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="white-band" id="attorneys">
+      <div class="container">
+        <div class="sec-tag">Attorney Roster</div>
+        <h2 class="sec-title">Experienced Virginia Counsel</h2>
+        <p class="sec-lead">At our core, we believe providing clients with the utmost in service leads to the strongest results.</p>
+        <div class="attorney-grid">
+          <article class="atty-card">
+            <h3 class="atty-name">Nhon Nguyen</h3>
+            <div class="atty-cred">Esq., MBA</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">Michael Ballato</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">James W. Curry</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">Justin T. Geyer</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">Elizabeth Godwin-Jones</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">Glenn Ayers</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+          <article class="atty-card">
+            <h3 class="atty-name">Virginia L. Augello</h3>
+            <div class="atty-cred">Esq.</div>
+            <a class="atty-link" href="#consult">Request Consultation &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portals">
+      <div class="container">
+        <div class="portal-bar">
+          <div>
+            <h3>Existing Clients, Online Payments &amp; Account Requests</h3>
+            <p>Access existing portals directly on nblawplc.com or reach our Richmond &amp; Chesapeake offices by phone.</p>
+          </div>
+          <div class="portal-btns">
+            <a class="btn btn-crimson" href="https://nblawplc.com/" target="_blank" rel="noopener">Online Payments</a>
+            <a class="btn btn-ghost" href="https://nblawplc.com/" target="_blank" rel="noopener">Client Login</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="f-grid">
+        <div>
+          <h3>Nguyen | Ballato</h3>
+          <p>Formed July 2020 by the merger of The Nguyen Law Firm, PLC (est. 2014) and The Ballato Law Firm, P.C. (est. 2010).</p>
+          <p>Fax: (804) 788-7676</p>
+        </div>
+        <div>
+          <h3>Virginia Offices</h3>
+          <p><strong>Richmond:</strong> 409 E. Main St., Suite 301, Richmond, VA 23219</p>
+          <p><strong>Chesapeake:</strong> 1403 Greenbrier Parkway, Suite 501, Chesapeake, VA 23320</p>
+        </div>
+        <div>
+          <h3>Direct Contact</h3>
+          <p><a href="tel:+18047887171">Phone: (804) 788-7171</a></p>
+          <p><a href="mailto:info@nblawplc.com">Email: info@nblawplc.com</a></p>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span>&copy; 2026 Nguyen | Ballato. All rights reserved.</span>
+        <span>Redesign preview built from verified public information on nblawplc.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let office = 'Richmond Office';
+      document.querySelectorAll('.off-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.off-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          office = btn.dataset.office;
+        });
+      });
+
+      document.getElementById('nbForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('nbName').value.trim();
+        const org = document.getElementById('nbOrg').value.trim() || 'Direct Client';
+        const phone = document.getElementById('nbPhone').value.trim();
+        const email = document.getElementById('nbEmail').value.trim();
+        const service = document.getElementById('nbService').value;
+        const notes = document.getElementById('nbNotes').value.trim() || 'None provided';
+        const ref = 'NB-' + Math.floor(1000 + Math.random() * 9000);
+
+        const subject = encodeURIComponent(`[${office}] ${service} Inquiry - ${name} (${ref})`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nPreferred Office: ${office}\nPractice Area: ${service}\nName: ${name}\nOrganization: ${org}\nPhone: ${phone}\nEmail: ${email}\nSummary: ${notes}`
+        );
+
+        document.getElementById('nbTitle').textContent = `Matter Inquiry ${ref} Ready (${office})`;
+        document.getElementById('nbSummary').textContent =
+          `${name} (${org}) · ${service}. Click below to send directly to info@nblawplc.com.`;
+        document.getElementById('nbMailto').href = `mailto:info@nblawplc.com?subject=${subject}&body=${body}`;
+        document.getElementById('nbConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23161A1E'/><path d='M18 4L8 18h7l-1 10 10-14h-7l1-10z' fill='%23E59A24'/></svg>" />
+  <title>Nicholas Electric Company, Inc. | Registered Electricians in Pittsburgh &amp; Monroeville, PA Since 1978</title>
+  <meta name="description" content="Licensed &amp; insured Pittsburgh electrical contractors since 1978. Knob &amp; tube rewiring, breaker box upgrades with free surge protection, EV chargers, and 24/7 emergency service." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --paper: #FFFFFF;
+      --ink: #161A1E;
+      --slate: #222830;
+      --muted: #525B66;
+      --border: #DDDAD2;
+      --amber: #B96C0B;
+      --amber-bright: #E59A24;
+      --amber-soft: #FDF4E6;
+      --blue: #164C7E;
+      --blue-dark: #103A61;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Top Dispatch Bar */
+    .top-bar {
+      background: var(--ink);
+      color: #E7EBF0;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+    .top-badges { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: #C7D0DA; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #36C275; display: inline-block; margin-right: 6px; }
+    .top-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .top-actions a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+    .top-actions a:hover { color: var(--amber-bright); }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248, 247, 244, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 74px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      background: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: #353D47;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .nav a:hover { color: var(--blue); }
+    .nav a.btn { color: #FFFFFF; }
+    .nav a.btn:hover { color: #FFFFFF; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 6px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .btn-primary { background: var(--blue); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-amber { background: var(--amber); color: #FFFFFF; }
+    .btn-amber:hover { background: #9C5A08; }
+    .btn-outline-light { background: transparent; border-color: rgba(255,255,255,0.35); color: #FFFFFF; }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.12); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #12171D 0%, #1C2733 65%, #16324F 100%);
+      color: #FFFFFF;
+      padding: 64px 0 72px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #F4C373;
+      background: rgba(229, 154, 36, 0.14);
+      border: 1px solid rgba(229, 154, 36, 0.35);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(32px, 4.4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 18px;
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: #D2DBE4;
+      max-width: 56ch;
+      margin: 0 0 28px;
+    }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .fact-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .fact-lbl { font-size: 13px; color: #B9C4CF; }
+
+    /* Interactive Dispatch Card */
+    .dispatch-card {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 26px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .dispatch-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 21px;
+      margin: 0 0 4px;
+    }
+    .dispatch-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 18px; }
+    .mode-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .mode-btn {
+      min-height: 44px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mode-btn.active {
+      background: var(--blue);
+      color: #FFFFFF;
+      border-color: var(--blue);
+    }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #2C343D; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #C9CDD3;
+      border-radius: 6px;
+      font-size: 15px;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 70px; resize: vertical; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .pref-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pref-chip {
+      flex: 1;
+      min-width: 84px;
+      min-height: 44px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #FFFFFF;
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pref-chip.active {
+      background: var(--amber-soft);
+      border-color: var(--amber);
+      color: #7D4604;
+    }
+    .confirm-box {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 8px;
+      background: #ECF7F0;
+      border: 1px solid #9AD3B2;
+      font-size: 14px;
+      color: #134A2B;
+    }
+    .confirm-box.show { display: block; }
+    .confirm-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+    /* Offer Banner */
+    .offer-strip {
+      background: var(--amber-soft);
+      border-bottom: 1px solid #EBD3AE;
+      padding: 16px 0;
+    }
+    .offer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .offer-text { font-size: 15px; font-weight: 600; color: #5C3504; }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .sec-eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+    .sec-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .sec-lead { color: var(--muted); max-width: 64ch; margin: 0 0 36px; font-size: 16px; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 19px;
+      margin: 0;
+    }
+    .card p { font-size: 14.5px; color: var(--muted); margin: 0; }
+
+    /* Why Electric-Only + Team */
+    .split-section { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
+    .pillars { display: grid; gap: 16px; }
+    .pillar {
+      padding: 18px 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+    }
+    .pillar h3 { font-family: 'Space Grotesk', sans-serif; font-size: 17px; margin: 0 0 6px; }
+    .pillar p { margin: 0; font-size: 14.5px; color: var(--muted); }
+
+    .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .leader-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 26px;
+    }
+    .leader-role { font-size: 13px; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 0.04em; }
+    .leader-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 6px 0 10px; }
+    .leader-card p { font-size: 14.5px; color: var(--muted); margin: 0; }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #D2DBE4;
+      padding: 52px 0 36px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    footer h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      color: #FFFFFF;
+      font-size: 17px;
+      margin: 0 0 12px;
+    }
+    footer p, footer li { font-size: 14px; color: #B9C4CF; margin: 0 0 8px; }
+    footer ul { list-style: none; padding: 0; margin: 0; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: var(--amber-bright); }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 22px;
+      font-size: 13px;
+      color: #9AA7B5;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .two-col, .team-grid, .footer-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 48px; }
+      .services-grid, .hero-facts, .field-row { grid-template-columns: 1fr; }
+      .dispatch-card { padding: 20px; }
+      .hero-ctas .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-badges">
+        <span><span class="dot"></span>24/7 Emergency Electrical Service Available</span>
+        <span>Licensed &amp; Insured Since 1978 &middot; Pittsburgh, PA 15104</span>
+      </div>
+      <div class="top-actions">
+        <a href="tel:+14122718001">Call (412) 271-8001</a>
+        <a href="mailto:jbird@nicholaselectric.com">jbird@nicholaselectric.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="#E59A24"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Nicholas Electric Co., Inc.</div>
+          <div class="brand-sub">Registered Electrical Contractors &middot; Est. 1978</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#electric-only">Why Us</a>
+        <a href="#leadership">Our Team</a>
+        <a href="#estimate" class="btn btn-primary">Free Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Pittsburgh &amp; Allegheny County &middot; Monroeville, PA</div>
+          <h1>Old-Home Rewiring &amp; Registered Electrical Service You Can Trust.</h1>
+          <p class="hero-lead">
+            Serving southwestern Pennsylvania families and businesses since 1978. We specialize strictly in electrical work—no HVAC, no plumbing, no basement waterproofing—just licensed electricians, upfront pricing, and same-business-day responses.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-amber" href="tel:+14122718001">Call (412) 271-8001</a>
+            <a class="btn btn-outline-light" href="#services">Explore Electrical Services</a>
+          </div>
+          <div class="hero-facts">
+            <div>
+              <div class="fact-val">Since 1978</div>
+              <div class="fact-lbl">Licensed &amp; insured in PA</div>
+            </div>
+            <div>
+              <div class="fact-val">100% Electric</div>
+              <div class="fact-lbl">Dedicated registered electricians</div>
+            </div>
+            <div>
+              <div class="fact-val">Upfront Pricing</div>
+              <div class="fact-lbl">No hidden fees; free estimates</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="dispatch-card" id="estimate" aria-label="Request electrical estimate or emergency dispatch">
+          <h2>Request a Free Estimate</h2>
+          <p class="dispatch-sub">We respond the same business day. For urgent tripping or hot breakers, call (412) 271-8001 immediately.</p>
+          <div class="mode-row" role="group" aria-label="Urgency selection">
+            <button type="button" class="mode-btn active" data-mode="Scheduled Estimate">Free Estimate</button>
+            <button type="button" class="mode-btn" data-mode="24/7 Electrical Emergency">24/7 Emergency</button>
+          </div>
+          <form id="neForm">
+            <div class="field">
+              <label for="neService">Service Needed</label>
+              <select id="neService">
+                <option>Breaker Box / Service Panel Upgrade (Includes Free $195 Surge Protection)</option>
+                <option>Knob &amp; Tube / Older Home Rewiring</option>
+                <option>Electrical Troubleshooting / Service Call</option>
+                <option>EV Charging Station Installation</option>
+                <option>Indoor &amp; Architectural Lighting</option>
+                <option>Entertainment / Media Room Wiring</option>
+                <option>Commercial Electrical Service</option>
+              </select>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="neName">Your Name *</label>
+                <input id="neName" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="nePhone">Phone Number *</label>
+                <input id="nePhone" type="tel" required placeholder="(412) 555-0190" />
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="neEmail">Email Address *</label>
+                <input id="neEmail" type="email" required placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="neTown">Neighborhood / City</label>
+                <input id="neTown" type="text" placeholder="Pittsburgh, Monroeville..." />
+              </div>
+            </div>
+            <div class="field">
+              <label>Best Way to Reach You</label>
+              <div class="pref-row" role="group" aria-label="Contact preference">
+                <button type="button" class="pref-chip active" data-pref="Phone">Phone</button>
+                <button type="button" class="pref-chip" data-pref="Text">Text</button>
+                <button type="button" class="pref-chip" data-pref="Email">Email</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="neNotes">Project Details (Optional)</label>
+              <textarea id="neNotes" placeholder="Tell us about your panel, older wiring, or electrical issue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Prepare Dispatch Request</button>
+          </form>
+          <div class="confirm-box" id="neConfirm" role="status" aria-live="polite">
+            <strong id="neConfirmTitle">Request Ready to Send</strong>
+            <p id="neConfirmSummary" style="margin:6px 0 0;"></p>
+            <div class="confirm-actions">
+              <a id="neMailto" class="btn btn-primary" href="mailto:jbird@nicholaselectric.com">Send to Nicholas Electric</a>
+              <a class="btn btn-amber" href="tel:+14122718001">Call (412) 271-8001</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="offer-strip">
+      <div class="container offer-inner">
+        <div class="offer-text">Residential Breaker Box Upgrade Special: Free Surge Protection ($195 value) included with every new residential breaker box upgrade or installation.</div>
+        <a class="btn btn-amber" href="#estimate">Claim on Your Estimate</a>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-eyebrow">What We Do</div>
+        <h2 class="sec-title">Dedicated Residential &amp; Commercial Electrical Services</h2>
+        <p class="sec-lead">No job is too small. Our registered electricians handle everything from troubleshooting a tripped circuit to complete historic Pittsburgh home rewiring.</p>
+        <div class="services-grid">
+          <article class="card">
+            <div class="card-tag">Older Homes Specialty</div>
+            <h3>Knob &amp; Tube Rewiring</h3>
+            <p>Safe, code-compliant rewiring for Pittsburgh&rsquo;s older and historic homes, including mortgage and insurance electrical compliance upgrades.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Free $195 Surge Protection</div>
+            <h3>Breaker Boxes &amp; Panel Upgrades</h3>
+            <p>Repair, replacement, and capacity upgrades for residential and commercial breaker boxes, plus 240-volt circuits for modern appliances, ranges, and dryers.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Modern Power</div>
+            <h3>EV Charging Stations</h3>
+            <p>Dedicated home and workplace EV charger installations properly sized to your service panel and local Allegheny County electrical codes.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">24/7 Availability</div>
+            <h3>Emergency &amp; Troubleshooting</h3>
+            <p>Fast diagnosis for frequently tripping breakers, burning smells, hot panels, and power faults—backed by 24/7 emergency availability.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Interior &amp; Exterior</div>
+            <h3>Indoor &amp; Architectural Lighting</h3>
+            <p>Energy-efficient lighting upgrades, fixture installations, entertainment and media room wiring, and commercial facility lighting maintenance.</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Pittsburgh &amp; Monroeville</div>
+            <h3>Commercial &amp; Data Wiring</h3>
+            <p>Preventative maintenance, commercial service upgrades, and modern communication/data wiring for local businesses across southwestern Pennsylvania.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-section" id="electric-only">
+      <div class="container two-col">
+        <div>
+          <div class="sec-eyebrow">Who We Are</div>
+          <h2 class="sec-title">We Specialize Only in Electric.</h2>
+          <p class="sec-lead" style="margin-bottom:18px;">
+            Unlike multi-trade companies that split attention across furnaces, plumbing, and basement waterproofing, Nicholas Electric Company, Inc. focuses strictly on what we know best: safe, prompt, reliable electrical work.
+          </p>
+          <p style="color:var(--muted); margin:0 0 24px;">
+            Family-oriented and locally owned in Pittsburgh since 1978, we are proud of our multi-decade record with no complaints in more than 35 years of business. Before spending money needlessly, talk directly with one of our registered electricians.
+          </p>
+          <a class="btn btn-primary" href="tel:+14122718001">Speak With an Electrician: (412) 271-8001</a>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <h3>Upfront Pricing—Zero Surprises</h3>
+            <p>Clear written estimates before work starts, with no hidden fees or unapproved costs.</p>
+          </div>
+          <div class="pillar">
+            <h3>Safety, Satisfaction, Affordability</h3>
+            <p>Every panel upgrade, rewire, and troubleshooting call follows strict electrical safety protocols and local building codes.</p>
+          </div>
+          <div class="pillar">
+            <h3>Same-Business-Day Response</h3>
+            <p>Standard hours Mon&ndash;Fri, 7:00 AM &ndash; 4:00 PM, plus 24/7 emergency electrical availability when urgent hazards arise.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <div class="container">
+        <div class="sec-eyebrow">Our Leadership</div>
+        <h2 class="sec-title">Experienced Pittsburgh Electricians Leading Every Job</h2>
+        <p class="sec-lead">Our team members have been part of the Nicholas Electric family for decades.</p>
+        <div class="team-grid">
+          <article class="leader-card">
+            <div class="leader-role">President / Project Coordinator</div>
+            <h3>John E. G. Bird</h3>
+            <p>
+              Taylor Allderdice graduate (1995) and Associate Degree in Electrical Technology from Dean Technical Institute (1996). Trained alongside his father, the late John G. Bird Jr., in Greenfield and surrounding neighborhoods before joining Nicholas Electric in 1998.
+            </p>
+          </article>
+          <article class="leader-card">
+            <div class="leader-role">Vice President &amp; Technical Adviser</div>
+            <h3>James R. Chusko Jr.</h3>
+            <p>
+              Woodland Hills High School graduate (Churchill) with an Associate&rsquo;s Degree from Forbes Road Technical School. Joined the Nicholas Electric family in 1999 and leads modern communication/data wiring and commercial electrical projects.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Nicholas Electric Company, Inc.</h3>
+          <p>Registered Electrical Contractors serving Pittsburgh, Monroeville, and Allegheny County, Pennsylvania since 1978.</p>
+          <p>Pittsburgh, PA 15104</p>
+        </div>
+        <div>
+          <h3>Direct Dispatch</h3>
+          <ul>
+            <li><a href="tel:+14122718001">Phone: (412) 271-8001</a></li>
+            <li><a href="mailto:jbird@nicholaselectric.com">Email: jbird@nicholaselectric.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Operating Hours</h3>
+          <p>Monday &ndash; Friday: 7:00 AM &ndash; 4:00 PM</p>
+          <p>Saturday &ndash; Sunday: Closed (24/7 Emergency Services Available)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nicholas Electric Company, Inc. All rights reserved.</span>
+        <span>Redesign preview built from verified public information on nicholaselectric.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let mode = 'Scheduled Estimate';
+      let contactPref = 'Phone';
+
+      document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          mode = btn.dataset.mode;
+        });
+      });
+
+      document.querySelectorAll('.pref-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          document.querySelectorAll('.pref-chip').forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          contactPref = chip.dataset.pref;
+        });
+      });
+
+      document.getElementById('neForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('neName').value.trim();
+        const phone = document.getElementById('nePhone').value.trim();
+        const email = document.getElementById('neEmail').value.trim();
+        const town = document.getElementById('neTown').value.trim() || 'Greater Pittsburgh';
+        const service = document.getElementById('neService').value;
+        const notes = document.getElementById('neNotes').value.trim() || 'None provided';
+        const ref = 'NE-' + Math.floor(1000 + Math.random() * 9000);
+
+        const subject = encodeURIComponent(`[${mode}] ${service} - ${name} (${ref})`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nRequest Type: ${mode}\nService: ${service}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${town}\nPreferred Contact: ${contactPref}\nDetails: ${notes}`
+        );
+
+        document.getElementById('neConfirmTitle').textContent = `Request ${ref} Ready (${mode})`;
+        document.getElementById('neConfirmSummary').textContent =
+          `${name} · ${service} (${town}) · Preferred contact: ${contactPref}. Click below to send directly to jbird@nicholaselectric.com.`;
+        document.getElementById('neMailto').href = `mailto:jbird@nicholaselectric.com?subject=${subject}&body=${body}`;
+        document.getElementById('neConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

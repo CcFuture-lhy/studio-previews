@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2311575B'/><path d='M9 17c2.5 5 11.5 5 14 0' stroke='%23F3C6BA' stroke-width='2.6' stroke-linecap='round' fill='none'/><circle cx='12' cy='12' r='1.6' fill='%23FFFFFF'/><circle cx='20' cy='12' r='1.6' fill='%23FFFFFF'/></svg>" />
+  <title>Spring Smiles Dental | Bilingual Family, Cosmetic &amp; Restorative Dentistry in Melbourne CBD</title>
+  <meta name="description" content="General, family, cosmetic, and restorative dentistry at 68 Lonsdale Street, Melbourne VIC 3000 (Inside Melbourne City Medical Centre). Attentive bilingual care. Call 03 9639 9600." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #11575B;
+      --teal-deep: #0B3E41;
+      --teal-soft: #E9F3F3;
+      --coral: #B85A40;
+      --coral-dark: #9A4831;
+      --blush: #F7EAE6;
+      --sand: #FAF8F4;
+      --paper: #FFFFFF;
+      --ink: #162324;
+      --muted: #4E5E60;
+      --border: #E0DDD6;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--sand);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Top Clinic Strip */
+    .clinic-bar { background: var(--teal-deep); color: #D7EAEA; font-size: 13px; }
+    .clinic-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .clinic-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .clinic-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .clinic-links a:hover { color: #F5C2B4; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 244, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--teal-deep);
+    }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 24px; }
+    .nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: #2B3B3C;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .nav a:hover { color: var(--teal); }
+    .nav a.btn { color: #FFFFFF; }
+    .nav a.btn:hover { color: #FFFFFF; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-teal { background: var(--teal); color: #FFFFFF; }
+    .btn-teal:hover { background: var(--teal-deep); }
+    .btn-coral { background: var(--coral); color: #FFFFFF; }
+    .btn-coral:hover { background: var(--coral-dark); }
+    .btn-ghost-light { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.35); color: #FFFFFF; }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.16); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0B3E41 0%, #11575B 62%, #176A6E 100%);
+      color: #FFFFFF;
+      padding: 64px 0 74px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #FCE2DA;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(36px, 4.8vw, 58px);
+      font-weight: 700;
+      line-height: 1.04;
+      margin: 0 0 18px;
+    }
+    .hero-lead { font-size: 16.5px; color: #DCEFEF; max-width: 54ch; margin: 0 0 28px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+    .clinic-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.16);
+    }
+    .meta-title { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #B4D7D8; }
+    .meta-val { font-size: 15px; font-weight: 600; color: #FFFFFF; margin-top: 3px; }
+
+    /* Appointment Widget */
+    .booking-card {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 22px 54px rgba(7, 36, 38, 0.3);
+    }
+    .booking-card h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px;
+      line-height: 1.1;
+      margin: 0 0 4px;
+      color: var(--teal-deep);
+    }
+    .booking-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .toggle-btn {
+      min-height: 44px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--sand);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #243638; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #C9D3D4;
+      border-radius: 6px;
+      font-size: 15px;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 64px; resize: vertical; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .confirm {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 8px;
+      background: var(--teal-soft);
+      border: 1px solid #8CC1C4;
+      font-size: 14px;
+      color: var(--teal-deep);
+    }
+    .confirm.show { display: block; }
+    .confirm-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .eyebrow { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--coral); margin-bottom: 8px; }
+    .sec-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(30px, 3.6vw, 44px);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: var(--teal-deep);
+    }
+    .sec-lead { color: var(--muted); max-width: 64ch; margin: 0 0 36px; font-size: 16px; }
+
+    .pillars-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .pillar-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px;
+    }
+    .p-num { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; color: var(--coral); }
+    .pillar-card h3 { font-size: 19px; margin: 4px 0 8px; color: var(--teal-deep); }
+    .pillar-card p { font-size: 14.5px; color: var(--muted); margin: 0; }
+
+    .menu-band { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .menu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .menu-item {
+      background: var(--sand);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .menu-item h3 { font-size: 16.5px; margin: 0 0 6px; color: var(--teal-deep); }
+    .menu-item p { font-size: 14px; color: var(--muted); margin: 0; }
+
+    /* Location & Clinical Notification */
+    .loc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; }
+    .loc-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px;
+    }
+    .loc-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; margin: 0 0 12px; color: var(--teal-deep); }
+    .ahpra-box {
+      background: var(--blush);
+      border: 1px solid #E3C7BE;
+      border-radius: 10px;
+      padding: 24px;
+      font-size: 13.5px;
+      color: #462A22;
+    }
+    .ahpra-box h3 { font-size: 15px; margin: 0 0 8px; color: #361C15; }
+
+    /* Footer */
+    footer { background: var(--teal-deep); color: #D1E5E6; padding: 48px 0 34px; }
+    .f-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; font-weight: 600; }
+    footer a:hover { color: #F5C2B4; }
+    .f-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #9DC1C3;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .pillars-grid, .loc-grid { grid-template-columns: 1fr; }
+      .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 48px; }
+      .clinic-meta, .row2, .menu-grid { grid-template-columns: 1fr; }
+      .booking-card { padding: 20px; }
+      .hero-ctas .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="clinic-bar">
+    <div class="container clinic-bar-inner">
+      <span>68 Lonsdale Street, Melbourne VIC 3000 (Inside Melbourne City Medical Centre) &middot; Mon&ndash;Fri 9:30am&ndash;4:30pm</span>
+      <div class="clinic-links">
+        <a href="tel:+61396399600">Call 03 9639 9600</a>
+        <a href="mailto:info@springsmiles.com.au">info@springsmiles.com.au</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M5 13c2.5 5 11.5 5 14 0" stroke="#F3C6BA" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="9" cy="8.5" r="1.4" fill="#FFFFFF"/>
+            <circle cx="15" cy="8.5" r="1.4" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">Spring Smiles Dental</div>
+          <div class="brand-sub">Melbourne CBD &middot; Bilingual General &amp; Cosmetic Dentistry</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#care">Core Care</a>
+        <a href="#treatments">Full Treatments</a>
+        <a href="#location">Visit Us</a>
+        <a href="#book" class="btn btn-teal">Book Online</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Melbourne CBD &middot; AHPRA Registered General Dentists</div>
+          <h1>A Refreshing, Calm Approach to Dentistry in Melbourne City.</h1>
+          <p class="hero-lead">
+            Spring Smiles Dental is changing how Melbourne families and professionals experience dental care—attentive, bilingual care inside Melbourne City Medical Centre at 68 Lonsdale Street, designed to put every patient at ease.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-coral" href="tel:+61396399600">Call 03 9639 9600</a>
+            <a class="btn btn-ghost-light" href="#treatments">View All 11 Treatments</a>
+          </div>
+          <div class="clinic-meta">
+            <div>
+              <div class="meta-title">CBD Location</div>
+              <div class="meta-val">68 Lonsdale St, VIC 3000</div>
+            </div>
+            <div>
+              <div class="meta-title">Clinic Hours</div>
+              <div class="meta-val">Mon&ndash;Fri, 9:30am&ndash;4:30pm</div>
+            </div>
+            <div>
+              <div class="meta-title">Patient Care</div>
+              <div class="meta-val">Attentive Bilingual Team</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="booking-card" id="book" aria-label="Request a Melbourne CBD dental appointment">
+          <h2>Request an Appointment</h2>
+          <p class="booking-sub">Choose your preferred weekday time window and treatment—our reception team will confirm directly.</p>
+          <div class="toggle-row" role="group" aria-label="Patient status">
+            <button type="button" class="toggle-btn active" data-patient="New Patient">New Patient</button>
+            <button type="button" class="toggle-btn" data-patient="Returning Patient">Returning Patient</button>
+          </div>
+          <form id="ssForm">
+            <div class="field">
+              <label for="ssTreat">Reason for Visit</label>
+              <select id="ssTreat">
+                <option>Comprehensive Check-Up &amp; Clean</option>
+                <option>Family Dentistry (Children / Adults / Seniors)</option>
+                <option>Teeth Whitening or Ceramic Veneers</option>
+                <option>Clear Aligners Consultation</option>
+                <option>Restorative Care (Fillings, Crowns, Bridges, Root Canal)</option>
+                <option>Oral Surgery / Tooth Extraction</option>
+                <option>Dentures (New / Repair / Addition)</option>
+                <option>Splint, Sports Guard, or TMJ Relief</option>
+              </select>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ssName">Full Name *</label>
+                <input id="ssName" type="text" required placeholder="Patient name" />
+              </div>
+              <div class="field">
+                <label for="ssPhone">Phone Number *</label>
+                <input id="ssPhone" type="tel" required placeholder="04XX XXX XXX" />
+              </div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="ssEmail">Email Address *</label>
+                <input id="ssEmail" type="email" required placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="ssTime">Preferred Window</label>
+                <select id="ssTime">
+                  <option>Morning (9:30am &ndash; 12:00pm)</option>
+                  <option>Midday / Lunch (12:00pm &ndash; 2:00pm)</option>
+                  <option>Afternoon (2:00pm &ndash; 4:30pm)</option>
+                  <option>First Available</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="ssNotes">Notes or Language Preference (Optional)</label>
+              <textarea id="ssNotes" placeholder="Preferred day, bilingual request, or specific concerns..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-teal" style="width:100%;">Request Appointment Slot</button>
+          </form>
+          <div class="confirm" id="ssConfirm" role="status" aria-live="polite">
+            <strong id="ssTitle">Appointment Request Ready</strong>
+            <p id="ssSummary" style="margin:6px 0 0;"></p>
+            <div class="confirm-actions">
+              <a id="ssMailto" class="btn btn-teal" href="mailto:info@springsmiles.com.au">Send to Clinic Reception</a>
+              <a class="btn btn-coral" href="tel:+61396399600">Call 03 9639 9600</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="care">
+      <div class="container">
+        <div class="eyebrow">Four Pillars of Care</div>
+        <h2 class="sec-title">Personalised Dentistry for Every Stage of Life</h2>
+        <p class="sec-lead">From preventive check-ups for toddlers and grandparents to restorative crowns and smile enhancements in central Melbourne.</p>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="p-num">01</div>
+            <h3>Family Dentistry</h3>
+            <p>Personalised care for parents, toddlers, and grandparents—combining gentle preventive check-ups with tailored treatment plans in a welcoming CBD setting.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="p-num">02</div>
+            <h3>Cosmetic Dentistry</h3>
+            <p>From teeth whitening and ceramic veneers to clear aligners, our cosmetic care enhances tooth colour, shape, and alignment for a natural, confident smile.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="p-num">03</div>
+            <h3>Restorative Dentistry</h3>
+            <p>Concentrating on repairing and renewing damaged or missing teeth—including fillings, crowns, bridges, root canal therapy, and dentures.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="p-num">04</div>
+            <h3>Comprehensive Preventive Care</h3>
+            <p>Addressing plaque, calculus, decay, gingivitis, bone loss, and halitosis early through thorough routine cleans that support long-term oral health.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-band" id="treatments">
+      <div class="container">
+        <div class="eyebrow">Full Treatment Directory</div>
+        <h2 class="sec-title">Complete Clinical Services Under One CBD Roof</h2>
+        <p class="sec-lead">All treatments are provided following an in-person clinical evaluation by our AHPRA-registered general dentists.</p>
+        <div class="menu-grid">
+          <div class="menu-item"><h3>Comprehensive Care</h3><p>Preventive exams and tailored plans to address oral issues early.</p></div>
+          <div class="menu-item"><h3>Deep Cleaning</h3><p>Targeted periodontal hygiene to keep gums and teeth healthy and strong.</p></div>
+          <div class="menu-item"><h3>Teeth Whitening</h3><p>Clinically supervised whitening tailored to your enamel sensitivity.</p></div>
+          <div class="menu-item"><h3>Ceramic Veneers</h3><p>Thin, durable custom ceramic veneers to refine tooth shape and shade.</p></div>
+          <div class="menu-item"><h3>Clear Aligners</h3><p>Discreet orthodontic alignment evaluated in-clinic by our general dentists.</p></div>
+          <div class="menu-item"><h3>Crowns &amp; Bridges</h3><p>Full-coverage restorations designed to strengthen and protect teeth.</p></div>
+          <div class="menu-item"><h3>Root Canals</h3><p>Endodontic care focused on relieving infection and preserving natural teeth.</p></div>
+          <div class="menu-item"><h3>Oral Surgery</h3><p>Gentle tooth extractions and surgical care focused on patient comfort.</p></div>
+          <div class="menu-item"><h3>Dentures</h3><p>New dentures, additions, and repairs tailored for comfortable daily fit.</p></div>
+          <div class="menu-item"><h3>Splints &amp; Sports Guards</h3><p>Custom-fitted occlusal splints and protective sports mouthguards.</p></div>
+          <div class="menu-item"><h3>TMJ Care</h3><p>Clinical assessment and management options for jaw tightness and ear tension.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="container loc-grid">
+        <div class="loc-card">
+          <h3>Visit Spring Smiles Dental</h3>
+          <p><strong>Address:</strong> 68 Lonsdale Street, Melbourne VIC 3000<br />(Inside Melbourne City Medical Centre)</p>
+          <p><strong>Opening Hours:</strong> Monday &ndash; Friday, 9:30am &ndash; 4:30pm</p>
+          <p><strong>Phone:</strong> <a href="tel:+61396399600" style="color:var(--teal); font-weight:700; display:inline-flex; align-items:center; min-height:44px; padding:0 4px;">03 9639 9600</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@springsmiles.com.au" style="color:var(--teal); font-weight:700; display:inline-flex; align-items:center; min-height:44px; padding:0 4px;">info@springsmiles.com.au</a></p>
+        </div>
+        <div class="ahpra-box">
+          <h3>Disclaimer &amp; Clinical Notification (AHPRA)</h3>
+          <p style="margin:0 0 10px;">
+            All information provided on this website is intended for general educational purposes only and does not constitute formal medical or dental advice. Any surgical, invasive, or clinical procedure carries inherent risks and potential complications. Before proceeding with any treatment, you should seek a second opinion from an appropriately qualified health practitioner.
+          </p>
+          <p style="margin:0;">
+            Suitability for clear aligners, biomimetic bonding, cosmetic treatments, or oral surgery requires a comprehensive, in-person clinical evaluation by our registered general dentists. Spring Smiles is a dental practice providing general dental services. Our practitioners hold General Registration with the Dental Board of Australia (AHPRA).
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="f-row">
+        <div>
+          <strong style="font-size:18px; color:#FFFFFF;">Spring Smiles Dental</strong>
+          <p style="margin:6px 0 0; font-size:14px;">68 Lonsdale Street, Melbourne VIC 3000 (Inside Melbourne City Medical Centre)</p>
+        </div>
+        <div style="display:flex; gap:20px; flex-wrap:wrap;">
+          <a href="tel:+61396399600">03 9639 9600</a>
+          <a href="mailto:info@springsmiles.com.au">info@springsmiles.com.au</a>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span>&copy; 2024 &ndash; 2026 Spring Smiles Dental. All rights reserved.</span>
+        <span>Redesign preview built from verified public information on springsmiles.com.au</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let patientType = 'New Patient';
+      document.querySelectorAll('.toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          patientType = btn.dataset.patient;
+        });
+      });
+
+      document.getElementById('ssForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('ssName').value.trim();
+        const phone = document.getElementById('ssPhone').value.trim();
+        const email = document.getElementById('ssEmail').value.trim();
+        const treat = document.getElementById('ssTreat').value;
+        const win = document.getElementById('ssTime').value;
+        const notes = document.getElementById('ssNotes').value.trim() || 'None';
+        const ref = 'SSD-' + Math.floor(1000 + Math.random() * 9000);
+
+        const subject = encodeURIComponent(`Appointment Request (${patientType}): ${treat} - ${name} (${ref})`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nPatient Type: ${patientType}\nTreatment: ${treat}\nPreferred Window (Mon-Fri 9:30am-4:30pm): ${win}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nNotes: ${notes}`
+        );
+
+        document.getElementById('ssTitle').textContent = `Appointment Request ${ref} Ready`;
+        document.getElementById('ssSummary').textContent =
+          `${name} (${patientType}) · ${treat} · ${win}. Click below to send directly to info@springsmiles.com.au.`;
+        document.getElementById('ssMailto').href = `mailto:info@springsmiles.com.au?subject=${subject}&body=${body}`;
+        document.getElementById('ssConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

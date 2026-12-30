@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230F2537'/><circle cx='16' cy='16' r='9' fill='none' stroke='%2316A37F' stroke-width='3'/><path d='M16 10l-3 6h4l-1 6 5-7h-4l1-5z' fill='%23FFFFFF'/></svg>" />
+  <title>Synergy Electrical LLC | Residential, Commercial &amp; Industrial Electricians in Columbus &amp; New Albany, OH</title>
+  <meta name="description" content="Family-owned Central Ohio electrical contractors since June 2012 (OH License #34256). Residential, commercial, industrial electrical, custom panel builds, and standby generators." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0F2537;
+      --navy-deep: #091824;
+      --emerald: #0E7C61;
+      --emerald-dark: #0A614C;
+      --emerald-soft: #E8F5F1;
+      --bg: #F4F6F8;
+      --paper: #FFFFFF;
+      --ink: #131E29;
+      --muted: #50606F;
+      --border: #D9E1E8;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--emerald); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Utility Bar */
+    .util-bar { background: var(--navy-deep); color: #CBD6E2; font-size: 13px; }
+    .util-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 6px 0;
+      flex-wrap: wrap;
+    }
+    .util-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .util-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .util-links a:hover { color: #5BE3BD; }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 74px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      border: 2px solid var(--emerald);
+      flex-shrink: 0;
+    }
+    .brand-name { font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 700; line-height: 1.1; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 22px; }
+    .nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: #2B3B4B;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .nav a:hover { color: var(--emerald); }
+    .nav a.btn { color: #FFFFFF; }
+    .nav a.btn:hover { color: #FFFFFF; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-primary { background: var(--emerald); color: #FFFFFF; }
+    .btn-primary:hover { background: var(--emerald-dark); }
+    .btn-navy { background: var(--navy); color: #FFFFFF; }
+    .btn-navy:hover { background: var(--navy-deep); }
+    .btn-ghost { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.28); color: #FFFFFF; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.16); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(125deg, #091824 0%, #0F2537 60%, #113C44 100%);
+      color: #FFFFFF;
+      padding: 64px 0 76px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #8CF0D5;
+      background: rgba(14, 124, 97, 0.25);
+      border: 1px solid rgba(91, 227, 189, 0.32);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(32px, 4.4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+    }
+    .hero-lead { font-size: 17px; color: #CFDCE8; max-width: 56ch; margin: 0 0 28px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .stat-num { font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 700; }
+    .stat-lbl { font-size: 13px; color: #B4C5D6; }
+
+    /* Interactive Estimate Widget */
+    .widget {
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 22px 54px rgba(0,0,0,0.28);
+    }
+    .widget h2 { font-family: 'Outfit', sans-serif; font-size: 22px; margin: 0 0 4px; }
+    .widget-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .div-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .div-tab {
+      min-height: 44px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .div-tab.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #243342; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #C4D0DB;
+      border-radius: 6px;
+      font-size: 15px;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+    .field textarea { min-height: 68px; resize: vertical; }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .result-box {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 8px;
+      background: var(--emerald-soft);
+      border: 1px solid #8AD4BF;
+      font-size: 14px;
+      color: #094435;
+    }
+    .result-box.show { display: block; }
+    .result-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+
+    /* Sections */
+    section { padding: 68px 0; }
+    .sec-tag {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+    .sec-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(26px, 3vw, 38px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+    }
+    .sec-lead { color: var(--muted); max-width: 66ch; margin: 0 0 36px; font-size: 16px; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .svc-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px;
+    }
+    .svc-card h3 { font-family: 'Outfit', sans-serif; font-size: 21px; margin: 0 0 8px; }
+    .svc-card p { font-size: 14.5px; color: var(--muted); margin: 0 0 14px; }
+    .svc-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 14px;
+      color: #2B3B4B;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 14px;
+    }
+
+    /* Testimonial & About */
+    .quote-band { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .quote-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center; }
+    blockquote {
+      margin: 0;
+      padding: 28px;
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 10px;
+      border-left: 5px solid var(--emerald);
+    }
+    blockquote p { font-size: 15.5px; line-height: 1.7; margin: 0 0 16px; color: #E7EFF6; }
+    blockquote footer { background: transparent; padding: 0; color: #8CF0D5; font-weight: 600; font-size: 14px; }
+
+    .benefits-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+    .benefit {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Footer */
+    footer.site-footer { background: var(--navy-deep); color: #CBD6E2; padding: 52px 0 36px; }
+    .f-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .site-footer h3 { font-family: 'Outfit', sans-serif; color: #FFFFFF; font-size: 17px; margin: 0 0 12px; }
+    .site-footer p { margin: 0 0 8px; font-size: 14px; color: #B2C3D4; }
+    .site-footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; font-weight: 500; }
+    .site-footer a:hover { color: #5BE3BD; }
+    .f-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-top: 20px;
+      font-size: 13px;
+      color: #8CA0B4;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-4, .quote-grid, .f-grid { grid-template-columns: 1fr; }
+      .benefits-grid { grid-template-columns: 1fr 1fr; }
+      .nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 48px; }
+      .stats, .row2, .svc-list, .benefits-grid { grid-template-columns: 1fr; }
+      .widget { padding: 20px; }
+      .hero-ctas .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="util-bar">
+    <div class="container util-inner">
+      <span>Proudly Serving Central Ohio Since June 2012 &middot; Ohio License #34256</span>
+      <div class="util-links">
+        <a href="tel:+16142527031">Office: (614) 252-7031</a>
+        <a href="mailto:info@synergy-elec.com">info@synergy-elec.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">SE</div>
+        <div>
+          <div class="brand-name">Synergy Electrical LLC</div>
+          <div class="brand-sub">New Albany &amp; Columbus, OH &middot; License #34256</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#divisions">Divisions</a>
+        <a href="#about">About Us</a>
+        <a href="#careers">Careers</a>
+        <a href="#request-service" class="btn btn-primary">Free Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Family-Owned &amp; Operated &middot; Central Ohio Electricians</div>
+          <h1>Full-Scale Residential, Commercial &amp; Industrial Electrical Contracting.</h1>
+          <p class="hero-lead">
+            From multi-family developments, commercial fit-outs, and custom panel builds to residential service panel upgrades and standby generators—Synergy Electrical delivers on time, on budget, backed by our 1-year service and parts warranty.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="tel:+16142527031">Call (614) 252-7031</a>
+            <a class="btn btn-ghost" href="#divisions">Explore Our Divisions</a>
+          </div>
+          <div class="stats">
+            <div>
+              <div class="stat-num">Est. 2012</div>
+              <div class="stat-lbl">Serving Central Ohio</div>
+            </div>
+            <div>
+              <div class="stat-num">Lic. #34256</div>
+              <div class="stat-lbl">Licensed &amp; insured crews</div>
+            </div>
+            <div>
+              <div class="stat-num">1-Year Warranty</div>
+              <div class="stat-lbl">Service, parts &amp; materials</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="widget" id="request-service" aria-label="Request electrical service or estimate">
+          <h2>Request Service or Free Estimate</h2>
+          <p class="widget-sub">Select your project division below to route directly to our estimating &amp; dispatch team.</p>
+          <div class="div-tabs" role="group" aria-label="Division">
+            <button type="button" class="div-tab active" data-div="Residential">Residential</button>
+            <button type="button" class="div-tab" data-div="Commercial &amp; Industrial">Commercial / Industrial</button>
+            <button type="button" class="div-tab" data-div="Custom Panel Build">Custom Panel Build</button>
+            <button type="button" class="div-tab" data-div="Standby Generator">Standby Generator</button>
+          </div>
+          <form id="synForm">
+            <div class="row2">
+              <div class="field">
+                <label for="synName">Full Name *</label>
+                <input id="synName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="synPhone">Phone Number *</label>
+                <input id="synPhone" type="tel" required placeholder="(614) 555-0192" />
+              </div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="synEmail">Email Address *</label>
+                <input id="synEmail" type="email" required placeholder="you@company.com" />
+              </div>
+              <div class="field">
+                <label for="synCity">Project City</label>
+                <input id="synCity" type="text" placeholder="Columbus, New Albany..." />
+              </div>
+            </div>
+            <div class="field">
+              <label for="synScope">Project Scope</label>
+              <select id="synScope">
+                <option>Free Estimate / Project Bid</option>
+                <option>Service Panel Upgrade / Power Distribution</option>
+                <option>Backup Generator &amp; Transfer Switch</option>
+                <option>Multi-Family / Custom Home Design-Build</option>
+                <option>Commercial Fit-Out / Lighting / Fire Alarm</option>
+                <option>Prompt Electrical Repair / Troubleshooting</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="synNotes">Additional Details</label>
+              <textarea id="synNotes" placeholder="Timeline, square footage, or electrical issue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Service Request</button>
+          </form>
+          <div class="result-box" id="synConfirm" role="status" aria-live="polite">
+            <strong id="synTitle">Estimate Request Ready</strong>
+            <p id="synSummary" style="margin:6px 0 0;"></p>
+            <div class="result-actions">
+              <a id="synMailto" class="btn btn-primary" href="mailto:info@synergy-elec.com">Email Synergy Dispatch</a>
+              <a class="btn btn-navy" href="tel:+16142527031">Call (614) 252-7031</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="divisions">
+      <div class="container">
+        <div class="sec-tag">Four Dedicated Divisions</div>
+        <h2 class="sec-title">End-to-End Electrical Execution Across Central Ohio</h2>
+        <p class="sec-lead">Backed by qualified electricians, project managers, and support staff who take your build from design through final inspection.</p>
+        <div class="grid-4">
+          <article class="svc-card">
+            <h3>Residential Electrical &amp; Multi-Family</h3>
+            <p>Custom home design-build, remodels, and additions for multi-family apartments, condominiums, and senior living facilities—trusted by Ohio&rsquo;s largest builders.</p>
+            <ul class="svc-list">
+              <li>Service panel upgrades</li>
+              <li>Backup generators &amp; panels</li>
+              <li>Fire alarm systems</li>
+              <li>Data, phone &amp; cable wiring</li>
+            </ul>
+          </article>
+          <article class="svc-card">
+            <h3>Commercial &amp; Industrial</h3>
+            <p>New construction build-outs, office fit-outs, renovations, and preventative maintenance engineered to keep commercial facilities running safely.</p>
+            <ul class="svc-list">
+              <li>Power distribution &amp; upgrades</li>
+              <li>Emergency &amp; egress lighting</li>
+              <li>Lighting layout &amp; design</li>
+              <li>Security &amp; street lighting</li>
+            </ul>
+          </article>
+          <article class="svc-card">
+            <h3>Custom Panel Builds</h3>
+            <p>Engineered panel assemblies and power distribution upgrades built with value engineering to improve system quality and reduce field downtime.</p>
+            <ul class="svc-list">
+              <li>Service upgrades &amp; additions</li>
+              <li>Industrial control assemblies</li>
+              <li>Code-compliant terminations</li>
+              <li>1-year parts &amp; service warranty</li>
+            </ul>
+          </article>
+          <article class="svc-card">
+            <h3>Standby Generators</h3>
+            <p>Protect homes, multi-family properties, and commercial operations from Central Ohio power outages with properly sized backup generator systems.</p>
+            <ul class="svc-list">
+              <li>Load calculation &amp; sizing</li>
+              <li>Transfer panel integration</li>
+              <li>Residential &amp; commercial installs</li>
+              <li>Free upfront project estimates</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" id="about">
+      <div class="container quote-grid">
+        <div>
+          <div class="sec-tag">About Synergy Electrical</div>
+          <h2 class="sec-title">Trusted by Central Ohio Builders &amp; Homeowners Alike</h2>
+          <p class="sec-lead" style="margin-bottom:18px;">
+            Owned and operated by the Thornsberry family since June 2012, Synergy Electrical pairs the crew scale required for major multi-family and commercial builds with the craftsmanship expected on every residential call.
+          </p>
+          <p style="color:var(--muted); margin:0 0 22px;">
+            Every installation includes a <strong>1-year service warranty</strong> and a <strong>1-year warranty on parts and materials</strong>, plus free estimates before work gets underway. Need residential service directly? Call <strong>(614) 252-7031 ext. 4</strong>.
+          </p>
+          <a class="btn btn-navy" href="tel:+16142527031">Call Office: (614) 252-7031</a>
+        </div>
+        <blockquote>
+          <p>&ldquo;As a builder of multi-family and complex apartment buildings, we require quality contractors to complete our work on time and on budget. Synergy Electrical has been a gold standard of our construction team for years and also for years to come. With a substantial staff that are on-site experienced and well trained, they are able to provide problem solving solutions, value engineering and workaround solutions that improve the overall quality of the project and also save time, money and efforts.&rdquo;</p>
+          <footer>&mdash; Steven Godek, Estimator / Project Manager, Metro Development</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="careers">
+      <div class="container">
+        <div class="sec-tag">Join Our Team</div>
+        <h2 class="sec-title">Build Your Electrical Career With the Thornsberrys</h2>
+        <p class="sec-lead" style="margin-bottom:20px;">We hire experienced electricians and motivated apprentices (prior experience not required) and invest in our crews with comprehensive benefits.</p>
+        <div class="benefits-grid">
+          <div class="benefit">Medical, Dental, Vision &amp; Life Insurance</div>
+          <div class="benefit">401(k) Plans &amp; Employer Matching</div>
+          <div class="benefit">Flexible Time Off &amp; Paid Holidays</div>
+          <div class="benefit">Employee Assistance Program</div>
+          <div class="benefit">Referral Bonus Program</div>
+          <div class="benefit">Pre-Hire Background Checked Crews</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="f-grid">
+        <div>
+          <h3>Synergy Electrical LLC</h3>
+          <p>Family-owned residential, commercial, and industrial electrical contractors serving Central Ohio since June 2012.</p>
+          <p>Ohio License #: 34256</p>
+        </div>
+        <div>
+          <h3>New Albany Headquarters</h3>
+          <p>5850 Zarley Street<br />New Albany, OH 43054</p>
+          <p>Fax: (614) 252-7032</p>
+        </div>
+        <div>
+          <h3>Direct Contact</h3>
+          <p><a href="tel:+16142527031">Office Phone: (614) 252-7031</a></p>
+          <p><a href="mailto:info@synergy-elec.com">Email: info@synergy-elec.com</a></p>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span>&copy; 2026 Synergy Electrical LLC. All rights reserved.</span>
+        <span>Redesign preview built from verified public information on synergyelectricalllc.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      let division = 'Residential';
+      document.querySelectorAll('.div-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.div-tab').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          division = btn.dataset.div;
+        });
+      });
+
+      document.getElementById('synForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('synName').value.trim();
+        const phone = document.getElementById('synPhone').value.trim();
+        const email = document.getElementById('synEmail').value.trim();
+        const city = document.getElementById('synCity').value.trim() || 'Central Ohio';
+        const scope = document.getElementById('synScope').value;
+        const notes = document.getElementById('synNotes').value.trim() || 'None provided';
+        const ref = 'SYN-' + Math.floor(1000 + Math.random() * 9000);
+
+        const subject = encodeURIComponent(`[${division}] ${scope} - ${name} (${ref})`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nDivision: ${division}\nScope: ${scope}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\nDetails: ${notes}`
+        );
+
+        document.getElementById('synTitle').textContent = `Request ${ref} Ready (${division})`;
+        document.getElementById('synSummary').textContent =
+          `${name} · ${scope} in ${city}. Click below to send directly to info@synergy-elec.com.`;
+        document.getElementById('synMailto').href = `mailto:info@synergy-elec.com?subject=${subject}&body=${body}`;
+        document.getElementById('synConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>
