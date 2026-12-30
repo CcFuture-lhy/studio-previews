@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reston Law Group, LLP | Corporate, Government Contracts &amp; IP Counsel — Reston, VA</title>
+  <meta name="description" content="Outside Counsel for Inside Needs. Reston Law Group, LLP advises Virginia, DC, Maryland, and national businesses on corporate law, government contracts, intellectual property, litigation, and estate planning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #0C182B;
+      --navy-900: #132540;
+      --navy-700: #2C4366;
+      --ink-700: #3A4656;
+      --ink-500: #5E6A7A;
+      --brass: #957435;
+      --brass-dark: #785C28;
+      --bone: #FAF9F5;
+      --paper: #FFFFFF;
+      --rule: #DEDAD0;
+      --radius: 4px;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--navy-950);
+      background: var(--bone);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Counsel Bar */
+    .topbar {
+      background: var(--navy-950);
+      color: #D5DCE6;
+      font-size: 13px;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 10px 0;
+    }
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .topbar-right a {
+      color: #FFFFFF;
+      font-weight: 500;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .topbar-right a:hover { color: #DFC389; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(250, 249, 245, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 78px;
+      gap: 20px;
+    }
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 44px;
+    }
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border: 1.5px solid var(--navy-900);
+      display: grid;
+      place-items: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy-900);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+    .wordmark-text strong {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      line-height: 1.05;
+      font-weight: 700;
+      color: var(--navy-950);
+    }
+    .wordmark-text span {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-500);
+      margin-top: 2px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-700);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    nav a:hover { color: var(--navy-950); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+    .btn-navy { background: var(--navy-900); color: #FFFFFF; }
+    .btn-navy:hover { background: var(--navy-950); }
+    .btn-brass { background: var(--brass); color: #FFFFFF; }
+    .btn-brass:hover { background: var(--brass-dark); }
+    .btn-outline { background: transparent; border-color: var(--navy-900); color: var(--navy-900); }
+    .btn-outline:hover { background: var(--navy-900); color: #FFFFFF; }
+
+    .mobile-btn {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      border-radius: var(--radius);
+      align-items: center; justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Editorial Hero - High-Contrast Serif Lead + Structured Matter Summary */
+    .hero {
+      padding: 76px 0 80px;
+      border-bottom: 1px solid var(--rule);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF9F5 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 56px;
+      align-items: start;
+    }
+    .tagline-rule {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--brass-dark);
+      margin-bottom: 20px;
+    }
+    .tagline-rule::before {
+      content: "";
+      width: 32px;
+      height: 1.5px;
+      background: var(--brass);
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(40px, 4.8vw, 62px);
+      line-height: 1.06;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin: 0 0 24px;
+      color: var(--navy-950);
+      max-width: 16ch;
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: var(--ink-700);
+      max-width: 56ch;
+      margin: 0 0 32px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .counsel-dossier {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 36px 32px;
+      border-radius: var(--radius);
+      border-top: 4px solid var(--brass);
+    }
+    .counsel-dossier h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 600;
+      margin: 0 0 18px;
+      color: #FFFFFF;
+    }
+    .dossier-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+    }
+    .dossier-list li {
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 14px;
+      color: #DCE3EC;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .dossier-list li strong { color: #FFFFFF; font-weight: 600; }
+    .dossier-foot {
+      font-size: 13px;
+      color: #C7D3E3;
+    }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(32px, 3.2vw, 44px);
+      line-height: 1.12;
+      font-weight: 600;
+      margin: 0 0 14px;
+      color: var(--navy-950);
+    }
+    .section-intro {
+      font-size: 16px;
+      color: var(--ink-700);
+      max-width: 62ch;
+      margin: 0 0 40px;
+    }
+
+    /* Practice Areas - Interactive Tabbed Directory */
+    .practice-section { background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .practice-layout {
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+    .practice-tabs {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rule);
+    }
+    .practice-tab {
+      text-align: left;
+      padding: 16px 14px;
+      min-height: 54px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--rule);
+      border-left: 3px solid transparent;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink-700);
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .practice-tab:hover { background: var(--bone); color: var(--navy-950); }
+    .practice-tab[aria-selected="true"] {
+      background: var(--bone);
+      border-left-color: var(--brass);
+      color: var(--navy-950);
+      font-weight: 600;
+    }
+    .practice-panel {
+      background: var(--bone);
+      border: 1px solid var(--rule);
+      padding: 36px;
+      border-radius: var(--radius);
+    }
+    .practice-panel h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 30px;
+      margin: 0 0 12px;
+      color: var(--navy-950);
+    }
+    .practice-panel p {
+      font-size: 16px;
+      color: var(--ink-700);
+      margin: 0 0 24px;
+      max-width: 64ch;
+    }
+    .matter-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+    }
+    .matter-grid li {
+      padding: 10px 0;
+      border-top: 1px solid var(--rule);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--navy-900);
+    }
+
+    /* Firm Background & Perspective */
+    .firm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .firm-pillars {
+      display: grid;
+      gap: 18px;
+    }
+    .pillar {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      padding: 24px 26px;
+      border-radius: var(--radius);
+    }
+    .pillar h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      margin: 0 0 8px;
+      color: var(--navy-950);
+    }
+    .pillar p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-700);
+    }
+
+    /* Consultation Scheduler */
+    .consult-section {
+      background: var(--paper);
+      border-top: 1px solid var(--rule);
+    }
+    .consult-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: start;
+    }
+    .intake-card {
+      background: var(--bone);
+      border: 1px solid var(--rule);
+      padding: 34px;
+      border-radius: var(--radius);
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+    .form-row .field { margin-bottom: 0; }
+    .field label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+    .field input, .field select, .field textarea {
+      min-height: 46px;
+      padding: 10px 14px;
+      border: 1px solid #C8C4B8;
+      border-radius: var(--radius);
+      background: var(--paper);
+      font-size: 15px;
+      color: var(--navy-950);
+      width: 100%;
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+
+    .disclaimer-check {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 13px;
+      color: var(--ink-700);
+      margin: 18px 0 22px;
+      line-height: 1.5;
+    }
+    .disclaimer-check input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .confirm-panel {
+      display: none;
+      margin-top: 18px;
+      padding: 20px;
+      background: #F1F5FA;
+      border: 1px solid var(--navy-700);
+      border-radius: var(--radius);
+    }
+    .confirm-panel.show { display: block; }
+    .confirm-panel h4 {
+      margin: 0 0 8px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      color: var(--navy-950);
+    }
+
+    .office-box {
+      border-top: 2px solid var(--navy-950);
+      padding-top: 24px;
+    }
+    .office-box h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      margin: 0 0 16px;
+    }
+    .office-meta {
+      display: grid;
+      gap: 16px;
+      font-size: 15px;
+      color: var(--ink-700);
+    }
+    .office-meta strong {
+      display: block;
+      font-size: 12px;
+      color: var(--brass-dark);
+      margin-bottom: 2px;
+      font-weight: 600;
+    }
+
+    footer {
+      background: var(--navy-950);
+      color: #C3CDD9;
+      padding: 48px 0 36px;
+      font-size: 13px;
+    }
+    .bar-disclaimer {
+      padding: 18px 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      margin-bottom: 28px;
+      line-height: 1.6;
+      color: #B9C5D4;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .practice-layout, .firm-grid, .consult-grid { grid-template-columns: 1fr; }
+      .practice-tabs { flex-direction: row; overflow-x: auto; border-top: none; gap: 8px; padding-bottom: 4px; }
+      .practice-tab { border: 1px solid var(--rule); border-left-width: 1px; border-radius: var(--radius); white-space: nowrap; }
+      .practice-tab[aria-selected="true"] { border-color: var(--navy-900); background: var(--navy-900); color: #FFFFFF; }
+    }
+    @media (max-width: 720px) {
+      nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 78px;
+        background: var(--bone);
+        border-bottom: 1px solid var(--rule);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 14px 24px 20px;
+        gap: 6px;
+      }
+      nav.open { display: flex; }
+      .header-action { display: none; }
+      .mobile-btn { display: inline-flex; }
+      .matter-grid, .form-row { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 56px; }
+      section { padding: 52px 0; }
+      .practice-panel, .intake-card { padding: 22px 18px; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>2100 Reston Parkway, Suite 450, Reston, VA 20191 &nbsp;|&nbsp; Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM</div>
+      <div class="topbar-right">
+        <a href="tel:+17034832810">Main: (703) 483-2810</a>
+        <a href="mailto:info@restonlaw.com">info@restonlaw.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="#top">
+        <span class="monogram" aria-hidden="true">RLG</span>
+        <div class="wordmark-text">
+          <strong>Reston Law Group, LLP</strong>
+          <span>Outside Counsel for Inside Needs&trade;</span>
+        </div>
+      </a>
+
+      <nav id="siteNav" aria-label="Main navigation">
+        <a href="#practices">Practice Areas</a>
+        <a href="#firm">The Firm</a>
+        <a href="#consult">Schedule Consultation</a>
+      </nav>
+
+      <a class="btn btn-navy header-action" href="#consult">Request Consultation</a>
+
+      <button class="mobile-btn" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="tagline-rule">Outside Counsel for Inside Needs&trade;</div>
+          <h1>Strategic Business, Government Contracts &amp; IP Counsel in the D.C. Corridor.</h1>
+          <p class="hero-lead">
+            Based in Reston&rsquo;s technology and federal contracting corridor, Reston Law Group, LLP advises growing companies and executives across Virginia, Washington, D.C., Maryland, and nationwide.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn btn-brass" href="#consult">Schedule a Consultation</a>
+            <a class="btn btn-outline" href="#practices">Explore Practice Areas</a>
+          </div>
+        </div>
+
+        <aside class="counsel-dossier" aria-label="Firm overview">
+          <h2>Firm Snapshot</h2>
+          <ul class="dossier-list">
+            <li><span>Office</span><strong>Reston, Virginia</strong></li>
+            <li><span>Reach</span><strong>DMV, National &amp; Global</strong></li>
+            <li><span>Core Sectors</span><strong>GovCon, Tech &amp; Corporate</strong></li>
+            <li><span>Leadership Background</span><strong>Former GCs, Military &amp; Federal</strong></li>
+            <li><span>Hours</span><strong>Mon&ndash;Fri, 9:00 AM &ndash; 5:00 PM</strong></li>
+          </ul>
+          <div class="dossier-foot">
+            Direct office line: <a href="tel:+17034832810" style="color:#DFC389; font-weight:600;">(703) 483-2810</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practices">
+      <div class="container">
+        <h2>Practice Areas</h2>
+        <p class="section-intro">Select a practice group below to inspect our areas of representation and request a focused initial consultation.</p>
+
+        <div class="practice-layout">
+          <div class="practice-tabs" role="tablist" aria-label="Legal practice areas">
+            <button class="practice-tab" role="tab" aria-selected="true" data-practice="corporate">Corporate &amp; Business Law</button>
+            <button class="practice-tab" role="tab" aria-selected="false" data-practice="govcon">Government Contracts</button>
+            <button class="practice-tab" role="tab" aria-selected="false" data-practice="ip">Intellectual Property</button>
+            <button class="practice-tab" role="tab" aria-selected="false" data-practice="litigation">Litigation &amp; Employment</button>
+            <button class="practice-tab" role="tab" aria-selected="false" data-practice="estates">Estates, Succession &amp; Tax</button>
+          </div>
+
+          <div class="practice-panel" id="practicePanel" role="tabpanel">
+            <h3 id="panelTitle">Corporate &amp; General Business Law</h3>
+            <p id="panelDesc">Operational counsel for founders, closely held corporations, and middle-market enterprises from formation through acquisition and restructuring.</p>
+            <ul class="matter-grid" id="panelList">
+              <li>Mergers &amp; Acquisitions</li>
+              <li>Corporate Governance &amp; Finance</li>
+              <li>Business Formation &amp; Restructurings</li>
+              <li>Contract &amp; Agreement Drafting</li>
+              <li>Commercial Real Estate &amp; Leasing</li>
+              <li>Data Center, Industrial &amp; Office Leases</li>
+            </ul>
+            <a class="btn btn-navy" href="#consult" id="panelCta">Request Corporate Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="firm">
+      <div class="container firm-grid">
+        <div>
+          <h2>Built by Operational Counsel Who Know What Happens Inside a Business.</h2>
+          <p class="section-intro" style="margin-bottom:20px;">
+            Formed in 2023 through the merger of two established Northern Virginia practices, Reston Law Group combines decades of combined legal experience with real-world operational perspective.
+          </p>
+          <p style="font-size:16px; color:var(--ink-700); max-width:56ch; margin:0;">
+            Several of our attorneys have served as General Counsel or Senior Counsel to public-sector government contractors, and bring military and federal government backgrounds directly to the table when negotiating contracts, protecting IP, or resolving disputes.
+          </p>
+        </div>
+
+        <div class="firm-pillars">
+          <div class="pillar">
+            <h3>Federal Contracting Fluency</h3>
+            <p>End-to-end guidance on federal qualification, registration, contract compliance, bid protests, and claims for contractors across the D.C. corridor.</p>
+          </div>
+          <div class="pillar">
+            <h3>IP Protection &amp; Monetization</h3>
+            <p>Patent prosecution, trademark and copyright protection, technology licensing, trade secrets, and IP enforcement or defense.</p>
+          </div>
+          <div class="pillar">
+            <h3>Direct Partner Accessibility</h3>
+            <p>Responsive outside general counsel designed around practical commercial outcomes rather than layers of bureaucracy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="consult-section" id="consult">
+      <div class="container consult-grid">
+        <div class="intake-card">
+          <h2 style="font-size:32px; margin-bottom:8px;">Request a Consultation</h2>
+          <p style="margin:0 0 24px; font-size:15px; color:var(--ink-700);">
+            Select your matter category and preferred appointment window. Our Reston office will follow up to confirm conflict checks and scheduling.
+          </p>
+
+          <form id="consultForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="matterArea">Practice Area</label>
+                <select id="matterArea" name="matterArea">
+                  <option value="Corporate & General Business Law">Corporate &amp; General Business Law</option>
+                  <option value="Government Contracts & Bid Protests">Government Contracts &amp; Bid Protests</option>
+                  <option value="Intellectual Property & Licensing">Intellectual Property &amp; Licensing</option>
+                  <option value="Business Litigation & Employment">Business Litigation &amp; Employment</option>
+                  <option value="Estates, Succession & Tax Planning">Estates, Succession &amp; Tax Planning</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="meetingFormat">Preferred Format</label>
+                <select id="meetingFormat" name="meetingFormat">
+                  <option value="Video Conference">Video Conference</option>
+                  <option value="Telephone Call">Telephone Call</option>
+                  <option value="In-Person (Reston Office)">In-Person — Reston Office</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" type="text" placeholder="Jane Doe" required />
+              </div>
+              <div class="field">
+                <label for="company">Company / Organization</label>
+                <input id="company" type="text" placeholder="Optional" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="email">Work Email</label>
+                <input id="email" type="email" placeholder="jane@company.com" required />
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number</label>
+                <input id="phone" type="tel" placeholder="(703) 555-0192" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="timeSlot">Preferred Weekday Window (Mon&ndash;Fri, 9:00 AM &ndash; 5:00 PM ET)</label>
+              <select id="timeSlot">
+                <option value="Morning (9:00 AM – 12:00 PM ET)">Morning (9:00 AM &ndash; 12:00 PM ET)</option>
+                <option value="Midday (12:00 PM – 2:30 PM ET)">Midday (12:00 PM &ndash; 2:30 PM ET)</option>
+                <option value="Afternoon (2:30 PM – 5:00 PM ET)">Afternoon (2:30 PM &ndash; 5:00 PM ET)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="summary">General Nature of Inquiry (Please omit confidential details)</label>
+              <textarea id="summary" placeholder="Briefly describe the type of matter without sharing confidential or time-sensitive information..."></textarea>
+            </div>
+
+            <label class="disclaimer-check">
+              <input id="consentCheck" type="checkbox" required />
+              <span>I understand that submitting an inquiry does not establish an attorney-client relationship, and I should not send confidential or time-sensitive information prior to formal engagement.</span>
+            </label>
+
+            <button type="submit" class="btn btn-navy" style="width:100%;">Prepare Consultation Request</button>
+          </form>
+
+          <div class="confirm-panel" id="consultConfirm" role="status" aria-live="polite">
+            <h4 id="confirmTitle">Consultation Brief Ready</h4>
+            <p id="confirmBody" style="margin:0 0 14px; font-size:14px; color:var(--ink-700);"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a id="sendConsultEmail" class="btn btn-brass" href="mailto:info@restonlaw.com">Send Request to info@restonlaw.com</a>
+              <a class="btn btn-outline" href="tel:+17034832810">Call (703) 483-2810</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="office-box">
+          <h3>Reston Office</h3>
+          <div class="office-meta">
+            <div>
+              <strong>Address</strong>
+              2100 Reston Parkway, Suite 450<br />
+              Reston, VA 20191
+            </div>
+            <div>
+              <strong>Telephone &amp; Fax</strong>
+              <a href="tel:+17034832810" style="text-decoration:underline;">(703) 483-2810</a> (Main)<br />
+              (703) 264-2226 (Fax)
+            </div>
+            <div>
+              <strong>Electronic Mail</strong>
+              <a href="mailto:info@restonlaw.com" style="text-decoration:underline;">info@restonlaw.com</a>
+            </div>
+            <div>
+              <strong>Office Hours</strong>
+              Monday &ndash; Friday, 9:00 AM &ndash; 5:00 PM ET
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="bar-disclaimer">
+        <strong>Legal Disclaimer:</strong> The use of the Internet for communication with Reston Law Group, LLP or any individual member of the firm does not establish an attorney-client relationship. Confidential or time-sensitive information should not be sent to us until an attorney-client relationship has been established. Unsolicited information sent to the firm will not be considered confidential and may not receive a response.
+      </div>
+      <div class="footer-row">
+        <div>&copy; 2026 Reston Law Group, LLP &middot; 2100 Reston Parkway, Suite 450, Reston, VA 20191</div>
+        <div>Redesign Concept Preview</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const navToggle = document.getElementById('navToggle');
+      const siteNav = document.getElementById('siteNav');
+      navToggle.addEventListener('click', () => {
+        const open = siteNav.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(open));
+      });
+
+      const DATA = {
+        corporate: {
+          title: 'Corporate & General Business Law',
+          desc: 'Operational outside counsel for emerging growth companies, closely held corporations, and established enterprises across commercial transactions and governance.',
+          items: [
+            'Mergers & Acquisitions',
+            'Corporate Governance & Finance',
+            'Business Formation & Restructurings',
+            'Contract & Agreement Drafting',
+            'Commercial Real Estate Purchase & Sale',
+            'Office, Retail, Industrial & Data Center Leases'
+          ],
+          selectVal: 'Corporate & General Business Law'
+        },
+        govcon: {
+          title: 'Government Contracts',
+          desc: 'Seasoned federal contracting counsel advising contractors on every phase of doing business with the U.S. government.',
+          items: [
+            'Qualification & Registration',
+            'Federal Contracting & Teaming Agreements',
+            'FAR / DFARS Regulatory Compliance',
+            'Bid Protests & Claims',
+            'Subcontracting & Prime Disputes',
+            'Public-Sector GC Advisory'
+          ],
+          selectVal: 'Government Contracts & Bid Protests'
+        },
+        ip: {
+          title: 'Intellectual Property Law',
+          desc: 'Comprehensive protection, licensing, and defense of the intangible assets driving technology and commercial enterprises.',
+          items: [
+            'Patent Prosecution & Patent Licensing',
+            'Trademark & Unfair Competition',
+            'Copyright & Software Licensing',
+            'Trade Secret & Know-How Protection',
+            'Technology Licensing',
+            'IP Litigation, Enforcement & Defense'
+          ],
+          selectVal: 'Intellectual Property & Licensing'
+        },
+        litigation: {
+          title: 'Business Litigation & Employment',
+          desc: 'Focused commercial dispute resolution in state and federal courts and arbitration forums, alongside practical workforce counsel.',
+          items: [
+            'Commercial & Contract Litigation',
+            'Arbitration & Dispute Resolution',
+            'Labor & Employment Law',
+            'Executive Agreements & Restrictive Covenants',
+            'Business Defense Representation',
+            'Tax Controversy'
+          ],
+          selectVal: 'Business Litigation & Employment'
+        },
+        estates: {
+          title: 'Estates, Business Succession & Tax',
+          desc: 'Integrated wealth preservation, continuity planning, and tax strategy tailored for business owners and families.',
+          items: [
+            'Trusts & Estate Planning',
+            'Business Succession Planning',
+            'Buy-Sell Agreements',
+            'Tax Planning & Structuring',
+            'Tax Controversy Resolution',
+            'Multi-Generational Asset Transition'
+          ],
+          selectVal: 'Estates, Succession & Tax Planning'
+        }
+      };
+
+      const tabs = document.querySelectorAll('.practice-tab');
+      const panelTitle = document.getElementById('panelTitle');
+      const panelDesc = document.getElementById('panelDesc');
+      const panelList = document.getElementById('panelList');
+      const panelCta = document.getElementById('panelCta');
+      const matterSelect = document.getElementById('matterArea');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.dataset.practice;
+          const d = DATA[key];
+          tabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+          panelTitle.textContent = d.title;
+          panelDesc.textContent = d.desc;
+          panelList.innerHTML = d.items.map(i => `<li>${i}</li>`).join('');
+          panelCta.textContent = `Request ${tab.textContent.split('&')[0].trim()} Consultation`;
+          panelCta.dataset.area = d.selectVal;
+        });
+      });
+
+      panelCta.addEventListener('click', () => {
+        if (panelCta.dataset.area) matterSelect.value = panelCta.dataset.area;
+      });
+
+      const form = document.getElementById('consultForm');
+      const confirmBox = document.getElementById('consultConfirm');
+      const confirmTitle = document.getElementById('confirmTitle');
+      const confirmBody = document.getElementById('confirmBody');
+      const sendEmail = document.getElementById('sendConsultEmail');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const company = document.getElementById('company').value.trim() || 'Individual / Not specified';
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const area = matterSelect.value;
+        const format = document.getElementById('meetingFormat').value;
+        const slot = document.getElementById('timeSlot').value;
+        const summary = document.getElementById('summary').value.trim() || 'Initial consultation requested';
+        const consent = document.getElementById('consentCheck').checked;
+
+        if (!name || !email || !phone || !consent) {
+          confirmTitle.textContent = 'Required Information Missing';
+          confirmBody.textContent = 'Please provide your name, email, phone number, and confirm the disclaimer acknowledgment before continuing.';
+          confirmBox.classList.add('show');
+          return;
+        }
+
+        const ref = 'RLG-' + Math.floor(10000 + Math.random() * 90000);
+        const subj = encodeURIComponent(`[${ref}] Consultation Request — ${area}`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nPractice Area: ${area}\nPreferred Format: ${format}\nPreferred Window: ${slot}\nName: ${name}\nOrganization: ${company}\nPhone: ${phone}\nEmail: ${email}\nGeneral Inquiry: ${summary}\nDisclaimer Acknowledged: Yes`
+        );
+        sendEmail.href = `mailto:info@restonlaw.com?subject=${subj}&body=${body}`;
+        confirmTitle.textContent = `Consultation Request Prepared (${ref})`;
+        confirmBody.textContent = `${area} (${format}, ${slot}). Click below to transmit your non-confidential request directly to info@restonlaw.com, or call (703) 483-2810 during office hours.`;
+        confirmBox.classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

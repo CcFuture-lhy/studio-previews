@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All in the Family Plumbing | 24/7 Houston &amp; Cypress Master Plumber (RMPL #21138)</title>
+  <meta name="description" content="Family & veteran-owned Houston plumbing with 48+ years experience. Zero trip or service fees, free estimates, 24/7 emergency dispatch, water heaters, and Class A PEX whole-house re-pipes. Texas RMPL #21138." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #0B1F33;
+      --navy-900: #112D48;
+      --navy-700: #1E4973;
+      --amber: #C94E18;
+      --amber-dark: #A83E10;
+      --steel: #EAF0F5;
+      --bg: #F8FAFC;
+      --white: #FFFFFF;
+      --ink: #0F1E2E;
+      --muted: #495A6B;
+      --border: #D5E0EA;
+      --radius: 8px;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* 24/7 Emergency Bar */
+    .dispatch-bar {
+      background: var(--navy-950);
+      color: #E3ECF5;
+      font-size: 13px;
+    }
+    .dispatch-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 9px 0;
+    }
+    .live-dot {
+      display: inline-block;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #4ADE80;
+      margin-right: 8px;
+    }
+    .dispatch-bar a {
+      color: #FFFFFF;
+      font-weight: 600;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+    }
+    .brand-badge {
+      width: 40px; height: 40px;
+      border-radius: var(--radius);
+      background: var(--navy-900);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      line-height: 1.1;
+      color: var(--navy-950);
+    }
+    .brand span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    nav a:hover { color: var(--navy-950); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: var(--radius);
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s;
+      white-space: nowrap;
+    }
+    .btn-amber { background: var(--amber); color: #FFFFFF; }
+    .btn-amber:hover { background: var(--amber-dark); }
+    .btn-navy { background: var(--navy-900); color: #FFFFFF; }
+    .btn-navy:hover { background: var(--navy-950); }
+    .btn-outline-light { background: transparent; border-color: rgba(255,255,255,0.34); color: #FFFFFF; }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.1); }
+    .btn-outline { background: var(--white); border-color: var(--navy-900); color: var(--navy-900); }
+
+    .menu-btn {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--white);
+      align-items: center; justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero - Direct Dispatch Split */
+    .hero {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 68px 0 76px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 44px;
+      align-items: center;
+    }
+    .cred-strip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .cred-tag {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 4px;
+      background: rgba(255,255,255,0.1);
+      color: #E7F0F9;
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 4.4vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 18px;
+      max-width: 17ch;
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: #D2DFEC;
+      margin: 0 0 28px;
+      max-width: 54ch;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .promise-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .promise-row strong {
+      display: block;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 24px;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+    .promise-row span {
+      display: block;
+      font-size: 13px;
+      color: #B7C9DA;
+      margin-top: 4px;
+    }
+
+    /* Master Plumber Credential Card */
+    .license-card {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 30px;
+      border-top: 4px solid var(--amber);
+    }
+    .license-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 22px;
+      margin: 0 0 8px;
+      color: var(--navy-950);
+    }
+    .license-meta {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 22px;
+      font-size: 14px;
+    }
+    .license-meta li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .license-meta li strong { color: var(--navy-950); font-variant-numeric: tabular-nums; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      color: var(--navy-950);
+    }
+    .sub-copy {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 0 36px;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .srv-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+    .srv-card h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 21px;
+      margin: 0 0 10px;
+      color: var(--navy-950);
+    }
+    .srv-card p {
+      margin: 0 0 16px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .srv-action {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--amber);
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+    }
+    .srv-action:hover { text-decoration: underline; }
+
+    /* Verified Customer Review + Areas */
+    .proof-band {
+      background: var(--steel);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .proof-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .quote-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-900);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    .quote-box blockquote {
+      margin: 0 0 12px;
+      font-size: 16px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .quote-box cite {
+      font-style: normal;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .area-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .area-chip {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 13px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--navy-950);
+    }
+
+    /* Dispatch & Free Quote Form */
+    .dispatch-section { background: var(--white); }
+    .dispatch-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 44px;
+      align-items: start;
+    }
+    .form-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+    .urgency-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .urg-btn {
+      min-height: 46px;
+      border-radius: var(--radius);
+      border: 1px solid #C2D1DF;
+      background: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy-950);
+      cursor: pointer;
+    }
+    .urg-btn[aria-pressed="true"] {
+      background: var(--amber);
+      border-color: var(--amber);
+      color: #FFFFFF;
+    }
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .field label { font-size: 13px; font-weight: 600; color: var(--navy-950); }
+    .field input, .field select, .field textarea {
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid #C2D1DF;
+      border-radius: var(--radius);
+      font-size: 15px;
+      background: var(--white);
+      color: var(--ink);
+      width: 100%;
+    }
+    .field textarea { min-height: 84px; resize: vertical; }
+
+    .result-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px;
+      background: #EEF6F1;
+      border: 1px solid #2A7D4F;
+      border-radius: var(--radius);
+      font-size: 14px;
+    }
+    .result-box.show { display: block; }
+
+    .direct-box {
+      background: var(--navy-950);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+    .direct-box h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 24px;
+      margin: 0 0 10px;
+    }
+    .direct-box p { color: #C5D5E4; margin: 0 0 22px; font-size: 15px; }
+    .direct-phone {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: inline-block;
+      margin-bottom: 18px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    footer {
+      background: var(--navy-950);
+      color: #B6C7D8;
+      padding: 40px 0;
+      font-size: 13px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .proof-grid, .dispatch-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 76px;
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 24px 20px;
+        gap: 6px;
+      }
+      nav.open { display: flex; }
+      .header-cta { display: none; }
+      .menu-btn { display: inline-flex; }
+      .services-grid, .promise-row, .row-2, .urgency-bar { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 56px; }
+      section { padding: 52px 0; }
+      .form-box, .license-card, .direct-box { padding: 22px 18px; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="dispatch-bar">
+    <div class="container dispatch-inner">
+      <div><span class="live-dot" aria-hidden="true"></span>24/7 Emergency Plumbing Dispatch &middot; Never Any Trip or Service Fees</div>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <a href="tel:+18322857061">Call or Text: (832) 285-7061</a>
+        <a href="mailto:service@allinthefamilyplumbing.com">service@allinthefamilyplumbing.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+          </svg>
+        </span>
+        <div>
+          <strong>All in the Family Plumbing</strong>
+          <span>Family &amp; Veteran Owned &middot; TX RMPL #21138</span>
+        </div>
+      </a>
+
+      <nav id="plumbNav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#reviews">Neighborhood Reviews</a>
+        <a href="#areas">Service Areas</a>
+        <a href="#dispatch">Free Estimate</a>
+      </nav>
+
+      <a class="btn btn-amber header-cta" href="tel:+18322857061">Call (832) 285-7061</a>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="plumbNav" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="cred-strip">
+            <span class="cred-tag">Family &amp; Veteran Owned</span>
+            <span class="cred-tag">Nextdoor Favorite 2017&ndash;2026</span>
+          </div>
+          <h1>Honest Houston Plumbing With Zero Trip Fees and 48+ Years of Craft.</h1>
+          <p class="hero-lead">
+            Led by Texas Responsible Master Plumber Mark Phillippe (RMPL #21138). Free upfront estimates on water heaters, whole-house Class A PEX re-pipes, leak detection, and 24/7 emergency repairs.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-amber" href="#dispatch">Schedule Free Estimate</a>
+            <a class="btn btn-outline-light" href="tel:+18322857061">24/7 Call or Text: (832) 285-7061</a>
+          </div>
+          <div class="promise-row">
+            <div>
+              <strong>$0</strong>
+              <span>Trip or service call fees &mdash; ever</span>
+            </div>
+            <div>
+              <strong>48+ Yrs</strong>
+              <span>Master plumbing industry experience</span>
+            </div>
+            <div>
+              <strong>9 Years</strong>
+              <span>Nextdoor Neighborhood Favorite (2017&ndash;2026)</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="license-card" aria-label="Master plumber license verification">
+          <h2>Licensed &amp; Insured Texas Master Plumber</h2>
+          <p style="margin:0; font-size:14px; color:var(--muted);">
+            Every residential, commercial, and multi-family job is backed by direct Master Plumber oversight and guaranteed workmanship.
+          </p>
+          <ul class="license-meta">
+            <li><span>Responsible Master Plumber</span><strong>Mark Phillippe</strong></li>
+            <li><span>Texas License</span><strong>RMPL #21138</strong></li>
+            <li><span>Availability</span><strong>24 Hours / 7 Days</strong></li>
+            <li><span>Estimates &amp; Trip Fee</span><strong>100% Free</strong></li>
+            <li><span>Office</span><strong>12218 Jones Rd, Ste D #119, Houston</strong></li>
+          </ul>
+          <a class="btn btn-navy" href="#dispatch" style="width:100%;">Request Free Quote Now</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Core Residential &amp; Commercial Plumbing Services</h2>
+        <p class="sub-copy">Straightforward diagnostics, quality materials, and clear upfront quotes before work begins.</p>
+
+        <div class="services-grid">
+          <article class="srv-card">
+            <h3>Whole-House Re-Pipes (Class A PEX)</h3>
+            <p>Dealing with aging galvanized pipes, rusty water, or low water pressure? Our licensed technicians replace failing lines with durable Class A PEX piping cleanly and efficiently.</p>
+            <a class="srv-action" href="#dispatch" data-service="Whole-House Class A PEX Re-Pipe">Request free re-pipe estimate</a>
+          </article>
+
+          <article class="srv-card">
+            <h3>Tank &amp; Tankless Water Heaters</h3>
+            <p>Cold showers or a leaking tank? We repair and install both conventional tank and high-efficiency tankless water heaters sized to your household demand.</p>
+            <a class="srv-action" href="#dispatch" data-service="Water Heater Repair / Replacement">Schedule water heater quote</a>
+          </article>
+
+          <article class="srv-card">
+            <h3>24/7 Emergency Plumbing Dispatch</h3>
+            <p>Burst pipe, active leak, or sudden backup? Call or text anytime day or night for rapid licensed response across Cypress and Greater North Houston.</p>
+            <a class="srv-action" href="#dispatch" data-service="24/7 Emergency Plumbing Repair">Dispatch emergency plumber</a>
+          </article>
+
+          <article class="srv-card">
+            <h3>Leak Detection, Fixtures &amp; Sewer Lines</h3>
+            <p>From locating hidden slab or wall leaks to faucet installations, drain clearing, and complete sewer line replacements for homes and multi-family properties.</p>
+            <a class="srv-action" href="#dispatch" data-service="Leak Detection / General Plumbing">Request service estimate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-band" id="reviews">
+      <div class="container proof-grid">
+        <div>
+          <h2>Recognized by Neighbors Across Houston &amp; Cypress</h2>
+          <p class="sub-copy" style="margin-bottom:24px;">
+            Voted a Nextdoor Neighborhood Favorite nine consecutive years (2017&ndash;2026) by homeowners across Cypress and Northwest Houston.
+          </p>
+
+          <div class="quote-box">
+            <blockquote>&ldquo;Mark did a re-pipe on my house and saved me a ton of money compared to the competition. Estimates ranged from $15K to $40K and Mark did it for $9K.&rdquo;</blockquote>
+            <cite>&mdash; Charles C., Houston, TX (Verified customer review)</cite>
+          </div>
+
+          <div class="quote-box" style="margin-bottom:0;">
+            <blockquote>&ldquo;I had no hot water and didn&rsquo;t know who to call. I called Mark and Jake and they found the problem. They installed a new water heater and it works GREAT!&rdquo;</blockquote>
+            <cite>&mdash; Verified Houston Water Heater Customer</cite>
+          </div>
+        </div>
+
+        <div id="areas">
+          <h2>North &amp; Northwest Houston Service Areas</h2>
+          <p class="sub-copy" style="margin-bottom:20px;">
+            Based on Jones Road in Houston (77070), our licensed plumbers serve homes and commercial properties throughout the region:
+          </p>
+          <div class="area-chips">
+            <span class="area-chip">Cypress</span>
+            <span class="area-chip">Northwest Houston</span>
+            <span class="area-chip">North Houston</span>
+            <span class="area-chip">Houston</span>
+            <span class="area-chip">Spring</span>
+            <span class="area-chip">Tomball</span>
+            <span class="area-chip">Jersey Village</span>
+            <span class="area-chip">The Woodlands</span>
+            <span class="area-chip">Magnolia</span>
+            <span class="area-chip">Pinehurst</span>
+            <span class="area-chip">Conroe</span>
+            <span class="area-chip">Montgomery</span>
+            <span class="area-chip">Katy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dispatch-section" id="dispatch">
+      <div class="container dispatch-grid">
+        <div class="form-box">
+          <h2 style="font-size:28px; margin-bottom:6px;">Request Service or a Free Estimate</h2>
+          <p style="margin:0 0 20px; font-size:14px; color:var(--muted);">No trip fee. No service fee. Tell us what you need and we&rsquo;ll follow up directly.</p>
+
+          <form id="dispatchForm" novalidate>
+            <div class="urgency-bar" role="group" aria-label="Request urgency">
+              <button type="button" class="urg-btn" aria-pressed="true" data-urg="Free Estimate / Scheduled Service">Free Estimate / Scheduled</button>
+              <button type="button" class="urg-btn" aria-pressed="false" data-urg="24/7 Emergency — Urgent">24/7 Emergency Now</button>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="serviceType">Plumbing Service Needed</label>
+                <select id="serviceType">
+                  <option value="Water Heater Repair / Replacement">Water Heater (Tank / Tankless)</option>
+                  <option value="Whole-House Class A PEX Re-Pipe">Whole-House PEX Re-Pipe</option>
+                  <option value="24/7 Emergency Plumbing Repair">Emergency Leak / Pipe Burst</option>
+                  <option value="Leak Detection / General Plumbing">Leak Detection / Fixtures / Sewer</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cityArea">City / Neighborhood</label>
+                <select id="cityArea">
+                  <option value="Cypress">Cypress</option>
+                  <option value="Northwest Houston">Northwest Houston</option>
+                  <option value="Spring / Tomball">Spring / Tomball</option>
+                  <option value="The Woodlands / Conroe">The Woodlands / Conroe</option>
+                  <option value="Katy / Jersey Village">Katy / Jersey Village</option>
+                  <option value="Magnolia / Montgomery / Other">Magnolia / Montgomery / Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="cName">Your Name</label>
+                <input id="cName" type="text" placeholder="Full name" required />
+              </div>
+              <div class="field">
+                <label for="cPhone">Phone (Call or Text)</label>
+                <input id="cPhone" type="tel" placeholder="(832) 555-0190" required />
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label for="cEmail">Email Address</label>
+                <input id="cEmail" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="cAddress">Street Address &amp; ZIP</label>
+                <input id="cAddress" type="text" placeholder="Street address, TX 77070" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cDetails">Describe the Plumbing Issue</label>
+              <textarea id="cDetails" placeholder="e.g., 50-gallon water heater leaking from base, or interested in a whole-house PEX re-pipe quote..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-amber" style="width:100%;">Prepare Zero-Fee Dispatch Request</button>
+          </form>
+
+          <div class="result-box" id="dispatchResult" role="status" aria-live="polite">
+            <strong id="resHead" style="display:block; margin-bottom:6px; font-size:16px;">Dispatch Ticket Ready</strong>
+            <p id="resBody" style="margin:0 0 12px;"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a id="resMailto" class="btn btn-navy" style="min-height:42px; font-size:14px;" href="mailto:service@allinthefamilyplumbing.com">Email Dispatch Team</a>
+              <a class="btn btn-amber" style="min-height:42px; font-size:14px;" href="tel:+18322857061">Call/Text (832) 285-7061</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="direct-box">
+          <h3>Need Immediate Help?</h3>
+          <p>For active leaks, burst pipes, or no hot water, call or text our Houston line directly 24 hours a day.</p>
+          <a class="direct-phone" href="tel:+18322857061">(832) 285-7061</a>
+          <div style="font-size:14px; color:#D2DFEC; display:grid; gap:10px; border-top:1px solid rgba(255,255,255,0.14); padding-top:18px;">
+            <div><strong>Email:</strong> <a href="mailto:service@allinthefamilyplumbing.com" style="text-decoration:underline;">service@allinthefamilyplumbing.com</a></div>
+            <div><strong>Office:</strong> 12218 Jones Road, Suite D #119, Houston, TX 77070</div>
+            <div><strong>License:</strong> Texas Responsible Master Plumber License (RMPL) #21138</div>
+            <div style="font-size:12px; color:#9FB4C8; margin-top:4px;">
+              Regulated by the Texas State Board of Plumbing Examiners, PO Box 4200, Austin, TX 78765 &middot; (800) 845-6584
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 All in the Family Plumbing &middot; Texas RMPL #21138 &middot; Houston, TX</div>
+      <div>Redesign Concept Preview</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('menuBtn');
+      const nav = document.getElementById('plumbNav');
+      btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+
+      let urgency = 'Free Estimate / Scheduled Service';
+      document.querySelectorAll('.urg-btn').forEach(b => {
+        b.addEventListener('click', () => {
+          urgency = b.dataset.urg;
+          document.querySelectorAll('.urg-btn').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        });
+      });
+
+      document.querySelectorAll('[data-service]').forEach(a => {
+        a.addEventListener('click', () => {
+          document.getElementById('serviceType').value = a.dataset.service;
+        });
+      });
+
+      const form = document.getElementById('dispatchForm');
+      const resBox = document.getElementById('dispatchResult');
+      const resHead = document.getElementById('resHead');
+      const resBody = document.getElementById('resBody');
+      const resMail = document.getElementById('resMailto');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('cName').value.trim();
+        const phone = document.getElementById('cPhone').value.trim();
+        const email = document.getElementById('cEmail').value.trim();
+        const addr = document.getElementById('cAddress').value.trim();
+        const srv = document.getElementById('serviceType').value;
+        const area = document.getElementById('cityArea').value;
+        const notes = document.getElementById('cDetails').value.trim() || 'Free estimate requested';
+
+        if (!name || !phone || !addr) {
+          resHead.textContent = 'Please complete your name, phone, and street address';
+          resBody.textContent = 'We need your phone number and Houston-area address to schedule your zero-trip-fee visit.';
+          resBox.classList.add('show');
+          return;
+        }
+
+        const ticket = 'AIF-' + Math.floor(10000 + Math.random() * 90000);
+        const subj = encodeURIComponent(`[${ticket}] ${urgency} — ${srv} (${area})`);
+        const body = encodeURIComponent(
+          `Ticket: ${ticket}\nUrgency: ${urgency}\nService: ${srv}\nArea: ${area}\nName: ${name}\nPhone: ${phone}\nEmail: ${email || 'Not provided'}\nAddress: ${addr}\nDetails: ${notes}`
+        );
+        resMail.href = `mailto:service@allinthefamilyplumbing.com?subject=${subj}&body=${body}`;
+        resHead.textContent = `Request Prepared (${ticket})`;
+        resBody.textContent = `${srv} in ${area} (${urgency}). Click "Email Dispatch Team" to send directly to service@allinthefamilyplumbing.com, or call/text (832) 285-7061 right now.`;
+        resBox.classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional Roofing Contractors, Inc. | Greater Boston Commercial, Slate &amp; Copper Roofing Since 1965</title>
+  <meta name="description" content="Owner-operated in Greater Boston since 1965. Certified Carlisle low-slope commercial roofing, historic slate, custom in-house copper fabrication, and 190-foot steeple restoration. Salem, MA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --slate-950: #151A1E;
+      --slate-900: #1D2429;
+      --slate-700: #3E4A52;
+      --slate-500: #606F79;
+      --stone-100: #F6F5F1;
+      --stone-200: #E9E6DE;
+      --white: #FFFFFF;
+      --patina: #1C5C4F;
+      --patina-dark: #14453B;
+      --copper: #A85728;
+      --copper-soft: #F6ECE5;
+      --border: #DDDAD1;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --max-w: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-950);
+      background: var(--stone-100);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Skip & Accessibility */
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--slate-950); color: var(--white);
+      padding: 10px 16px; border-radius: var(--radius-sm); z-index: 999;
+    }
+    .skip-link:focus { left: 12px; }
+    :focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+
+    /* Utility bar */
+    .utility-bar {
+      background: var(--slate-950);
+      color: #D7DFE3;
+      font-size: 13px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+    .utility-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .utility-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      color: #F2F4F5;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    .utility-links a:hover { color: #E2A985; }
+
+    /* Main Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 245, 241, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 76px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--slate-950);
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--slate-500);
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-links a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--slate-700);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--slate-950); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--patina);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: var(--patina-dark); }
+    .btn-copper {
+      background: var(--copper);
+      color: var(--white);
+    }
+    .btn-copper:hover { background: #8F4820; }
+    .btn-outline {
+      background: transparent;
+      border-color: var(--slate-900);
+      color: var(--slate-950);
+    }
+    .btn-outline:hover { background: var(--slate-950); color: var(--white); }
+    .btn-ghost-light {
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.28);
+      color: var(--white);
+    }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.16); }
+
+    .mobile-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      color: var(--slate-950);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero - Architectural Split with Slate & Copper Blueprint Grid */
+    .hero {
+      background: var(--slate-900);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      padding: 72px 0 80px;
+      border-bottom: 4px solid var(--copper);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #A8D5C9;
+      margin-bottom: 20px;
+    }
+    .hero-kicker::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--copper);
+    }
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(36px, 4.5vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+      margin: 0 0 22px;
+      max-width: 18ch;
+    }
+    .hero-lead {
+      font-size: 18px;
+      line-height: 1.65;
+      color: #D2DBE0;
+      margin: 0 0 32px;
+      max-width: 56ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .fact-val {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+    .fact-label {
+      font-size: 13px;
+      color: #B4C1C8;
+      margin-top: 6px;
+    }
+
+    /* Architectural Plate Card in Hero */
+    .hero-plate {
+      background: #14191D;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+    .plate-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+    .plate-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--white);
+    }
+    .plate-ref {
+      font-size: 13px;
+      color: #A8D5C9;
+      font-variant-numeric: tabular-nums;
+    }
+    .plate-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 20px;
+    }
+    .plate-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 20px;
+      font-size: 13px;
+      color: #C7D2D8;
+    }
+    .plate-specs div strong {
+      display: block;
+      color: var(--white);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    /* Section Base */
+    section { padding: 80px 0; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+    h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(28px, 3vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin: 0 0 10px;
+      color: var(--slate-950);
+    }
+    .section-sub {
+      font-size: 16px;
+      color: var(--slate-700);
+      max-width: 60ch;
+      margin: 0;
+    }
+
+    /* Services - Architectural Index Grid (No SaaS shadows) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 2px solid var(--slate-950);
+      border-left: 1px solid var(--border);
+      background: var(--white);
+    }
+    .service-cell {
+      padding: 32px 28px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .service-cell h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 21px;
+      margin: 0 0 12px;
+      color: var(--slate-950);
+      line-height: 1.25;
+    }
+    .service-cell p {
+      font-size: 15px;
+      color: var(--slate-700);
+      margin: 0 0 18px;
+    }
+    .service-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .service-bullets li {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate-700);
+      background: var(--stone-100);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+    .cell-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--patina);
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+    }
+    .cell-link:hover { color: var(--copper); text-decoration: underline; }
+
+    /* Capabilities & Manufacturers Band */
+    .trust-section {
+      background: var(--stone-200);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .split-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 56px;
+      align-items: start;
+    }
+    .supplier-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .supplier-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+    }
+    .supplier-item strong {
+      display: block;
+      font-size: 15px;
+      color: var(--slate-950);
+    }
+    .supplier-item span {
+      font-size: 13px;
+      color: var(--slate-500);
+    }
+
+    .town-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .town-chip {
+      font-size: 14px;
+      font-weight: 500;
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      color: var(--slate-900);
+    }
+
+    /* Interactive Inspection & Estimate Scheduler */
+    .estimator-section {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .estimator-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 48px;
+      align-items: start;
+    }
+    .estimator-aside {
+      background: var(--slate-900);
+      color: var(--white);
+      padding: 36px 32px;
+      border-radius: var(--radius-md);
+    }
+    .estimator-aside h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 24px;
+      margin: 0 0 12px;
+    }
+    .estimator-aside p {
+      color: #CDD6DC;
+      font-size: 15px;
+      margin: 0 0 24px;
+    }
+    .direct-contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      padding-top: 20px;
+    }
+    .direct-contact-list a, .direct-contact-list div {
+      font-size: 15px;
+      color: #F2F4F5;
+    }
+    .direct-contact-list span {
+      display: block;
+      font-size: 12px;
+      color: #A8D5C9;
+      margin-bottom: 2px;
+    }
+
+    .form-panel {
+      background: var(--stone-100);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate-900);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 14px;
+      border: 1px solid #C6C2B8;
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      font-size: 15px;
+      color: var(--slate-950);
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .scope-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .scope-pill {
+      min-height: 42px;
+      padding: 0 14px;
+      border: 1px solid #C6C2B8;
+      background: var(--white);
+      color: var(--slate-900);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .scope-pill[aria-pressed="true"] {
+      background: var(--patina);
+      border-color: var(--patina);
+      color: var(--white);
+    }
+
+    .confirmation-box {
+      display: none;
+      margin-top: 20px;
+      padding: 20px 22px;
+      background: #E9F3F0;
+      border: 1px solid var(--patina);
+      border-radius: var(--radius-sm);
+      color: var(--slate-950);
+    }
+    .confirmation-box.visible { display: block; }
+    .confirmation-box h4 {
+      margin: 0 0 8px;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 19px;
+      color: var(--patina-dark);
+    }
+    .confirmation-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--slate-950);
+      color: #C7D1D7;
+      padding: 56px 0 36px;
+      font-size: 14px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .footer-grid h4 {
+      font-family: 'Fraunces', Georgia, serif;
+      color: var(--white);
+      font-size: 17px;
+      margin: 0 0 12px;
+    }
+    .footer-grid ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .footer-grid a:hover { color: var(--white); text-decoration: underline; }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 24px;
+      font-size: 13px;
+      color: #8F9FA8;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid, .split-2, .estimator-layout, .footer-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 76px;
+        background: var(--stone-100);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 24px 24px;
+        gap: 8px;
+      }
+      .nav-links.open { display: flex; }
+      .header-cta { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .hero { padding: 48px 0 56px; }
+      .hero-facts { grid-template-columns: 1fr; gap: 16px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .supplier-list, .form-grid { grid-template-columns: 1fr; }
+      .form-panel { padding: 22px 18px; }
+      section { padding: 56px 0; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div>11 Franklin Street, Unit B, Salem, MA 01970 &nbsp;|&nbsp; Owner-operated since 1965</div>
+      <div class="utility-links">
+        <a href="tel:+19787446888">Call (978) 744-6888</a>
+        <a href="mailto:office@proroofingboston.com">office@proroofingboston.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Professional Roofing Contractors home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="4" fill="#1D2429"/>
+          <path d="M7 26L20 11L33 26" stroke="#A85728" stroke-width="2.6" stroke-linecap="square"/>
+          <path d="M12 26L20 17L28 26" stroke="#A8D5C9" stroke-width="2"/>
+          <line x1="7" y1="30" x2="33" y2="30" stroke="#F6F5F1" stroke-width="1.5"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Professional Roofing Contractors</span>
+          <span class="brand-sub">Commercial, Slate, Copper &amp; Steeple &middot; Greater Boston</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#craft">In-House Copper &amp; Credentials</a>
+        <a href="#areas">Service Areas</a>
+        <a href="#inspection">Request Inspection</a>
+      </nav>
+
+      <a class="btn btn-primary header-cta" href="#inspection">Schedule Site Inspection</a>
+
+      <button class="mobile-toggle" id="menuBtn" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-kicker">Owner-Operated in Greater Boston Since 1965</div>
+          <h1>Commercial, Slate, Custom Copper &amp; Steeple Roofing Built to Outlast Generations.</h1>
+          <p class="hero-lead">
+            From certified Carlisle low-slope systems on schools and warehouses to historic Vermont slate, in-house sheet metal copper work, and 190-foot steeple restoration across Eastern Massachusetts.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-copper" href="#inspection">Schedule a Roof Inspection</a>
+            <a class="btn btn-ghost-light" href="tel:+19787446888">Call (978) 744-6888</a>
+          </div>
+          <div class="hero-facts">
+            <div>
+              <div class="fact-val">1965</div>
+              <div class="fact-label">Owner-operated in Salem &amp; Greater Boston</div>
+            </div>
+            <div>
+              <div class="fact-val">190 ft+</div>
+              <div class="fact-label">In-house aerial lift reach for steeples &amp; towers</div>
+            </div>
+            <div>
+              <div class="fact-val">Carlisle</div>
+              <div class="fact-label">Certified low-slope commercial roof installer</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-plate" aria-label="Architectural capabilities overview">
+          <div class="plate-header">
+            <span class="plate-title">Salem Sheet Metal &amp; Slate Yard</span>
+            <span class="plate-ref">EST. 1965</span>
+          </div>
+          <svg class="plate-svg" viewBox="0 0 420 210" fill="none" role="img" aria-label="Architectural elevation drawing of slate roof, copper flashing, and steeple">
+            <rect width="420" height="210" rx="4" fill="#1A2126"/>
+            <g stroke="#2C3840" stroke-width="1">
+              <line x1="0" y1="42" x2="420" y2="42"/>
+              <line x1="0" y1="84" x2="420" y2="84"/>
+              <line x1="0" y1="126" x2="420" y2="126"/>
+              <line x1="0" y1="168" x2="420" y2="168"/>
+              <line x1="84" y1="0" x2="84" y2="210"/>
+              <line x1="168" y1="0" x2="168" y2="210"/>
+              <line x1="252" y1="0" x2="252" y2="210"/>
+              <line x1="336" y1="0" x2="336" y2="210"/>
+            </g>
+            <!-- Steeple silhouette -->
+            <path d="M298 22L318 86H278L298 22Z" fill="#1C5C4F" fill-opacity="0.45" stroke="#A8D5C9" stroke-width="1.5"/>
+            <line x1="298" y1="10" x2="298" y2="22" stroke="#E2A985" stroke-width="2"/>
+            <line x1="293" y1="15" x2="303" y2="15" stroke="#E2A985" stroke-width="2"/>
+            <rect x="281" y="86" width="34" height="36" stroke="#8FA3AE" stroke-width="1.4" fill="#232D34"/>
+            <!-- Historic pitched slate roof -->
+            <polygon points="36,162 152,78 268,162" fill="#263138" stroke="#F6F5F1" stroke-width="1.6"/>
+            <line x1="68" y1="139" x2="236" y2="139" stroke="#6E818C" stroke-width="1"/>
+            <line x1="94" y1="120" x2="210" y2="120" stroke="#6E818C" stroke-width="1"/>
+            <line x1="120" y1="101" x2="184" y2="101" stroke="#6E818C" stroke-width="1"/>
+            <!-- Copper ridge & valley flashing callouts -->
+            <line x1="152" y1="78" x2="268" y2="162" stroke="#D9824C" stroke-width="2.5"/>
+            <rect x="268" y="122" width="116" height="40" fill="#202A30" stroke="#A8D5C9" stroke-width="1.5"/>
+            <line x1="268" y1="122" x2="384" y2="122" stroke="#A8D5C9" stroke-width="2.5"/>
+            <line x1="20" y1="162" x2="400" y2="162" stroke="#5A6C76" stroke-width="1.5"/>
+            <!-- Labels -->
+            <text x="36" y="188" fill="#B6C4CC" font-size="11" font-family="Plus Jakarta Sans, sans-serif">VERMONT SLATE &amp; COPPER RIDGE</text>
+            <text x="268" y="188" fill="#A8D5C9" font-size="11" font-family="Plus Jakarta Sans, sans-serif">EPDM / TPO &amp; STEEPLE</text>
+          </svg>
+          <div class="plate-specs">
+            <div>
+              <strong>Warehouse &amp; Shop</strong>
+              11 Franklin St, Unit B, Salem, MA
+            </div>
+            <div>
+              <strong>Direct Dispatch</strong>
+              978-744-6888 &middot; patrick@proroofingboston.com
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Specialized Roofing &amp; Architectural Metal Services</h2>
+            <p class="section-sub">Six core disciplines executed by our regional Salem-based crews for commercial owners, facility managers, institutions, and historic residences.</p>
+          </div>
+          <a class="btn btn-outline" href="#inspection">Get a Project Estimate</a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-cell">
+            <div>
+              <h3>Commercial &amp; Industrial Low-Slope</h3>
+              <p>Certified Carlisle Roof System Installer with over 40 years of low-slope experience across schools, warehouses, gymnasiums, commercial offices, and religious buildings.</p>
+              <ul class="service-bullets">
+                <li>EPDM &amp; Rubber</li>
+                <li>PVC &amp; TPO</li>
+                <li>Built-Up (BUR)</li>
+                <li>Standing Seam</li>
+                <li>Spot Leak Service</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Commercial & Industrial Low-Slope">Request commercial bid</a>
+          </article>
+
+          <article class="service-cell">
+            <div>
+              <h3>Slate Roof Specialists</h3>
+              <p>Ongoing maintenance, repair, and full restoration on hundreds of historical, commercial, religious, and residential slate roofs across Eastern Massachusetts.</p>
+              <ul class="service-bullets">
+                <li>In-Stock Slate Inventory</li>
+                <li>Color &amp; Size Matching</li>
+                <li>Vermont Slate</li>
+                <li>Historic Preservation</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Slate Roof Repair / Replacement">Schedule slate assessment</a>
+          </article>
+
+          <article class="service-cell">
+            <div>
+              <h3>Custom Copper Fabrication</h3>
+              <p>In-house sheet metal shop specializing in precision cutting, braking, and soldering so architectural copper lasts for decades.</p>
+              <ul class="service-bullets">
+                <li>Copper Gutters &amp; Downspouts</li>
+                <li>Valley &amp; Chimney Flashing</li>
+                <li>Cornice &amp; Wall Caps</li>
+                <li>Ornamental Boxes &amp; Crosses</li>
+                <li>Gold Leafing</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Custom Copper & Sheet Metal">Request copper fabrication</a>
+          </article>
+
+          <article class="service-cell">
+            <div>
+              <h3>Steeple Repair &amp; Restoration</h3>
+              <p>Routine maintenance or emergency stabilization with no height limitations. We operate aerial lifts reaching over 190 feet or stage structures safely and rapidly.</p>
+              <ul class="service-bullets">
+                <li>190&rsquo; Aerial Lifts</li>
+                <li>Emergency Stabilization</li>
+                <li>Sheet Metal &amp; Carpentry</li>
+                <li>Waterproofing &amp; Painting</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Steeple Repair & Restoration">Plan steeple inspection</a>
+          </article>
+
+          <article class="service-cell">
+            <div>
+              <h3>Spanish Tile Roofing</h3>
+              <p>Dedicated repair and maintenance for commercial and residential clay and Spanish tile roofs throughout Greater Boston and the North Shore.</p>
+              <ul class="service-bullets">
+                <li>Tile Replacement</li>
+                <li>Underlayment Renewal</li>
+                <li>Flashing Refurbishment</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Spanish Tile Roofing">Request tile inspection</a>
+          </article>
+
+          <article class="service-cell">
+            <div>
+              <h3>Asphalt Shingle &amp; Flashing Systems</h3>
+              <p>Complete roof replacements and curb, HVAC pipe penetration, skylight, and elevator penthouse flashing refurbishments backed by GAF shingle systems.</p>
+              <ul class="service-bullets">
+                <li>GAF Shingle Systems</li>
+                <li>Curb &amp; HVAC Flashing</li>
+                <li>Ventilation Upgrades</li>
+              </ul>
+            </div>
+            <a class="cell-link" href="#inspection" data-pick="Asphalt Shingle / Flashing">Request roof estimate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-section" id="craft">
+      <div class="container split-2">
+        <div>
+          <h2>Trusted Material Partners &amp; Certified Systems</h2>
+          <p class="section-sub">
+            We fabricate custom metal in our Salem shop and install proven roofing assemblies from industry-leading manufacturers and regional quarries.
+          </p>
+          <div class="supplier-list">
+            <div class="supplier-item">
+              <strong>Carlisle SynTec Systems</strong>
+              <span>Certified Low-Slope &amp; EPDM Installer</span>
+            </div>
+            <div class="supplier-item">
+              <strong>Vermont Slate Company</strong>
+              <span>Matched natural slate colors &amp; sizes</span>
+            </div>
+            <div class="supplier-item">
+              <strong>GAF Roof Systems</strong>
+              <span>Architectural shingle assemblies</span>
+            </div>
+            <div class="supplier-item">
+              <strong>Coastal Metal &amp; Beacon</strong>
+              <span>Architectural copper &amp; commercial supply</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="areas">
+          <h2>Serving Greater Boston &amp; Eastern New England</h2>
+          <p class="section-sub">
+            From our centrally located warehouse in Salem, MA, our regional workforce mobilizes quickly across Eastern Massachusetts and surrounding communities.
+          </p>
+          <div class="town-chips" aria-label="Primary service communities">
+            <span class="town-chip">Boston</span>
+            <span class="town-chip">Cambridge</span>
+            <span class="town-chip">Brookline</span>
+            <span class="town-chip">Newton</span>
+            <span class="town-chip">Wellesley</span>
+            <span class="town-chip">Chestnut Hill</span>
+            <span class="town-chip">Belmont</span>
+            <span class="town-chip">Winchester</span>
+            <span class="town-chip">Andover</span>
+            <span class="town-chip">North Andover</span>
+            <span class="town-chip">Beverly</span>
+            <span class="town-chip">Salem</span>
+            <span class="town-chip">Hingham</span>
+            <span class="town-chip">Cohasset</span>
+            <span class="town-chip">Natick</span>
+            <span class="town-chip">Allston</span>
+            <span class="town-chip">Georgetown</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimator-section" id="inspection">
+      <div class="container estimator-layout">
+        <div class="estimator-aside">
+          <h3>Request an On-Site Roof Inspection or Estimate</h3>
+          <p>
+            Tell us about your roof system, building location, and timeline. Our Salem estimating office responds promptly to schedule a site walk or emergency leak response.
+          </p>
+          <div class="direct-contact-list">
+            <div>
+              <span>Main Office &amp; Dispatch</span>
+              <a href="tel:+19787446888"><strong>(978) 744-6888</strong></a>
+            </div>
+            <div>
+              <span>Office Email</span>
+              <a href="mailto:office@proroofingboston.com">office@proroofingboston.com</a>
+            </div>
+            <div>
+              <span>Project Estimating</span>
+              <a href="mailto:patrick@proroofingboston.com">patrick@proroofingboston.com</a>
+            </div>
+            <div>
+              <span>Warehouse &amp; Sheet Metal Shop</span>
+              11 Franklin Street, Unit B, Salem, MA 01970
+            </div>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <form id="inspectionForm" novalidate>
+            <div class="form-grid">
+              <div class="field full">
+                <label>Primary Roofing Discipline</label>
+                <div class="scope-pills" id="scopePills" role="group" aria-label="Primary Roofing Discipline">
+                  <button type="button" class="scope-pill" aria-pressed="true" data-value="Commercial & Industrial Low-Slope">Commercial Low-Slope</button>
+                  <button type="button" class="scope-pill" aria-pressed="false" data-value="Slate Roof Repair / Replacement">Historic Slate</button>
+                  <button type="button" class="scope-pill" aria-pressed="false" data-value="Custom Copper & Sheet Metal">Custom Copper</button>
+                  <button type="button" class="scope-pill" aria-pressed="false" data-value="Steeple Repair & Restoration">Steeple / Aerial Lift</button>
+                  <button type="button" class="scope-pill" aria-pressed="false" data-value="Spanish Tile Roofing">Spanish Tile</button>
+                  <button type="button" class="scope-pill" aria-pressed="false" data-value="Asphalt Shingle / Flashing">Shingle &amp; Flashing</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="clientName">Your Name</label>
+                <input id="clientName" name="clientName" type="text" placeholder="Full name or facility manager" required />
+              </div>
+              <div class="field">
+                <label for="clientPhone">Phone Number</label>
+                <input id="clientPhone" name="clientPhone" type="tel" placeholder="(617) 555-0140" required />
+              </div>
+
+              <div class="field">
+                <label for="clientEmail">Email Address</label>
+                <input id="clientEmail" name="clientEmail" type="email" placeholder="name@organization.com" required />
+              </div>
+              <div class="field">
+                <label for="town">Building City / Town</label>
+                <input id="town" name="town" type="text" placeholder="e.g., Boston, Wellesley, Salem" required />
+              </div>
+
+              <div class="field">
+                <label for="urgency">Timeline / Urgency</label>
+                <select id="urgency" name="urgency">
+                  <option value="Active Leak / Emergency Dispatch">Active Leak — Urgent Inspection</option>
+                  <option value="Planned Replacement (1–3 Months)" selected>Planned Replacement or Restoration</option>
+                  <option value="Annual Maintenance / Budget Bid">Maintenance Program / Budget Bid</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="preferredDate">Preferred Inspection Date</label>
+                <input id="preferredDate" name="preferredDate" type="date" />
+              </div>
+
+              <div class="field full">
+                <label for="notes">Building Type &amp; Roof Notes</label>
+                <textarea id="notes" name="notes" placeholder="Building height, roof material, known leak areas, or architectural drawings available..."></textarea>
+              </div>
+
+              <div class="field full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Prepare Inspection Request</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="confirmation-box" id="confirmBox" role="status" aria-live="polite">
+            <h4 id="confirmHeading">Inspection Request Ready</h4>
+            <p id="confirmSummary" style="margin:0; font-size:14px;"></p>
+            <div class="confirmation-actions">
+              <a id="mailtoDispatch" class="btn btn-primary" href="mailto:office@proroofingboston.com">Send Directly via Email</a>
+              <a class="btn btn-outline" href="tel:+19787446888">Call Salem Office (978) 744-6888</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Professional Roofing Contractors, Inc.</h4>
+          <p style="margin:0 0 12px; max-width:44ch;">
+            Expert commercial, institutional, and historic residential roofing across Greater Boston and Eastern New England. Owner-operated since 1965.
+          </p>
+          <div>11 Franklin Street, Unit B, Salem, MA 01970</div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Commercial &amp; Industrial Low-Slope</a></li>
+            <li><a href="#services">Slate Roof Specialists</a></li>
+            <li><a href="#services">Custom Copper &amp; Sheet Metal</a></li>
+            <li><a href="#services">Steeple Repair &amp; Restoration</a></li>
+            <li><a href="#services">Spanish Tile &amp; Asphalt Shingles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <ul>
+            <li><a href="tel:+19787446888">Phone: (978) 744-6888</a></li>
+            <li><a href="mailto:office@proroofingboston.com">office@proroofingboston.com</a></li>
+            <li><a href="mailto:patrick@proroofingboston.com">patrick@proroofingboston.com</a></li>
+            <li><a href="#inspection">Schedule On-Site Inspection</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Professional Roofing Contractors, Inc. &middot; Salem, Massachusetts</div>
+        <div>Redesign Concept Preview</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const menuBtn = document.getElementById('menuBtn');
+      const navMenu = document.getElementById('navMenu');
+      if (menuBtn && navMenu) {
+        menuBtn.addEventListener('click', () => {
+          const open = navMenu.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', String(open));
+        });
+        navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+          navMenu.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }));
+      }
+
+      let selectedScope = 'Commercial & Industrial Low-Slope';
+      const pills = document.querySelectorAll('#scopePills .scope-pill');
+      function selectScope(val) {
+        selectedScope = val;
+        pills.forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.value === val)));
+      }
+      pills.forEach(btn => btn.addEventListener('click', () => selectScope(btn.dataset.value)));
+
+      document.querySelectorAll('[data-pick]').forEach(link => {
+        link.addEventListener('click', () => selectScope(link.dataset.pick));
+      });
+
+      const form = document.getElementById('inspectionForm');
+      const confirmBox = document.getElementById('confirmBox');
+      const confirmHeading = document.getElementById('confirmHeading');
+      const confirmSummary = document.getElementById('confirmSummary');
+      const mailtoLink = document.getElementById('mailtoDispatch');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('clientName').value.trim();
+        const phone = document.getElementById('clientPhone').value.trim();
+        const email = document.getElementById('clientEmail').value.trim();
+        const town = document.getElementById('town').value.trim();
+        const urgency = document.getElementById('urgency').value;
+        const prefDate = document.getElementById('preferredDate').value || 'First available weekday';
+        const notes = document.getElementById('notes').value.trim() || 'None provided';
+
+        if (!name || !phone || !email || !town) {
+          confirmHeading.textContent = 'Please complete your contact details';
+          confirmSummary.textContent = 'Enter your name, phone number, email address, and building city so our estimating team can reach you.';
+          confirmBox.classList.add('visible');
+          return;
+        }
+
+        const ref = 'PRC-' + Math.floor(10000 + Math.random() * 90000);
+        const subject = encodeURIComponent(`[${ref}] Roof Inspection Request — ${selectedScope} (${town})`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\n` +
+          `Discipline: ${selectedScope}\n` +
+          `Urgency: ${urgency}\n` +
+          `Preferred Date: ${prefDate}\n` +
+          `Building City/Town: ${town}\n` +
+          `Contact: ${name} | ${phone} | ${email}\n` +
+          `Project Notes: ${notes}`
+        );
+        mailtoLink.href = `mailto:office@proroofingboston.com?cc=patrick@proroofingboston.com&subject=${subject}&body=${body}`;
+        confirmHeading.textContent = `Inspection Brief Prepared (${ref})`;
+        confirmSummary.textContent = `${selectedScope} in ${town} (${urgency}, preferred: ${prefDate}). Click "Send Directly via Email" to transmit directly to our Salem estimating desk, or call (978) 744-6888 for immediate dispatch.`;
+        confirmBox.classList.add('visible');
+      });
+    })();
+  </script>
+</body>
+</html>

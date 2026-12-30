@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Okemos Family Dentistry | Dental Care for the Whole Family — Okemos, MI</title>
+  <meta name="description" content="Trusted family dental care in Okemos, Michigan with Dr. Justin R. Cook, DDS, Dr. Emily Greenberg, DMD, and Dr. Melissa Brzozowski, DDS. Request an appointment online. Mon–Fri 7:30am–4:00pm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FCFDFC;
+      --sage: #EAF2EE;
+      --sage-deep: #D8E6DF;
+      --teal-900: #114340;
+      --teal-800: #175753;
+      --teal-700: #1F6E69;
+      --sand: #B87642;
+      --ink: #172322;
+      --ink-muted: #4B5D5B;
+      --border: #D9E2DE;
+      --white: #FFFFFF;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --max-w: 1160px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--teal-700); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Info Ribbon */
+    .ribbon {
+      background: var(--teal-900);
+      color: #E7F2EF;
+      font-size: 13px;
+    }
+    .ribbon-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 9px 0;
+    }
+    .ribbon a {
+      color: #FFFFFF;
+      font-weight: 600;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(252, 253, 252, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+    }
+    .brand-icon {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      background: var(--sage);
+      border: 1px solid var(--sage-deep);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 25px;
+      line-height: 1;
+      color: var(--teal-900);
+    }
+    .brand-loc {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+    nav a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    nav a:hover { color: var(--teal-900); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+      white-space: nowrap;
+    }
+    .btn-teal { background: var(--teal-900); color: #FFFFFF; }
+    .btn-teal:hover { background: var(--teal-800); }
+    .btn-soft { background: var(--sage); color: var(--teal-900); border-color: var(--sage-deep); }
+    .btn-soft:hover { background: var(--sage-deep); }
+
+    .menu-btn {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      align-items: center; justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Calm Editorial Hero with Embedded Quick Appointment Bar */
+    .hero {
+      padding: 68px 0 76px;
+      background: linear-gradient(180deg, var(--sage) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--white);
+      border: 1px solid var(--sage-deep);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--teal-900);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(42px, 5vw, 66px);
+      line-height: 1.04;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      margin: 0 0 20px;
+      color: var(--teal-900);
+      max-width: 14ch;
+    }
+    .hero-copy {
+      font-size: 17px;
+      color: var(--ink-muted);
+      max-width: 50ch;
+      margin: 0 0 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .office-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .office-strip strong {
+      display: block;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Quick Interactive Visit Card in Hero */
+    .visit-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+    .visit-card h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 30px;
+      font-weight: 400;
+      margin: 0 0 6px;
+      color: var(--teal-900);
+    }
+    .visit-card .sub {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin: 0 0 20px;
+    }
+    .toggle-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--sage);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 16px;
+    }
+    .toggle-opt {
+      min-height: 40px;
+      border: none;
+      border-radius: 6px;
+      background: transparent;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--teal-900);
+      cursor: pointer;
+    }
+    .toggle-opt[aria-pressed="true"] {
+      background: var(--white);
+      color: var(--teal-900);
+    }
+
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .field-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field label { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .field input, .field select {
+      min-height: 44px;
+      padding: 8px 12px;
+      border: 1px solid #C5D3CD;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--white);
+      width: 100%;
+    }
+    .slot-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .slot-btn {
+      min-height: 42px;
+      border: 1px solid #C5D3CD;
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .slot-btn[aria-pressed="true"] {
+      background: var(--teal-900);
+      border-color: var(--teal-900);
+      color: #FFFFFF;
+    }
+
+    .appt-confirm {
+      display: none;
+      margin-top: 16px;
+      padding: 16px 18px;
+      background: var(--sage);
+      border: 1px solid var(--teal-700);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+    }
+    .appt-confirm.show { display: block; }
+    .appt-confirm h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      color: var(--teal-900);
+    }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(34px, 3.6vw, 48px);
+      font-weight: 400;
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: var(--teal-900);
+    }
+    .section-desc {
+      font-size: 16px;
+      color: var(--ink-muted);
+      max-width: 58ch;
+      margin: 0 0 40px;
+    }
+
+    /* Doctors Section */
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .doc-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .doc-monogram {
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      background: var(--sage);
+      color: var(--teal-900);
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 24px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+    }
+    .doc-card h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 27px;
+      font-weight: 400;
+      margin: 0 0 4px;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+    .doc-cred {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sand);
+      margin-bottom: 16px;
+    }
+    .edu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .edu-list li {
+      padding: 6px 0;
+      border-top: 1px solid #EEF2F0;
+    }
+    .doc-book {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--teal-800);
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .doc-book:hover { text-decoration: underline; }
+
+    /* Treatments Band */
+    .treatments-band {
+      background: var(--sage);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .treat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .treat-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+    .treat-item h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 28px;
+      font-weight: 400;
+      margin: 0 0 10px;
+      color: var(--teal-900);
+    }
+    .treat-item p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+      font-size: 15px;
+    }
+    .hours-table td {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--teal-900);
+    }
+    .clinic-card {
+      background: var(--teal-900);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 36px;
+    }
+    .clinic-card h3 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: 32px;
+      font-weight: 400;
+      margin: 0 0 14px;
+    }
+    .clinic-card p {
+      color: #D6E7E3;
+      margin: 0 0 24px;
+      font-size: 15px;
+    }
+
+    footer {
+      background: #102422;
+      color: #C3D5D2;
+      padding: 40px 0;
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .doctors-grid, .location-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 76px;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 24px 20px;
+        gap: 6px;
+      }
+      nav.open { display: flex; }
+      .header-cta { display: none; }
+      .menu-btn { display: inline-flex; }
+      .treat-grid, .field-2, .slot-grid { grid-template-columns: 1fr; }
+      .hero { padding: 44px 0 56px; }
+      section { padding: 52px 0; }
+      .visit-card, .clinic-card { padding: 24px 18px; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ribbon">
+    <div class="container ribbon-inner">
+      <div>2277 Science Pkwy #3, Okemos, MI 48864 &nbsp;|&nbsp; Mon&ndash;Fri 7:30 AM &ndash; 4:00 PM</div>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <a href="tel:+15173496669">(517) 349-6669</a>
+        <a href="mailto:info@okemosfamilydentistry.com">info@okemosfamilydentistry.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#114340" stroke-width="1.8">
+            <path d="M12 3C8.5 3 6 5.5 6 8.5c0 2.5 1 4.2 1.7 7 .5 2 1.1 5.5 2.3 5.5s1.4-3 2-3 1 3 2 3 1.8-3.5 2.3-5.5c.7-2.8 1.7-4.5 1.7-7C18 5.5 15.5 3 12 3z"/>
+          </svg>
+        </span>
+        <div>
+          <span class="brand-title">Okemos Family Dentistry</span>
+          <span class="brand-loc">Science Parkway &middot; Okemos, Michigan</span>
+        </div>
+      </a>
+
+      <nav id="dentalNav" aria-label="Main navigation">
+        <a href="#doctors">Our Doctors</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#hours">Hours &amp; Location</a>
+        <a href="#book">Request Appointment</a>
+      </nav>
+
+      <a class="btn btn-teal header-cta" href="#book">Request Appointment</a>
+
+      <button class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="dentalNav" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">Accepting New Families in Okemos &amp; East Lansing</div>
+          <h1>Thoughtful Dental Care for Every Generation of Your Family.</h1>
+          <p class="hero-copy">
+            Rooted in the Okemos community with three Michigan-trained dentists who listen first, explain every option clearly, and make preventive care comfortable for children and adults alike.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-teal" href="#book">Request Appointment Online</a>
+            <a class="btn btn-soft" href="tel:+15173496669">Call (517) 349-6669</a>
+          </div>
+          <div class="office-strip">
+            <div>
+              <strong>3 Local Dentists</strong>
+              MDA &amp; ADA Members
+            </div>
+            <div>
+              <strong>Early Morning Hours</strong>
+              Open 7:30 AM Mon&ndash;Fri
+            </div>
+            <div>
+              <strong>Okemos Location</strong>
+              2277 Science Pkwy #3
+            </div>
+          </div>
+        </div>
+
+        <div class="visit-card" id="book">
+          <h2>Request an Appointment</h2>
+          <p class="sub">Pick your preferred doctor, reason for visit, and time window. Our front desk confirms promptly.</p>
+
+          <form id="apptForm" novalidate>
+            <div class="toggle-row" role="group" aria-label="Patient status">
+              <button type="button" class="toggle-opt" aria-pressed="true" data-status="New Patient">New Patient</button>
+              <button type="button" class="toggle-opt" aria-pressed="false" data-status="Returning Patient">Returning Patient</button>
+            </div>
+
+            <div class="field-2">
+              <div class="field">
+                <label for="visitReason">Reason for Visit</label>
+                <select id="visitReason">
+                  <option value="Routine Cleaning & Exam">Routine Cleaning &amp; Exam</option>
+                  <option value="New Patient Comprehensive Exam">New Patient Exam</option>
+                  <option value="Custom Teeth Whitening">Custom Teeth Whitening</option>
+                  <option value="Children's Sealants & Checkup">Children&rsquo;s Checkup / Sealants</option>
+                  <option value="Toothache or Urgent Concern">Toothache / Urgent Concern</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="prefDoctor">Preferred Dentist</label>
+                <select id="prefDoctor">
+                  <option value="First Available Dentist">First Available</option>
+                  <option value="Dr. Justin R. Cook, DDS">Dr. Justin R. Cook, DDS</option>
+                  <option value="Dr. Emily Greenberg, DMD">Dr. Emily Greenberg, DMD</option>
+                  <option value="Dr. Melissa Brzozowski, DDS">Dr. Melissa Brzozowski, DDS</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Preferred Weekday Window (Mon&ndash;Fri)</label>
+              <div class="slot-grid" role="group" aria-label="Preferred time window">
+                <button type="button" class="slot-btn" aria-pressed="true" data-slot="Early Morning (7:30 AM – 10:00 AM)">Early (7:30 &ndash; 10:00 AM)</button>
+                <button type="button" class="slot-btn" aria-pressed="false" data-slot="Late Morning (10:00 AM – 12:30 PM)">Midday (10:00 &ndash; 12:30 PM)</button>
+                <button type="button" class="slot-btn" aria-pressed="false" data-slot="Early Afternoon (12:30 PM – 2:30 PM)">Afternoon (12:30 &ndash; 2:30 PM)</button>
+                <button type="button" class="slot-btn" aria-pressed="false" data-slot="Late Afternoon (2:30 PM – 4:00 PM)">Late (2:30 &ndash; 4:00 PM)</button>
+              </div>
+            </div>
+
+            <div class="field-2">
+              <div class="field">
+                <label for="pName">Patient Name</label>
+                <input id="pName" type="text" placeholder="Full name" required />
+              </div>
+              <div class="field">
+                <label for="pPhone">Phone Number</label>
+                <input id="pPhone" type="tel" placeholder="(517) 555-0148" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="pEmail">Email Address</label>
+              <input id="pEmail" type="email" placeholder="you@example.com" required />
+            </div>
+
+            <button type="submit" class="btn btn-teal" style="width:100%;">Prepare Appointment Request</button>
+          </form>
+
+          <div class="appt-confirm" id="apptConfirm" role="status" aria-live="polite">
+            <h3 id="apptTitle">Appointment Request Ready</h3>
+            <p id="apptSummary" style="margin:0 0 12px; color:var(--ink-muted);"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <a id="apptMailto" class="btn btn-teal" style="min-height:42px; padding:0 18px; font-size:14px;" href="mailto:info@okemosfamilydentistry.com">Send Request via Email</a>
+              <a class="btn btn-soft" style="min-height:42px; padding:0 18px; font-size:14px;" href="tel:+15173496669">Call (517) 349-6669</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors">
+      <div class="container">
+        <h2>Meet Your Okemos Dentists</h2>
+        <p class="section-desc">
+          Local graduates of Okemos, East Lansing, and DeWitt high schools who returned home to serve mid-Michigan families with care and clinical rigor.
+        </p>
+
+        <div class="doctors-grid">
+          <article class="doc-card">
+            <div>
+              <div class="doc-monogram" aria-hidden="true">JC</div>
+              <h3>Dr. Justin R. Cook, DDS</h3>
+              <div class="doc-cred">ADA &amp; Michigan Dental Association</div>
+              <ul class="edu-list">
+                <li>University of Michigan School of Dentistry (2007)</li>
+                <li>Michigan State University &mdash; Undergrad (2003)</li>
+                <li>Okemos High School Alumnus (1999)</li>
+              </ul>
+            </div>
+            <a class="doc-book" href="#book" data-doc="Dr. Justin R. Cook, DDS">Request visit with Dr. Cook</a>
+          </article>
+
+          <article class="doc-card">
+            <div>
+              <div class="doc-monogram" aria-hidden="true">EG</div>
+              <h3>Dr. Emily Greenberg, DMD</h3>
+              <div class="doc-cred">ADA &amp; Michigan Dental Association</div>
+              <ul class="edu-list">
+                <li>Loyola University Residency (2006)</li>
+                <li>University of Kentucky College of Dentistry (2005)</li>
+                <li>University of Michigan (2000) &middot; East Lansing HS (1996)</li>
+              </ul>
+            </div>
+            <a class="doc-book" href="#book" data-doc="Dr. Emily Greenberg, DMD">Request visit with Dr. Greenberg</a>
+          </article>
+
+          <article class="doc-card">
+            <div>
+              <div class="doc-monogram" aria-hidden="true">MB</div>
+              <h3>Dr. Melissa Brzozowski, DDS</h3>
+              <div class="doc-cred">ADA &amp; Michigan Dental Association</div>
+              <ul class="edu-list">
+                <li>University of Michigan School of Dentistry (2022)</li>
+                <li>Michigan State University &mdash; Undergrad (2018)</li>
+                <li>DeWitt High School Alumna (2015)</li>
+              </ul>
+            </div>
+            <a class="doc-book" href="#book" data-doc="Dr. Melissa Brzozowski, DDS">Request visit with Dr. Brzozowski</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="treatments-band" id="treatments">
+      <div class="container">
+        <h2>Preventive &amp; Family Dental Treatments</h2>
+        <p class="section-desc">Clear, thorough care focused on preserving healthy teeth and gums for every stage of life.</p>
+
+        <div class="treat-grid">
+          <div class="treat-item">
+            <h3>Professional Teeth Cleaning &amp; Gum Care</h3>
+            <p>Our experienced hygienists gently remove plaque and calculus above and below the gum line while evaluating your teeth, gums, and supporting bone so early gum disease is caught and treated promptly.</p>
+          </div>
+          <div class="treat-item">
+            <h3>Custom Take-Home Teeth Whitening</h3>
+            <p>Preparing for a milestone or simply brightening your smile? Our dentists craft custom-fitted trays paired with professional whitening gel designed to safely lift stains at home over two weeks.</p>
+          </div>
+          <div class="treat-item">
+            <h3>Children&rsquo;s Dental Sealants</h3>
+            <p>Smooth protective coatings placed over the deep chewing grooves of back teeth to block bacteria and food particles, dramatically lowering cavity risk for growing smiles.</p>
+          </div>
+          <div class="treat-item">
+            <h3>Comprehensive Family Examinations</h3>
+            <p>Unrushed exams where your dentist listens to your goals, answers questions plainly, and builds a practical long-term plan for lasting oral health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours">
+      <div class="container location-grid">
+        <div>
+          <h2>Office Hours &amp; Okemos Location</h2>
+          <p class="section-desc" style="margin-bottom:16px;">
+            Conveniently located on Science Parkway with early 7:30 AM openings so you can fit visits in before work or school.
+          </p>
+          <table class="hours-table" aria-label="Office hours">
+            <tbody>
+              <tr><td>Monday &ndash; Friday</td><td>7:30 AM &ndash; 4:00 PM</td></tr>
+              <tr><td>Saturday &amp; Sunday</td><td>Closed</td></tr>
+              <tr><td>Office Phone</td><td><a href="tel:+15173496669">(517) 349-6669</a></td></tr>
+              <tr><td>Office Fax</td><td>(517) 349-5064</td></tr>
+              <tr><td>Email</td><td><a href="mailto:info@okemosfamilydentistry.com">info@okemosfamilydentistry.com</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="clinic-card">
+          <h3>Visit Us on Science Parkway</h3>
+          <p>
+            2277 Science Pkwy #3<br />
+            Okemos, MI 48864
+          </p>
+          <p>
+            Committed to accessible, welcoming care for all patients. If you need any assistance accessing information or scheduling by phone, call our office directly.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a class="btn btn-soft" href="tel:+15173496669">Call (517) 349-6669</a>
+            <a class="btn" style="border-color:rgba(255,255,255,0.35); color:#FFFFFF;" href="https://maps.google.com/?q=2277+Science+Pkwy+%233,+Okemos,+MI+48864" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Okemos Family Dentistry &middot; 2277 Science Pkwy #3, Okemos, MI 48864</div>
+      <div>WCAG 2.1 AA Native Contrast &middot; Redesign Concept Preview</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const menuBtn = document.getElementById('menuToggle');
+      const nav = document.getElementById('dentalNav');
+      menuBtn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(open));
+      });
+
+      let patientStatus = 'New Patient';
+      let timeSlot = 'Early Morning (7:30 AM – 10:00 AM)';
+
+      document.querySelectorAll('.toggle-opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          patientStatus = btn.dataset.status;
+          document.querySelectorAll('.toggle-opt').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        });
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          timeSlot = btn.dataset.slot;
+          document.querySelectorAll('.slot-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        });
+      });
+
+      document.querySelectorAll('[data-doc]').forEach(link => {
+        link.addEventListener('click', () => {
+          document.getElementById('prefDoctor').value = link.dataset.doc;
+        });
+      });
+
+      const form = document.getElementById('apptForm');
+      const box = document.getElementById('apptConfirm');
+      const title = document.getElementById('apptTitle');
+      const summary = document.getElementById('apptSummary');
+      const mailto = document.getElementById('apptMailto');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('pName').value.trim();
+        const phone = document.getElementById('pPhone').value.trim();
+        const email = document.getElementById('pEmail').value.trim();
+        const reason = document.getElementById('visitReason').value;
+        const doc = document.getElementById('prefDoctor').value;
+
+        if (!name || !phone || !email) {
+          title.textContent = 'Please add your name, phone, and email';
+          summary.textContent = 'Our front desk needs your contact details to confirm your appointment slot.';
+          box.classList.add('show');
+          return;
+        }
+
+        const ref = 'OFD-' + Math.floor(1000 + Math.random() * 9000);
+        const subj = encodeURIComponent(`[${ref}] ${patientStatus} Appointment Request — ${reason}`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nPatient Status: ${patientStatus}\nReason for Visit: ${reason}\nPreferred Dentist: ${doc}\nPreferred Window: ${timeSlot}\nPatient Name: ${name}\nPhone: ${phone}\nEmail: ${email}`
+        );
+        mailto.href = `mailto:info@okemosfamilydentistry.com?subject=${subj}&body=${body}`;
+        title.textContent = `Appointment Request Ready (${ref})`;
+        summary.textContent = `${patientStatus} — ${reason} with ${doc} (${timeSlot}). Click "Send Request via Email" to send straight to our Okemos front desk, or call (517) 349-6669.`;
+        box.classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

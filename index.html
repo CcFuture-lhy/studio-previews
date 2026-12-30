@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Service Redesign Previews | Bespoke Static &amp; Booking Upgrades</title>
+  <meta name="description" content="Live responsive redesign previews built for established local service businesses with interactive booking and zero-bloat performance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F7F5;
+      --paper: #FFFFFF;
+      --ink: #14171A;
+      --muted: #525B63;
+      --border: #E0E2E5;
+      --accent: #184E43;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 56px 20px 80px;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 0 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .card h2 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 24px;
+      margin: 0 0 4px;
+    }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .summary { font-size: 14px; color: #363E45; margin: 0; max-width: 62ch; }
+    .open-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .open-btn:hover { background: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Bespoke Local Business Redesign Previews</h1>
+    <p class="lead">
+      Five responsive, fast-loading redesign concepts built from each company&rsquo;s verified public business information, with interactive booking and estimate workflows, WCAG AA contrast, and zero horizontal overflow on mobile or desktop.
+    </p>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <div class="meta">Roofing &amp; Historic Metalwork &middot; Salem / Greater Boston, MA</div>
+          <h2>Professional Roofing Contractors, Inc.</h2>
+          <p class="summary">Architectural slate &amp; copper redesign with clickable dispatch contact, fixed site typos, and interactive roof inspection scheduler.</p>
+        </div>
+        <a class="open-btn" href="./pro-roofing-boston/">Open Live Preview</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">Corporate, GovCon &amp; IP Law &middot; Reston, VA</div>
+          <h2>Reston Law Group, LLP</h2>
+          <p class="summary">Replaces 2,500-character keyword-stuffed title &amp; legacy slider with an authoritative tabbed practice directory and consultation scheduler.</p>
+        </div>
+        <a class="open-btn" href="./reston-law-group/">Open Live Preview</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">Family Dentistry &middot; Okemos, MI</div>
+          <h2>Okemos Family Dentistry</h2>
+          <p class="summary">Adds real interactive appointment scheduling by doctor and time window, native WCAG AA contrast, and clear profiles of all three dentists.</p>
+        </div>
+        <a class="open-btn" href="./okemos-family-dentistry/">Open Live Preview</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">24/7 Master Plumbing &middot; Houston / Cypress, TX</div>
+          <h2>All in the Family Plumbing</h2>
+          <p class="summary">Replaces outdated 2020 GoDaddy template with a clean RMPL #21138 trust showcase and zero-trip-fee dispatch request flow.</p>
+        </div>
+        <a class="open-btn" href="./all-in-family-plumbing/">Open Live Preview</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="meta">HVAC, Geothermal &amp; Plumbing &middot; Wapella / Central IL</div>
+          <h2>Rich Plumbing, Heating, and Cooling</h2>
+          <p class="summary">Replaces low-contrast doorway page with a dual-division Plumbing &amp; HVAC hub, fixed phone link, and project/service scheduler.</p>
+        </div>
+        <a class="open-btn" href="./rich-plumbing-hvac/">Open Live Preview</a>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

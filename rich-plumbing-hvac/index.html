@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rich Plumbing, Heating &amp; Cooling | Central Illinois HVAC, Geothermal &amp; Plumbing</title>
+  <meta name="description" content="Trusted residential, remodeling, and new-construction Plumbing, Heating, Cooling, and Geothermal services across Peoria, Champaign, Bloomington, Normal, and Springfield, IL. Wapella, IL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --iron-950: #141C24;
+      --iron-900: #1D2834;
+      --iron-600: #4C5B6B;
+      --hydronic: #194E8A;
+      --hydronic-dark: #123B69;
+      --ember: #C74A21;
+      --ember-dark: #A53B18;
+      --surface: #F4F6F8;
+      --white: #FFFFFF;
+      --border: #D6DFE7;
+      --radius: 6px;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--iron-950);
+      background: var(--surface);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Strip */
+    .top-strip {
+      background: var(--iron-950);
+      color: #D2DCE6;
+      font-size: 13px;
+    }
+    .top-strip-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 9px 0;
+    }
+    .top-strip a {
+      color: #FFFFFF;
+      font-weight: 600;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+    }
+    .brand-mark {
+      display: flex;
+      border-radius: 4px;
+      overflow: hidden;
+      width: 38px; height: 38px;
+      flex-shrink: 0;
+    }
+    .brand-mark span { width: 50%; height: 100%; display: block; }
+    .brand strong {
+      display: block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+    }
+    .brand small {
+      display: block;
+      font-size: 12px;
+      color: var(--iron-600);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--iron-600);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+    nav a:hover { color: var(--iron-950); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: var(--radius);
+      font-size: 15px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s;
+    }
+    .btn-blue { background: var(--hydronic); color: #FFFFFF; }
+    .btn-blue:hover { background: var(--hydronic-dark); }
+    .btn-ember { background: var(--ember); color: #FFFFFF; }
+    .btn-ember:hover { background: var(--ember-dark); }
+    .btn-outline { background: transparent; border-color: var(--iron-900); color: var(--iron-950); }
+
+    .menu-toggle {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      border-radius: var(--radius);
+      align-items: center; justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero - Crisp Dual-Division Mechanical Layout */
+    .hero {
+      background: var(--white);
+      padding: 68px 0 76px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-top {
+      max-width: 780px;
+      margin-bottom: 44px;
+    }
+    .region-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--hydronic);
+      background: #EBF2FA;
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(36px, 4.6vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      color: var(--iron-950);
+    }
+    .hero-sub {
+      font-size: 18px;
+      color: var(--iron-600);
+      margin: 0 0 28px;
+      max-width: 60ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Two-Division Showcase Grid replacing the broken doorway screen */
+    .division-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .division-card {
+      border-radius: var(--radius);
+      padding: 32px;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .division-card.plumbing { background: var(--hydronic); }
+    .division-card.hvac { background: var(--iron-900); border-top: 4px solid var(--ember); }
+    .division-card h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 28px;
+      margin: 0 0 10px;
+      color: #FFFFFF;
+    }
+    .division-card p {
+      color: #DCE6F2;
+      font-size: 15px;
+      margin: 0 0 20px;
+    }
+    .div-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 14px;
+      font-size: 14px;
+      color: #F1F6FB;
+    }
+    .div-list li::before {
+      content: "• ";
+      color: #9EC5F2;
+      font-weight: 700;
+    }
+    .division-card.hvac .div-list li::before { color: #F29E80; }
+
+    /* Sections */
+    section { padding: 72px 0; }
+    h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.15;
+      margin: 0 0 12px;
+      color: var(--iron-950);
+    }
+    .section-lead {
+      font-size: 16px;
+      color: var(--iron-600);
+      max-width: 60ch;
+      margin: 0 0 36px;
+    }
+
+    /* New Construction & Commercial Band */
+    .build-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: start;
+    }
+    .feature-stack {
+      display: grid;
+      gap: 16px;
+    }
+    .feature-row {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+    .feature-row h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      margin: 0 0 6px;
+      color: var(--iron-950);
+    }
+    .feature-row p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--iron-600);
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--hydronic);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+    .testimonial-card blockquote {
+      margin: 0 0 16px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--iron-950);
+    }
+    .testimonial-card cite {
+      font-style: normal;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--hydronic);
+    }
+
+    .cities-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .city-pill {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--iron-900);
+    }
+
+    /* Interactive Service & Bid Scheduler */
+    .request-section {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+    }
+    .request-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 44px;
+      align-items: start;
+    }
+    .form-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+    .dept-switch {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .dept-btn {
+      min-height: 44px;
+      border: 1px solid #C3CFD9;
+      background: var(--white);
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--iron-900);
+      cursor: pointer;
+    }
+    .dept-btn[aria-pressed="true"] {
+      background: var(--iron-900);
+      border-color: var(--iron-900);
+      color: #FFFFFF;
+    }
+    .form-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .field label { font-size: 13px; font-weight: 600; color: var(--iron-950); }
+    .field input, .field select, .field textarea {
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid #C3CFD9;
+      border-radius: var(--radius);
+      background: var(--white);
+      font-size: 15px;
+      color: var(--iron-950);
+      width: 100%;
+    }
+    .field textarea { min-height: 88px; resize: vertical; }
+
+    .status-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px;
+      background: #EBF2FA;
+      border: 1px solid var(--hydronic);
+      border-radius: var(--radius);
+      font-size: 14px;
+    }
+    .status-box.show { display: block; }
+
+    .office-panel {
+      background: var(--iron-950);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+    .office-panel h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 24px;
+      margin: 0 0 12px;
+    }
+    .office-panel p { color: #C5D1DD; font-size: 15px; margin: 0 0 22px; }
+
+    footer {
+      background: var(--iron-950);
+      color: #A9B8C7;
+      padding: 38px 0;
+      font-size: 13px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .division-grid, .build-grid, .request-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      nav {
+        display: none;
+        position: absolute;
+        left: 0; right: 0; top: 76px;
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 24px 20px;
+        gap: 6px;
+      }
+      nav.open { display: flex; }
+      .header-cta { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .div-list, .dept-switch, .form-2 { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 56px; }
+      section { padding: 52px 0; }
+      .division-card, .form-wrap, .office-panel { padding: 24px 18px; }
+      .container { padding: 0 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div>702 Walnut Cir, Wapella, IL 61777 &nbsp;|&nbsp; Serving Central Illinois</div>
+      <div style="display:flex; gap:18px; flex-wrap:wrap;">
+        <a href="tel:+12179353092">Call (217) 935-3092</a>
+        <a href="mailto:office@richplumbinghvac.com">office@richplumbinghvac.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <span style="background:#194E8A;"></span>
+          <span style="background:#C74A21;"></span>
+        </span>
+        <div>
+          <strong>Rich Plumbing, Heating &amp; Cooling</strong>
+          <small>Residential Service &middot; Geothermal &middot; New Construction</small>
+        </div>
+      </a>
+
+      <nav id="richNav" aria-label="Main navigation">
+        <a href="#divisions">Plumbing &amp; HVAC</a>
+        <a href="#construction">New Construction</a>
+        <a href="#service-areas">Service Areas</a>
+        <a href="#schedule">Schedule Service</a>
+      </nav>
+
+      <a class="btn btn-blue header-cta" href="#schedule">Request Service</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="richNav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="divisions">
+      <div class="container">
+        <div class="hero-top">
+          <span class="region-tag">Wapella, Bloomington-Normal, Peoria, Champaign &amp; Springfield</span>
+          <h1>Central Illinois Plumbing, Heating, Cooling &amp; Geothermal Done Right.</h1>
+          <p class="hero-sub">
+            From seasonal furnace and AC tune-ups, ground-loop geothermal systems, and tankless water heaters to complete mechanical rough-ins for multi-unit housing and new residential developments.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-ember" href="#schedule">Schedule Service or Clean &amp; Check</a>
+            <a class="btn btn-outline" href="tel:+12179353092">Call (217) 935-3092</a>
+          </div>
+        </div>
+
+        <div class="division-grid">
+          <article class="division-card plumbing">
+            <div>
+              <h2>Plumbing Division</h2>
+              <p>Complete residential plumbing repairs, water quality systems, backflow certification, and full new-construction installations across Central Illinois.</p>
+              <ul class="div-list">
+                <li>Tank &amp; Tankless Water Heaters</li>
+                <li>Sump Pumps &amp; Back-Up Alarms</li>
+                <li>Backflow Testing &amp; Surveys</li>
+                <li>Drain Cleaning &amp; Ejectors</li>
+                <li>Water Softeners &amp; R/O Systems</li>
+                <li>Whole-House Filtration &amp; Fixtures</li>
+              </ul>
+            </div>
+            <a class="btn" style="background:#FFFFFF; color:#194E8A; align-self:flex-start;" href="#schedule" data-dept="Plumbing Service">Book Plumbing Service</a>
+          </article>
+
+          <article class="division-card hvac">
+            <div>
+              <h2>Heating, Cooling &amp; Geothermal</h2>
+              <p>Properly sized furnaces, air conditioners, heat pumps, indoor air quality systems, and high-efficiency ground-loop geothermal installations.</p>
+              <ul class="div-list">
+                <li>Furnaces &amp; Heat Pumps</li>
+                <li>Geothermal Loop Systems</li>
+                <li>Proper-Sized Air Conditioning</li>
+                <li>Humidifiers &amp; Air Filtration</li>
+                <li>Thermostats &amp; Ventilation</li>
+                <li>Annual / Bi-Annual Clean &amp; Checks</li>
+              </ul>
+            </div>
+            <a class="btn btn-ember" style="align-self:flex-start;" href="#schedule" data-dept="HVAC & Geothermal">Book HVAC Service</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="construction">
+      <div class="container build-grid">
+        <div>
+          <h2>Built for Homeowners &amp; Large-Scale New Construction</h2>
+          <p class="section-lead">
+            Rich Plumbing, Heating &amp; Cooling sets the pace for mechanical trades on multi-unit housing, high-rise buildings, residential developments, and complete home remodels.
+          </p>
+
+          <div class="feature-stack">
+            <div class="feature-row">
+              <h3>Multi-Unit, High-Rise &amp; Residential Developments</h3>
+              <p>Long-term builder and developer partnerships backed by disciplined scheduling and consistent field craftsmanship across plumbing and HVAC scopes.</p>
+            </div>
+            <div class="feature-row">
+              <h3>Geothermal Ground-Loop Expertise</h3>
+              <p>We design and install ground-loop geothermal systems that tap stable underground temperatures for dependable, efficient heating and cooling year-round.</p>
+            </div>
+            <div class="feature-row">
+              <h3>On-Demand Annual &amp; Bi-Annual Clean &amp; Checks</h3>
+              <p>Request seasonal furnace or A/C inspections anytime without needing a long-term service contract &mdash; our service team will add you directly to the schedule.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="service-areas">
+          <div class="testimonial-card">
+            <blockquote>
+              &ldquo;Our relationship with Rich Heating and Plumbing began 11 years ago when we built our home, and they are still our heating and plumbing company! Every single employee we have worked with over the years (at least twice a year for service check-ups) has been honest, respectful, dependable, and knowledgeable! Plain and simple, they&rsquo;re just good and I highly recommend them!&rdquo;
+            </blockquote>
+            <cite>&mdash; Mary P., 11-Year Central Illinois Customer</cite>
+          </div>
+
+          <h3 style="font-family:'Outfit',sans-serif; font-size:22px; margin:28px 0 8px;">Central Illinois Coverage</h3>
+          <p style="margin:0; font-size:15px; color:var(--iron-600);">Headquartered in Wapella, IL, serving homeowners and builders across:</p>
+          <div class="cities-row">
+            <span class="city-pill">Bloomington</span>
+            <span class="city-pill">Normal</span>
+            <span class="city-pill">Peoria</span>
+            <span class="city-pill">Champaign</span>
+            <span class="city-pill">Springfield</span>
+            <span class="city-pill">Wapella &amp; Surrounding Areas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="request-section" id="schedule">
+      <div class="container request-grid">
+        <div class="form-wrap">
+          <h2 style="font-size:28px; margin-bottom:6px;">Schedule Service or Request a Project Bid</h2>
+          <p style="margin:0 0 20px; font-size:14px; color:var(--iron-600);">
+            Select the division below and tell us the best time to reach you. Our Wapella service desk will confirm directly.
+          </p>
+
+          <form id="richForm" novalidate>
+            <div class="dept-switch" role="group" aria-label="Department">
+              <button type="button" class="dept-btn" aria-pressed="true" data-dept-btn="HVAC & Geothermal">HVAC &amp; Geothermal</button>
+              <button type="button" class="dept-btn" aria-pressed="false" data-dept-btn="Plumbing Service">Plumbing Service</button>
+              <button type="button" class="dept-btn" aria-pressed="false" data-dept-btn="New Construction / Remodel">New Construction</button>
+            </div>
+
+            <div class="form-2">
+              <div class="field">
+                <label for="rName">Your Name</label>
+                <input id="rName" type="text" placeholder="Full name or builder" required />
+              </div>
+              <div class="field">
+                <label for="rPhone">Telephone</label>
+                <input id="rPhone" type="tel" placeholder="(217) 555-0182" required />
+              </div>
+            </div>
+
+            <div class="form-2">
+              <div class="field">
+                <label for="rEmail">Email Address</label>
+                <input id="rEmail" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="rCity">City / Service Area</label>
+                <select id="rCity">
+                  <option value="Bloomington / Normal">Bloomington / Normal</option>
+                  <option value="Peoria Area">Peoria Area</option>
+                  <option value="Champaign Area">Champaign Area</option>
+                  <option value="Springfield Area">Springfield Area</option>
+                  <option value="Wapella / Clinton / DeWitt County">Wapella / DeWitt County</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-2">
+              <div class="field">
+                <label for="rCallTime">Best Time to Call</label>
+                <select id="rCallTime">
+                  <option value="Morning (8:00 AM – 12:00 PM)">Morning (8:00 AM &ndash; 12:00 PM)</option>
+                  <option value="Afternoon (12:00 PM – 4:30 PM)">Afternoon (12:00 PM &ndash; 4:30 PM)</option>
+                  <option value="Anytime Business Hours">Anytime During Business Hours</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="rAddress">Service / Project Address</label>
+                <input id="rAddress" type="text" placeholder="Street address, IL" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="rMsg">Service Details or Project Scope</label>
+              <textarea id="rMsg" placeholder="e.g., Bi-annual furnace clean &amp; check, tankless water heater install, or new residential build..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-blue" style="width:100%;">Prepare Service Request</button>
+          </form>
+
+          <div class="status-box" id="richConfirm" role="status" aria-live="polite">
+            <strong id="richHead" style="display:block; font-size:16px; margin-bottom:6px; color:var(--hydronic-dark);">Service Request Ready</strong>
+            <p id="richBody" style="margin:0 0 12px;"></p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <a id="richMail" class="btn btn-blue" style="min-height:42px; font-size:14px;" href="mailto:office@richplumbinghvac.com">Send to office@richplumbinghvac.com</a>
+              <a class="btn btn-outline" style="min-height:42px; font-size:14px;" href="tel:+12179353092">Call (217) 935-3092</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="office-panel">
+          <h3>Wapella Office &amp; Dispatch</h3>
+          <p>Reach our Central Illinois office directly for residential repairs, seasonal clean &amp; checks, online bill pay questions, or new construction bids.</p>
+          <div style="display:grid; gap:14px; font-size:15px; border-top:1px solid rgba(255,255,255,0.14); padding-top:18px;">
+            <div>
+              <span style="display:block; font-size:12px; color:#9EC5F2;">Phone</span>
+              <a href="tel:+12179353092" style="font-size:24px; font-family:'Outfit',sans-serif; font-weight:700; font-variant-numeric:tabular-nums;">(217) 935-3092</a>
+            </div>
+            <div>
+              <span style="display:block; font-size:12px; color:#9EC5F2;">Email</span>
+              <a href="mailto:office@richplumbinghvac.com" style="text-decoration:underline;">office@richplumbinghvac.com</a>
+            </div>
+            <div>
+              <span style="display:block; font-size:12px; color:#9EC5F2;">Office Location</span>
+              702 Walnut Cir, Wapella, IL 61777
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Rich Plumbing, Heating, and Cooling &middot; 702 Walnut Cir, Wapella, IL 61777</div>
+      <div>Redesign Concept Preview</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('richNav');
+      toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+
+      let dept = 'HVAC & Geothermal';
+      const deptBtns = document.querySelectorAll('[data-dept-btn]');
+      function setDept(val) {
+        dept = val;
+        deptBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.deptBtn === val)));
+      }
+      deptBtns.forEach(b => b.addEventListener('click', () => setDept(b.dataset.deptBtn)));
+      document.querySelectorAll('[data-dept]').forEach(a => {
+        a.addEventListener('click', () => setDept(a.dataset.dept));
+      });
+
+      const form = document.getElementById('richForm');
+      const box = document.getElementById('richConfirm');
+      const head = document.getElementById('richHead');
+      const bodyEl = document.getElementById('richBody');
+      const mail = document.getElementById('richMail');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('rName').value.trim();
+        const phone = document.getElementById('rPhone').value.trim();
+        const email = document.getElementById('rEmail').value.trim();
+        const city = document.getElementById('rCity').value;
+        const callTime = document.getElementById('rCallTime').value;
+        const addr = document.getElementById('rAddress').value.trim();
+        const msg = document.getElementById('rMsg').value.trim() || 'Service request';
+
+        if (!name || !phone || !addr) {
+          head.textContent = 'Please provide your name, phone, and address';
+          bodyEl.textContent = 'Our service team needs your phone number and Central Illinois address to schedule your visit.';
+          box.classList.add('show');
+          return;
+        }
+
+        const ref = 'RPH-' + Math.floor(10000 + Math.random() * 90000);
+        const subj = encodeURIComponent(`[${ref}] ${dept} Request — ${city}`);
+        const body = encodeURIComponent(
+          `Reference: ${ref}\nDepartment: ${dept}\nCity: ${city}\nBest Time to Call: ${callTime}\nName: ${name}\nPhone: ${phone}\nEmail: ${email || 'Not provided'}\nAddress: ${addr}\nDetails: ${msg}`
+        );
+        mail.href = `mailto:office@richplumbinghvac.com?subject=${subj}&body=${body}`;
+        head.textContent = `Service Request Ready (${ref})`;
+        bodyEl.textContent = `${dept} in ${city} (callback: ${callTime}). Click below to email office@richplumbinghvac.com directly, or call (217) 935-3092.`;
+        box.classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>
