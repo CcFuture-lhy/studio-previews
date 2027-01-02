@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23123962'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='bold' fill='%236EE7B7' font-family='Georgia'>H</text></svg>" />
+  <title>Hess Plumbing, Heating &amp; Cooling | South Jersey Specialists Since 1947</title>
+  <meta name="description" content="Four generations of licensed plumbing, HVAC, drain cleaning, hydro jetting, and restaurant service across South Jersey. NJ HVACR #1767 | MPL #12546. Call (856) 889-0500." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cobalt: #123962;
+      --cobalt-deep: #0B2542;
+      --emerald: #1B6B4A;
+      --emerald-dark: #135037;
+      --cream: #FAF8F4;
+      --paper: #FFFFFF;
+      --ink: #16202A;
+      --muted: #4C5B6A;
+      --border: #DFDBD2;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--emerald); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-strip { background: var(--cobalt-deep); color: #DCE6F2; font-size: 13px; }
+    .top-strip-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-strip a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 700; }
+    .top-strip a:hover { color: #8EF0C4; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(250,248,244,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .crest {
+      width: 46px; height: 46px; border-radius: 8px; background: var(--cobalt); color: #FFFFFF;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font-family: 'Fraunces', Georgia, serif; font-weight: 700; line-height: 1; flex-shrink: 0;
+    }
+    .crest span { font-size: 10px; font-family: 'Plus Jakarta Sans', sans-serif; color: #8EF0C4; letter-spacing: 0.05em; }
+    .brand-name { font-family: 'Fraunces', Georgia, serif; font-size: 20px; font-weight: 700; color: var(--cobalt); line-height: 1.15; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #263545; white-space: nowrap; }
+    .nav a:hover { color: var(--emerald); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 8px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-emerald { background: var(--emerald); color: #FFFFFF; }
+    .btn-emerald:hover { background: var(--emerald-dark); color: #FFFFFF; }
+    .btn-cobalt { background: var(--cobalt); color: #FFFFFF; }
+    .btn-cobalt:hover { background: var(--cobalt-deep); color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: var(--cobalt); color: var(--cobalt); }
+    .btn-outline:hover { background: rgba(18,57,98,0.06); }
+
+    .hero { padding: 54px 0 64px; background: linear-gradient(180deg, #F3F6FA 0%, var(--cream) 100%); border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 38px; align-items: start; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: #E5F3EC; color: var(--emerald-dark); font-size: 13px; font-weight: 700; margin-bottom: 16px;
+    }
+    .hero h1 { font-family: 'Fraunces', Georgia, serif; font-size: clamp(32px, 4.3vw, 50px); line-height: 1.1; color: var(--cobalt-deep); margin: 0 0 16px; letter-spacing: -0.02em; }
+    .hero-lead { font-size: 17px; color: #364554; max-width: 56ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .cred-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .cred-val { font-family: 'Fraunces', Georgia, serif; font-size: 22px; font-weight: 700; color: var(--cobalt); }
+    .cred-lbl { font-size: 13px; color: var(--muted); }
+
+    .book-card { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 26px; box-shadow: 0 16px 38px rgba(18,57,98,0.1); }
+    .book-card h2 { font-family: 'Fraunces', Georgia, serif; font-size: 24px; color: var(--cobalt-deep); margin: 0 0 4px; }
+    .book-sub { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+    .service-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .svc-chip {
+      min-height: 44px; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--cream); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: center;
+    }
+    .svc-chip.active { background: var(--cobalt); color: #FFFFFF; border-color: var(--cobalt); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #243240; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C8CFD6; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field textarea { min-height: 66px; resize: vertical; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .dispatch-note { background: #E9F5EE; border-left: 4px solid var(--emerald); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #12432E; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #EDF5FC; border: 1px solid #B6D2EE; color: var(--cobalt-deep); font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald); margin-bottom: 6px; }
+    .sec-title { font-family: 'Fraunces', Georgia, serif; font-size: clamp(26px, 3.4vw, 38px); color: var(--cobalt-deep); margin: 0 0 12px; line-height: 1.15; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 64ch; margin: 0 0 32px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    .svc-card { background: var(--paper); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
+    .section-white .svc-card { background: var(--cream); }
+    .svc-card h3 { font-family: 'Fraunces', Georgia, serif; font-size: 20px; color: var(--cobalt); margin: 0 0 8px; }
+    .svc-card p { font-size: 14.5px; color: #364554; margin: 0; }
+
+    .town-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .town-tag { background: #EDF3F9; color: var(--cobalt); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+
+    footer { background: var(--cobalt-deep); color: #CBD8E6; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #8EF0C4; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #9DB2C7; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--cobalt-deep); border-top: 2px solid #6EE7B7; padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--emerald); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--cobalt-deep); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .grid-4, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-hide">NJ HVACR #1767 &nbsp;|&nbsp; NJ Master Plumber #12546 &nbsp;|&nbsp; Reach Us 7 Days a Week</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+18568890500">Call (856) 889-0500</a>
+        <a href="mailto:office@hessplumbing.com">office@hessplumbing.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="crest" aria-hidden="true">H<span>1947</span></div>
+        <div>
+          <div class="brand-name">Hess Plumbing, Heating &amp; Cooling</div>
+          <div class="brand-sub">Tabernacle, NJ &middot; Four Generations Serving South Jersey</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#promise">The Hess Promise</a>
+        <a href="#areas">Service Areas</a>
+        <a class="btn btn-emerald" href="#schedule">Schedule Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Family Name in South Jersey Plumbing Since 1947</div>
+          <h1>Honest Plumbing, HVAC &amp; Hydro Jetting&mdash;Backed Directly by the Owner.</h1>
+          <p class="hero-lead">
+            Led by third-generation licensed Master Plumber Jack Hess Jr. with over 40 years of hands-on experience, Hess delivers reliable residential, commercial, and restaurant plumbing and HVAC across South Jersey 7 days a week.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-emerald" href="tel:+18568890500">Call (856) 889-0500</a>
+            <a class="btn btn-outline" href="tel:+16095155150">Alt Line: (609) 515-5150</a>
+          </div>
+          <div class="cred-row">
+            <div>
+              <div class="cred-val">Since 1947</div>
+              <div class="cred-lbl">4 Generations Family-Owned</div>
+            </div>
+            <div>
+              <div class="cred-val">7 Days</div>
+              <div class="cred-lbl">Emergency &amp; Scheduled Service</div>
+            </div>
+            <div>
+              <div class="cred-val">MPL #12546</div>
+              <div class="cred-lbl">NJ Licensed &middot; HVACR #1767</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="book-card" id="schedule" aria-label="Schedule service with Hess Plumbing">
+          <h2>Schedule Service or Ask Jack</h2>
+          <p class="book-sub">Pick your service and county&mdash;routed straight to our Tabernacle dispatch desk.</p>
+
+          <div class="service-chips" role="group" aria-label="Service type">
+            <button type="button" class="svc-chip active" data-svc="Plumbing Repair & Emergency">Plumbing Repair</button>
+            <button type="button" class="svc-chip" data-svc="HVAC Heating & Cooling">HVAC Service</button>
+            <button type="button" class="svc-chip" data-svc="Hydro Jetting & Drain Clearing">Hydro Jetting</button>
+            <button type="button" class="svc-chip" data-svc="Restaurant & Commercial Lines">Restaurant / Commercial</button>
+          </div>
+
+          <form id="hsForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="hsCounty">South Jersey County</label>
+                <select id="hsCounty">
+                  <option value="Burlington County (Medford, Marlton, Mt Laurel, Tabernacle)">Burlington County</option>
+                  <option value="Camden County (Voorhees & Surrounding)">Camden County</option>
+                  <option value="Gloucester County">Gloucester County</option>
+                  <option value="Atlantic County">Atlantic County</option>
+                  <option value="Cape May County">Cape May County</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hsUrgency">Urgency</label>
+                <select id="hsUrgency">
+                  <option value="Emergency / Same-Day Dispatch">Emergency / Same-Day</option>
+                  <option value="Standard Appointment (This Week)">Standard Appointment</option>
+                  <option value="Estimate / Quote Request">Free Estimate / Question</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="dispatch-note" id="hsLiveNote">
+              Selected: <strong>Plumbing Repair &amp; Emergency</strong> in Burlington County &middot; Direct owner-backed response.
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="hsName">Your Name *</label>
+                <input id="hsName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="hsPhone">Phone *</label>
+                <input id="hsPhone" type="tel" required placeholder="(856) 555-0142" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="hsEmail">Email Address *</label>
+              <input id="hsEmail" type="email" required placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="hsMsg">What can we help fix?</label>
+              <textarea id="hsMsg" placeholder="Town + brief description of plumbing, drain, or HVAC issue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-cobalt" style="width:100%;">Request Appointment</button>
+          </form>
+
+          <div class="confirm-box" id="hsConfirm">
+            <strong>Your Hess service brief is ready.</strong>
+            <p style="margin:6px 0 10px;" id="hsConfirmText"></p>
+            <a id="hsMailto" class="btn btn-emerald" style="width:100%;" href="mailto:office@hessplumbing.com">Send to office@hessplumbing.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">Residential, Commercial &amp; Restaurant</div>
+        <h2 class="sec-title">Complete South Jersey Plumbing &amp; Mechanical Care</h2>
+        <p class="sec-lead">Clear explanations before work begins, honest pricing, and skilled technicians personally oriented by Jack Hess Jr.</p>
+        <div class="grid-4">
+          <article class="svc-card">
+            <h3>Plumbing Service</h3>
+            <p>Full residential and commercial plumbing repairs, leak troubleshooting, sewer &amp; water line work, and 7-day emergency dispatch.</p>
+          </article>
+          <article class="svc-card">
+            <h3>Heating &amp; Cooling</h3>
+            <p>Fast, affordable HVAC repair, seasonal furnace and air conditioning service, and dependable heating maintenance (HVACR #1767).</p>
+          </article>
+          <article class="svc-card">
+            <h3>Hydro Jetting &amp; Drains</h3>
+            <p>High-pressure water jetting that safely clears grease, roots, mineral scale, and recurring clogs from residential and commercial lines.</p>
+          </article>
+          <article class="svc-card">
+            <h3>Restaurant Service</h3>
+            <p>Specialized commercial kitchen drain cleaning, grease-line hydro jetting, and rapid-response plumbing built for South Jersey restaurants.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="promise">
+      <div class="container grid-2">
+        <div>
+          <div class="sec-kicker">The Hess Family Promise</div>
+          <h2 class="sec-title">When You Call, You Speak With an Owner.</h2>
+          <p style="color:#364554;">
+            Owned and operated by Jack Hess Jr., a third-generation licensed Master Plumber with over 40 years in the trade, Hess Plumbing &amp; Drain Cleaning LLC carries forward the craft learned from his father and grandfather right here in South Jersey.
+          </p>
+          <p style="color:#364554;">
+            Jack personally orients every technician and guarantees that a courteous, trustworthy professional enters your home or business&mdash;fully explaining what repair is needed and why before turning a wrench.
+          </p>
+        </div>
+        <div id="areas" class="svc-card" style="padding:26px;">
+          <h3 style="margin-bottom:6px;">Five South Jersey Counties Served</h3>
+          <p style="margin-bottom:12px;">Based at 117 Flyatt Road, Tabernacle, NJ 08088, serving Burlington, Camden, Atlantic, Cape May, and Gloucester Counties:</p>
+          <div class="town-tags">
+            <span class="town-tag">Tabernacle</span>
+            <span class="town-tag">Medford</span>
+            <span class="town-tag">Marlton</span>
+            <span class="town-tag">Moorestown</span>
+            <span class="town-tag">Mt Laurel</span>
+            <span class="town-tag">Evesham</span>
+            <span class="town-tag">Voorhees</span>
+            <span class="town-tag">Lumberton</span>
+            <span class="town-tag">Mt Holly</span>
+            <span class="town-tag">Shamong</span>
+            <span class="town-tag">Southampton</span>
+            <span class="town-tag">Maple Shade</span>
+            <span class="town-tag">Hainesport</span>
+            <span class="town-tag">Eastampton</span>
+            <span class="town-tag">Westampton</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Hess Plumbing, Heating and Cooling</h4>
+          <p style="margin:0;">117 Flyatt Road, Tabernacle, NJ 08088<br />NJ HVACR #1767 &nbsp;|&nbsp; NJ MPL #12546</p>
+        </div>
+        <div>
+          <h4>Direct Lines (7 Days a Week)</h4>
+          <div><a href="tel:+18568890500">Primary: (856) 889-0500</a></div>
+          <div><a href="tel:+16095155150">Secondary: (609) 515-5150</a></div>
+        </div>
+        <div>
+          <h4>Email Dispatch</h4>
+          <div><a href="mailto:office@hessplumbing.com">office@hessplumbing.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Hess Plumbing &amp; Drain Cleaning, LLC &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on hessplumbing.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+18568890500">Call (856) 889-0500</a>
+    <a class="ms-book" href="#schedule">Schedule Online</a>
+  </div>
+
+  <script>
+    (function () {
+      let svc = 'Plumbing Repair & Emergency';
+      const chips = document.querySelectorAll('.svc-chip');
+      const countyEl = document.getElementById('hsCounty');
+      const urgEl = document.getElementById('hsUrgency');
+      const noteEl = document.getElementById('hsLiveNote');
+
+      function updateNote() {
+        noteEl.innerHTML = 'Selected: <strong>' + svc + '</strong> (' + urgEl.value + ') &middot; ' + countyEl.value + '.';
+      }
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          chips.forEach(function (x) { x.classList.remove('active'); });
+          c.classList.add('active');
+          svc = c.getAttribute('data-svc');
+          updateNote();
+        });
+      });
+      countyEl.addEventListener('change', updateNote);
+      urgEl.addEventListener('change', updateNote);
+
+      document.getElementById('hsForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('hsName').value.trim();
+        const phone = document.getElementById('hsPhone').value.trim();
+        const email = document.getElementById('hsEmail').value.trim();
+        const msg = document.getElementById('hsMsg').value.trim() || 'Requested callback for service.';
+        const subj = encodeURIComponent(svc + ' Request - ' + name);
+        const body = encodeURIComponent(
+          'Service: ' + svc + '\nUrgency: ' + urgEl.value + '\nCounty: ' + countyEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\nDetails: ' + msg
+        );
+        document.getElementById('hsConfirmText').textContent = 'Ready to send ' + svc + ' request for ' + name + ' to Jack & the Hess office.';
+        document.getElementById('hsMailto').href = 'mailto:office@hessplumbing.com?subject=' + subj + '&body=' + body;
+        document.getElementById('hsConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

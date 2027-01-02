@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23141618'/><text x='16' y='21' text-anchor='middle' font-size='13' font-weight='bold' fill='%23E12D39' font-family='Arial'>714</text></svg>" />
+  <title>714 Technik | Independent Porsche, European &amp; Exotic Auto Service in Portland, OR</title>
+  <meta name="description" content="Owned by Mike Salinas at 521 N Tillamook St, Portland, OR. Independent scheduled maintenance, diagnostics, repair &amp; pre-purchase inspections for Porsche (air-cooled to current), Lamborghini, McLaren, Audi, BMW &amp; Mercedes-Benz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --carbon: #141618;
+      --carbon-2: #1E2226;
+      --red: #C8232C;
+      --red-dark: #9E1A22;
+      --silver: #F2F3F5;
+      --paper: #FFFFFF;
+      --ink: #141618;
+      --muted: #525962;
+      --border: #D9DDE2;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--silver);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: #0C0E10; color: #CDD2D9; font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #FF7D85; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-num { width: 48px; height: 44px; border-radius: 6px; background: var(--carbon); color: #FF5964; display: flex; align-items: center; justify-content: center; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 0.04em; flex-shrink: 0; }
+    .brand-name { font-family: 'Chakra Petch', sans-serif; font-size: 21px; font-weight: 700; color: var(--carbon); line-height: 1.05; text-transform: uppercase; letter-spacing: 0.02em; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #262B31; white-space: nowrap; }
+    .nav a:hover { color: var(--red); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-red { background: var(--red); color: #FFFFFF; }
+    .btn-red:hover { background: var(--red-dark); color: #FFFFFF; }
+    .btn-carbon { background: var(--carbon); color: #FFFFFF; }
+    .btn-carbon:hover { background: var(--carbon-2); color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.38); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #0D0F12 0%, #191D22 65%, #2B1316 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 38px; align-items: start; }
+    .kicker {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(200,35,44,0.22); border: 1px solid rgba(255,125,133,0.45); color: #FFB3B8;
+      font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Chakra Petch', sans-serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.07; margin: 0 0 16px; letter-spacing: -0.01em; }
+    .hero-lead { font-size: 16.5px; color: #D3D8DF; max-width: 55ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .marque-pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.14); }
+    .marque-pill { padding: 6px 12px; border-radius: 4px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); font-family: 'Chakra Petch', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: #E8ECEF; }
+
+    .intake-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 50px rgba(0,0,0,0.36); }
+    .intake-card h2 { font-family: 'Chakra Petch', sans-serif; font-size: 23px; color: var(--carbon); margin: 0 0 4px; text-transform: uppercase; }
+    .in-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+    .marque-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+    .mq-btn {
+      min-height: 44px; padding: 8px 4px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--silver); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .mq-btn.active { background: var(--red); color: #FFFFFF; border-color: var(--red); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #242A30; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C6CCD4; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .diag-note { background: #FBF0F1; border-left: 4px solid var(--red); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #4A1014; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--red); margin-bottom: 6px; }
+    .sec-title { font-family: 'Chakra Petch', sans-serif; font-size: clamp(26px, 3.4vw, 38px); color: var(--carbon); margin: 0 0 12px; line-height: 1.12; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-white .card { background: var(--silver); }
+    .card h3 { font-family: 'Chakra Petch', sans-serif; font-size: 20px; color: var(--carbon); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #3D444D; margin: 0; }
+    .role-tag { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); margin-bottom: 4px; }
+
+    footer { background: var(--carbon); color: #CBD1D8; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #FF7D85; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #9199A4; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--carbon); border-top: 2px solid var(--red); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--red); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--carbon); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">521 N Tillamook St, Portland, OR 97227 &nbsp;&middot;&nbsp; Mon&ndash;Fri 9:00 AM &ndash; 5:00 PM</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+15038582512">(503) 858-2512</a>
+        <a href="mailto:mikesalinas@714technik.com">mikesalinas@714technik.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-num" aria-hidden="true">714</div>
+        <div>
+          <div class="brand-name">714 Technik</div>
+          <div class="brand-sub">Independent Porsche &amp; Exotic Auto Service &middot; Portland, OR</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#team">The Shop Team</a>
+        <a class="btn btn-red" href="#quote">Request Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">Independent Portland Specialist &middot; 521 N Tillamook St</div>
+          <h1>Precision Maintenance, Diagnostics &amp; PPI for Porsche &amp; Exotic Cars.</h1>
+          <p class="hero-lead">
+            From air-cooled 911s to modern water-cooled Porsches, Lamborghini, McLaren, Audi, BMW, and Mercedes-Benz&mdash;we inspect your model, mileage, and service records first and give you a straight explanation of what is due now and what can wait.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-red" href="tel:+15038582512">Call (503) 858-2512</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+          <div class="marque-pills" aria-label="Specialized marques">
+            <span class="marque-pill">PORSCHE</span>
+            <span class="marque-pill">LAMBORGHINI</span>
+            <span class="marque-pill">MCLAREN</span>
+            <span class="marque-pill">AUDI</span>
+            <span class="marque-pill">BMW</span>
+            <span class="marque-pill">MERCEDES-BENZ</span>
+          </div>
+        </div>
+
+        <aside class="intake-card" id="quote" aria-label="Marque service quote request">
+          <h2>Request a Vehicle Service Quote</h2>
+          <p class="in-sub">Select your marque and service scope&mdash;sent straight to Mike Salinas &amp; Dan.</p>
+
+          <div class="marque-grid" role="group" aria-label="Vehicle marque">
+            <button type="button" class="mq-btn active" data-m="Porsche">Porsche</button>
+            <button type="button" class="mq-btn" data-m="Lamborghini">Lamborghini</button>
+            <button type="button" class="mq-btn" data-m="McLaren">McLaren</button>
+            <button type="button" class="mq-btn" data-m="Audi">Audi</button>
+            <button type="button" class="mq-btn" data-m="BMW">BMW</button>
+            <button type="button" class="mq-btn" data-m="Mercedes-Benz">Mercedes</button>
+          </div>
+
+          <form id="t7Form">
+            <div class="field-row">
+              <div class="field">
+                <label for="t7Service">Service Needed</label>
+                <select id="t7Service">
+                  <option value="Scheduled / Interval Maintenance">Scheduled / Interval Maintenance</option>
+                  <option value="Diagnostics & Electrical Fault">Diagnostics &amp; Electrical</option>
+                  <option value="Pre-Purchase Inspection (PPI)">Pre-Purchase Inspection (PPI)</option>
+                  <option value="Mechanical Repair / Brakes / Suspension">Mechanical Repair</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t7Model">Model &amp; Year *</label>
+                <input id="t7Model" type="text" required placeholder="e.g., 2018 911 Carrera GTS" />
+              </div>
+            </div>
+
+            <div class="diag-note" id="t7Note">
+              <strong>Shop Intake:</strong> Porsche &middot; Scheduled / Interval Maintenance at 521 N Tillamook St, Portland.
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="t7Name">Your Name *</label>
+                <input id="t7Name" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="t7Phone">Phone *</label>
+                <input id="t7Phone" type="tel" required placeholder="(503) 555-0148" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="t7Email">Email *</label>
+              <input id="t7Email" type="email" required placeholder="you@example.com" />
+            </div>
+            <button type="submit" class="btn btn-red" style="width:100%;">Prepare Service Quote</button>
+          </form>
+
+          <div class="confirm-box" id="t7Confirm">
+            <strong>Vehicle brief ready for 714 Technik.</strong>
+            <p style="margin:6px 0 10px;" id="t7ConfirmText"></p>
+            <a id="t7Mailto" class="btn btn-carbon" style="width:100%;" href="mailto:mikesalinas@714technik.com">Send to mikesalinas@714technik.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">Model-Specific Precision</div>
+        <h2 class="sec-title">Straight Answers Before Any Work Starts</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Scheduled Interval Maintenance</h3>
+            <p>From routine visits to 40,000-mile, intermediate, and major services tailored to your exact model, mileage, and driving history&mdash;air-cooled 911s to current generations.</p>
+          </article>
+          <article class="card">
+            <h3>Root-Cause Diagnostics &amp; Electrical</h3>
+            <p>A fault code is a starting point, not an answer. We trace check-engine and electrical issues to the true cause and explain our findings before turning a bolt.</p>
+          </article>
+          <article class="card">
+            <h3>Pre-Purchase Inspections (PPI)</h3>
+            <p>Thorough independent inspection for prospective Porsche, European, and exotic buyers across the Portland metro area.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="team">
+      <div class="container">
+        <div class="sec-kicker">The People Behind the Work</div>
+        <h2 class="sec-title">Dealer-Trained Experience in an Independent Portland Shop</h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="role-tag">Owner</div>
+            <h3>Mike Salinas</h3>
+            <p>Founder and owner of 714 Technik, providing direct communication and transparent technical guidance from your first call to final delivery.</p>
+          </div>
+          <div class="card">
+            <div class="role-tag">Shop Operations Manager</div>
+            <h3>Dan</h3>
+            <p>Brings dealer-trained operational precision to an independent shop dedicated exclusively to Porsche, European, and exotic automobiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>714 Technik</h4>
+          <p style="margin:0;">521 N Tillamook St, Portland, OR 97227<br />Porsche, Lamborghini, McLaren, Audi, BMW &amp; Mercedes-Benz.</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p style="margin:0;">Monday &ndash; Friday: 9:00 AM &ndash; 5:00 PM</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div><a href="tel:+15038582512">Phone: (503) 858-2512</a></div>
+          <div><a href="mailto:mikesalinas@714technik.com">mikesalinas@714technik.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 714 Technik &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on 714technikpdx.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+15038582512">Call (503) 858-2512</a>
+    <a class="ms-book" href="#quote">Request Quote</a>
+  </div>
+
+  <script>
+    (function () {
+      let marque = 'Porsche';
+      const mqBtns = document.querySelectorAll('.mq-btn');
+      const svcEl = document.getElementById('t7Service');
+      const noteEl = document.getElementById('t7Note');
+
+      function updateNote() {
+        noteEl.innerHTML = '<strong>Shop Intake:</strong> ' + marque + ' &middot; ' + svcEl.value + ' at 521 N Tillamook St, Portland.';
+      }
+      mqBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          mqBtns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          marque = b.getAttribute('data-m');
+          updateNote();
+        });
+      });
+      svcEl.addEventListener('change', updateNote);
+
+      document.getElementById('t7Form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const model = document.getElementById('t7Model').value.trim();
+        const name = document.getElementById('t7Name').value.trim();
+        const phone = document.getElementById('t7Phone').value.trim();
+        const email = document.getElementById('t7Email').value.trim();
+        const subj = encodeURIComponent(marque + ' ' + svcEl.value + ' - ' + model);
+        const body = encodeURIComponent(
+          'Marque: ' + marque + '\nModel/Year: ' + model + '\nService: ' + svcEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email
+        );
+        document.getElementById('t7ConfirmText').textContent = 'Ready to send ' + marque + ' (' + model + ') inquiry for ' + name + ' to Mike Salinas.';
+        document.getElementById('t7Mailto').href = 'mailto:mikesalinas@714technik.com?subject=' + subj + '&body=' + body;
+        document.getElementById('t7Confirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

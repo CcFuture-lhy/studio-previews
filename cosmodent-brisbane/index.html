@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23114B46'/><text x='16' y='22' text-anchor='middle' font-size='17' font-weight='bold' fill='%23E5D09D' font-family='Georgia'>C</text></svg>" />
+  <title>Cosmodent Brisbane | Premium Veneers, Digital Smile Design &amp; Dental Implants</title>
+  <meta name="description" content="Accredited cosmetic dentistry clinics in Brisbane CBD (420 George St) and South Brisbane (139 Melbourne St). Complimentary consultations for veneers, Digital Smile Design &amp; dental implants." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #114B46;
+      --teal-deep: #0B3330;
+      --gold: #9A7738;
+      --gold-soft: #F7F1E3;
+      --porcelain: #F9F8F5;
+      --paper: #FFFFFF;
+      --ink: #162221;
+      --muted: #4E5E5C;
+      --border: #E0DDD4;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--porcelain);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--teal-deep); color: #D4E4E1; font-size: 13px; }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #E8D29B; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 50%; background: var(--teal); color: #E8D29B; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 700; flex-shrink: 0; }
+    .brand-name { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 700; color: var(--teal); line-height: 1.05; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #263836; white-space: nowrap; }
+    .nav a:hover { color: var(--teal); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 8px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-teal { background: var(--teal); color: #FFFFFF; }
+    .btn-teal:hover { background: var(--teal-deep); color: #FFFFFF; }
+    .btn-gold { background: var(--gold); color: #FFFFFF; }
+    .btn-gold:hover { background: #7E602B; color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: var(--teal); color: var(--teal); }
+    .btn-outline:hover { background: rgba(17,75,70,0.06); }
+
+    .hero { padding: 54px 0 66px; background: linear-gradient(180deg, #F1F6F5 0%, var(--porcelain) 100%); border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 38px; align-items: start; }
+    .eyebrow {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: var(--gold-soft); border: 1px solid #DFCFA8; color: #6E5220;
+      font-size: 13px; font-weight: 700; margin-bottom: 16px;
+    }
+    .hero h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(36px, 4.8vw, 56px); line-height: 1.06; color: var(--teal-deep); margin: 0 0 16px; }
+    .hero-lead { font-size: 16.5px; color: #364947; max-width: 55ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .clinic-strip { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 22px; border-top: 1px solid var(--border); }
+    .clinic-mini { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+    .clinic-mini strong { display: block; color: var(--teal); font-size: 14px; }
+    .clinic-mini span { font-size: 13px; color: var(--muted); }
+
+    .consult-card { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 26px; box-shadow: 0 18px 40px rgba(17,75,70,0.09); }
+    .consult-card h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; color: var(--teal-deep); margin: 0 0 4px; line-height: 1.1; }
+    .c-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+    .clinic-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .cl-btn {
+      min-height: 44px; padding: 8px 6px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--porcelain); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .cl-btn.active { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #263836; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C8D2D0; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .plan-note { background: #EDF5F4; border-left: 4px solid var(--teal); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: var(--teal-deep); margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #F7F1E3; border: 1px solid #DFCFA8; color: #4A3512; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 6px; }
+    .sec-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(28px, 3.8vw, 42px); color: var(--teal-deep); margin: 0 0 12px; line-height: 1.12; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
+    .section-white .card { background: var(--porcelain); }
+    .card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; color: var(--teal); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #3A4B49; margin: 0; }
+
+    .disclaimer-box {
+      background: #F4F5F2; border: 1px solid var(--border); border-left: 4px solid var(--gold);
+      border-radius: 8px; padding: 22px 24px; font-size: 14px; color: #3A4644;
+    }
+    .disclaimer-box h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; color: var(--teal-deep); margin: 0 0 8px; }
+
+    footer { background: var(--teal-deep); color: #CBDCD9; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #E8D29B; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #9BB8B3; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--teal-deep); border-top: 2px solid #E8D29B; padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--gold); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--teal-deep); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .clinic-strip, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">Accredited Cosmetic Dentistry Clinics &middot; Brisbane CBD &amp; South Brisbane</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:0732362984">CBD: (07) 3236 2984</a>
+        <a href="tel:0739057500">South Brisbane: (07) 3905 7500</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">C</div>
+        <div>
+          <div class="brand-name">Cosmodent</div>
+          <div class="brand-sub">Cosmetic Dentistry &middot; Brisbane &amp; Adelaide</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#treatments">Treatments</a>
+        <a href="#clinics">Brisbane Clinics</a>
+        <a href="#risks">Treatment Risks</a>
+        <a class="btn btn-teal" href="#consult">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Complimentary Obligation-Free Consultation</div>
+          <h1>Premium Veneers, Digital Smile Design &amp; Dental Implants in Brisbane.</h1>
+          <p class="hero-lead">
+            Cosmodent connects you with experienced cosmetic dentists across accredited Brisbane CBD and South Brisbane clinics, combining modern digital smile planning with personalised clinical care.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-teal" href="#consult">Book Complimentary Consult</a>
+            <a class="btn btn-outline" href="tel:0732362984">Call (07) 3236 2984</a>
+          </div>
+          <div class="clinic-strip">
+            <div class="clinic-mini">
+              <strong>Brisbane CBD &mdash; Brisbane Dental</strong>
+              <span>420 George Street, Brisbane QLD 4000 &middot; (07) 3236 2984</span>
+            </div>
+            <div class="clinic-mini">
+              <strong>South Brisbane &mdash; Melbourne St Dental Studio</strong>
+              <span>139 Melbourne St, South Brisbane QLD 4101 &middot; (07) 3905 7500</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="consult-card" id="consult" aria-label="Complimentary smile consultation request">
+          <h2>Start Your Smile Consultation</h2>
+          <p class="c-sub">Select your preferred Brisbane clinic and treatment of interest.</p>
+
+          <div class="clinic-toggle" role="group" aria-label="Clinic location">
+            <button type="button" class="cl-btn active" data-cl="Brisbane CBD (420 George St)">Brisbane CBD</button>
+            <button type="button" class="cl-btn" data-cl="South Brisbane (139 Melbourne St)">South Brisbane</button>
+          </div>
+
+          <form id="cdForm">
+            <div class="field">
+              <label for="cdTreat">Treatment of Interest</label>
+              <select id="cdTreat">
+                <option value="Premium Veneers">Premium Veneers</option>
+                <option value="Digital Smile Design">Digital Smile Design</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Teeth Whitening & Cosmetic Consultation">Teeth Whitening / Smile Makeover</option>
+              </select>
+            </div>
+
+            <div class="plan-note" id="cdPlan">
+              <strong>Consultation Summary:</strong> Premium Veneers at Brisbane CBD (420 George St) &middot; Obligation-free assessment.
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="cdName">Full Name *</label>
+                <input id="cdName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="cdPhone">Phone *</label>
+                <input id="cdPhone" type="tel" required placeholder="0412 555 019" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="cdEmail">Email Address *</label>
+              <input id="cdEmail" type="email" required placeholder="you@example.com.au" />
+            </div>
+            <div class="field">
+              <label for="cdNotes">How can we help?</label>
+              <textarea id="cdNotes" placeholder="Share your smile goals or preferred days..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-teal" style="width:100%;">Prepare Consultation Enquiry</button>
+          </form>
+
+          <div class="confirm-box" id="cdConfirm">
+            <strong>Enquiry prepared for Cosmodent Brisbane.</strong>
+            <p style="margin:6px 0 10px;" id="cdConfirmText"></p>
+            <a id="cdMailto" class="btn btn-gold" style="width:100%;" href="mailto:info@cosmodent.com.au">Send to info@cosmodent.com.au</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="treatments">
+      <div class="container">
+        <div class="sec-kicker">Cosmetic &amp; Restorative Focus</div>
+        <h2 class="sec-title">Tailored Treatments Guided by Modern Dental Technology</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Premium Veneers</h3>
+            <p>Custom porcelain and cosmetic veneer planning crafted to match facial proportions, shade harmony, and long-term dental health.</p>
+          </article>
+          <article class="card">
+            <h3>Digital Smile Design</h3>
+            <p>Preview and refine your proposed smile structure with digital diagnostic imaging prior to committing to treatment.</p>
+          </article>
+          <article class="card">
+            <h3>Dental Implants &amp; Whitening</h3>
+            <p>Reliable restorative dental implant pathways and professional whitening options delivered in accredited Brisbane clinics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="risks">
+      <div class="container">
+        <div class="disclaimer-box">
+          <h3>General Clinical Disclaimer &amp; Treatment Risks</h3>
+          <p style="margin:0 0 8px;">
+            &bull; All dental procedures carry risks.<br />
+            &bull; Results, risks, and recovery times vary between individuals.<br />
+            &bull; No outcome can be guaranteed.
+          </p>
+          <p style="margin:0;">
+            This information is general in nature and should not be taken as medical advice. Please consult a registered health practitioner to assess your personal circumstances and determine whether a treatment is suitable for you.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="clinics">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Brisbane CBD &mdash; Brisbane Dental</h4>
+          <p style="margin:0 0 6px;">420 George Street, Brisbane QLD 4000</p>
+          <a href="tel:0732362984">Ph: (07) 3236 2984</a>
+        </div>
+        <div>
+          <h4>South Brisbane &mdash; Melbourne St Dental Studio</h4>
+          <p style="margin:0 0 6px;">139 Melbourne St, South Brisbane QLD 4101</p>
+          <a href="tel:0739057500">Ph: (07) 3905 7500</a>
+        </div>
+        <div>
+          <h4>Direct Enquiries</h4>
+          <div><a href="mailto:info@cosmodent.com.au">info@cosmodent.com.au</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Cosmodent Brisbane &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on cosmodent.com.au</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:0732362984">Call (07) 3236 2984</a>
+    <a class="ms-book" href="#consult">Book Consult</a>
+  </div>
+
+  <script>
+    (function () {
+      let clinic = 'Brisbane CBD (420 George St)';
+      const clBtns = document.querySelectorAll('.cl-btn');
+      const treatEl = document.getElementById('cdTreat');
+      const planEl = document.getElementById('cdPlan');
+
+      function updatePlan() {
+        planEl.innerHTML = '<strong>Consultation Summary:</strong> ' + treatEl.value + ' at ' + clinic + ' &middot; Obligation-free assessment.';
+      }
+      clBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          clBtns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          clinic = b.getAttribute('data-cl');
+          updatePlan();
+        });
+      });
+      treatEl.addEventListener('change', updatePlan);
+
+      document.getElementById('cdForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('cdName').value.trim();
+        const phone = document.getElementById('cdPhone').value.trim();
+        const email = document.getElementById('cdEmail').value.trim();
+        const notes = document.getElementById('cdNotes').value.trim() || 'Complimentary consultation enquiry.';
+        const subj = encodeURIComponent('Consultation Enquiry: ' + treatEl.value + ' - ' + clinic);
+        const body = encodeURIComponent(
+          'Preferred Clinic: ' + clinic + '\nTreatment: ' + treatEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\nNotes: ' + notes
+        );
+        document.getElementById('cdConfirmText').textContent = 'Prepared ' + treatEl.value + ' consultation enquiry at ' + clinic + ' for ' + name + '.';
+        document.getElementById('cdMailto').href = 'mailto:info@cosmodent.com.au?subject=' + subj + '&body=' + body;
+        document.getElementById('cdConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

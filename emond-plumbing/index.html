@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230F2439'/><path d='M9 9h14v4H13v3h8v4h-8v3h10v4H9V9z' fill='%23E07A33'/></svg>" />
+  <title>Emond Plumbing &amp; Heating, Inc. | Plumbing, HVAC &amp; Sheet Metal Across MA, CT &amp; RI</title>
+  <meta name="description" content="40th Anniversary open-shop Plumbing, HVAC &amp; Sheet Metal contractor operating from Taunton MA, Newington CT, and Warwick RI. 180+ technicians and 24/7 emergency dispatch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0F2439;
+      --navy-mid: #1B3754;
+      --copper: #C85A17;
+      --copper-dark: #A1450E;
+      --bg: #F4F6F8;
+      --paper: #FFFFFF;
+      --ink: #131B24;
+      --muted: #4E5B69;
+      --border: #D8DFE6;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Top Dispatch Bar */
+    .top-bar { background: var(--navy); color: #E2E9F0; font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .top-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-meta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: #C2D0DE; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #36C275; display: inline-block; margin-right: 6px; }
+    .top-links { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .top-links a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-weight: 600; color: #FFFFFF; }
+    .top-links a:hover { color: #F5A36C; }
+
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 6px; background: var(--navy); color: #F5A36C; display: flex; align-items: center; justify-content: center; font-family: 'Barlow Condensed', sans-serif; font-size: 24px; font-weight: 700; flex-shrink: 0; }
+    .brand-title { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.05; color: var(--navy); }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #2B3947; white-space: nowrap; }
+    .nav a:hover { color: var(--copper); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-copper { background: var(--copper); color: #FFFFFF; }
+    .btn-copper:hover { background: var(--copper-dark); color: #FFFFFF; }
+    .btn-navy { background: var(--navy); color: #FFFFFF; }
+    .btn-navy:hover { background: var(--navy-mid); color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.4); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
+
+    /* Hero */
+    .hero { background: linear-gradient(135deg, #0A1826 0%, #0F2439 60%, #1B3754 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 36px; align-items: start; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+      background: rgba(200,90,23,0.18); border: 1px solid rgba(245,163,108,0.4); color: #F9BA8B; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(38px, 5vw, 60px); line-height: 1.04; margin: 0 0 16px; letter-spacing: 0.005em; }
+    .hero-lead { font-size: 17px; color: #D2DCE6; max-width: 56ch; margin: 0 0 26px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px; }
+    .stats-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.14); }
+    .stat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 32px; font-weight: 700; line-height: 1.05; color: #FFFFFF; }
+    .stat-lbl { font-size: 13px; color: #B8C7D6; }
+
+    /* Interactive Estimator Card */
+    .estimator-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 48px rgba(0,0,0,0.28); }
+    .estimator-card h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; margin: 0 0 4px; color: var(--navy); line-height: 1.1; }
+    .est-sub { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+    .seg-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+    .seg-btn {
+      min-height: 44px; padding: 8px 6px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .seg-btn.active { background: var(--navy); color: #FFFFFF; border-color: var(--navy); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #243240; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C5CFD9; border-radius: 6px;
+      font-size: 15px; color: var(--ink); background: #FFFFFF;
+    }
+    .field textarea { min-height: 68px; resize: vertical; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .live-summary {
+      background: #EEF3F8; border-left: 4px solid var(--copper); border-radius: 6px;
+      padding: 12px 14px; margin: 14px 0; font-size: 13.5px; color: #1E2E3E;
+    }
+    .live-summary strong { color: var(--navy); display: block; margin-bottom: 2px; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    /* Sections */
+    .section { padding: 64px 0; }
+    .section-alt { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--copper); margin-bottom: 6px; }
+    .sec-title { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.1; margin: 0 0 12px; color: var(--navy); }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 66ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-alt .card { background: var(--bg); }
+    .card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; margin: 0 0 8px; color: var(--navy); line-height: 1.15; }
+    .card p { margin: 0 0 12px; font-size: 15px; color: #364554; }
+    .check-list { margin: 0; padding: 0; list-style: none; }
+    .check-list li { padding: 4px 0 4px 20px; position: relative; font-size: 14.5px; color: #243240; }
+    .check-list li::before { content: "▪"; position: absolute; left: 0; color: var(--copper); font-weight: 700; }
+
+    .office-card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 22px; }
+    .office-state { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--copper); }
+    .office-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 24px; margin: 4px 0 8px; color: var(--navy); }
+    .office-phone { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--navy); font-size: 16px; }
+    .office-phone:hover { color: var(--copper); }
+
+    footer { background: var(--navy); color: #C7D4E0; padding: 44px 0 36px; font-size: 14px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    footer h4 { color: #FFFFFF; font-size: 15px; margin: 0 0 10px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #E2E9F0; }
+    footer a:hover { color: #F5A36C; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; color: #9DB0C2; }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--navy); border-top: 2px solid var(--copper); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--copper); color: #FFFFFF; }
+    .ms-quote { background: #FFFFFF; color: var(--navy); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .stats-strip { grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+      .stat-num { font-size: 26px; }
+      .top-meta { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-meta">
+        <span><span class="pulse-dot"></span>24-Hour Emergency Service Center</span>
+        <span>Office: Mon&ndash;Fri 8:00 AM &ndash; 4:00 PM</span>
+        <span>MA &bull; CT &bull; RI &bull; Southern NH</span>
+      </div>
+      <div class="top-links">
+        <a href="tel:+15088800580">MA: (508) 880-0580</a>
+        <a href="mailto:info@emondplumbing.net">info@emondplumbing.net</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">E</div>
+        <div>
+          <div class="brand-title">Emond Plumbing &amp; Heating, Inc.</div>
+          <div class="brand-sub">Plumbing, HVAC &amp; Sheet Metal &middot; 40th Anniversary</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#divisions">Divisions</a>
+        <a href="#heritage">Why Emond</a>
+        <a href="#offices">MA / CT / RI Offices</a>
+        <a class="btn btn-copper" href="#estimator">Request Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">Celebrating 40 Years &middot; Open-Shop Mechanical Leader</div>
+          <h1>Licensed Plumbing, HVAC &amp; Sheet Metal Across New England.</h1>
+          <p class="hero-lead">
+            Founded by Don Emond Jr. with a single truck and headquartered in Taunton, MA, Emond deploys 180+ OSHA-trained field technicians and project managers for multi-residential builds, commercial mechanical systems, and 24/7 home service.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-copper" href="tel:+15088800580">Call 24/7 Dispatch: (508) 880-0580</a>
+            <a class="btn btn-outline" href="#offices">View MA, CT &amp; RI Offices</a>
+          </div>
+          <div class="stats-strip">
+            <div>
+              <div class="stat-num">40 Yrs</div>
+              <div class="stat-lbl">New England Craftsmanship</div>
+            </div>
+            <div>
+              <div class="stat-num">180+</div>
+              <div class="stat-lbl">Licensed Techs &amp; PMs</div>
+            </div>
+            <div>
+              <div class="stat-num">3 States</div>
+              <div class="stat-lbl">MA, CT &amp; RI Offices</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="estimator-card" id="estimator" aria-label="Project and Service Dispatch Request">
+          <h2>Instant Dispatch &amp; Bid Routing</h2>
+          <p class="est-sub">Select your state and division for immediate routing to the right Emond office.</p>
+
+          <div class="seg-tabs" role="group" aria-label="Division">
+            <button type="button" class="seg-btn active" data-div="24/7 Service & Repair">24/7 Service</button>
+            <button type="button" class="seg-btn" data-div="Residential Equipment">Home Install</button>
+            <button type="button" class="seg-btn" data-div="Multi-Res / Commercial">Commercial</button>
+          </div>
+
+          <form id="emForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="emState">Office Region</label>
+                <select id="emState">
+                  <option value="Massachusetts (Taunton — 508-880-0580)">Massachusetts / Southern NH</option>
+                  <option value="Connecticut (Newington — 860-372-4474)">Eastern Connecticut</option>
+                  <option value="Rhode Island (Warwick — 401-943-0051)">Rhode Island</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="emTrade">Primary Trade</label>
+                <select id="emTrade">
+                  <option value="Plumbing & Piping">Plumbing &amp; Piping</option>
+                  <option value="HVAC Heating & Cooling">HVAC Heating &amp; Cooling</option>
+                  <option value="Sheet Metal Fabrication">Sheet Metal Fabrication</option>
+                  <option value="Design-Build Mechanical">Design-Build Mechanical</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="live-summary" id="emSummary">
+              <strong>Routing Preview:</strong>
+              <span id="emSummaryText">24/7 Service &amp; Repair &middot; Plumbing &amp; Piping &middot; Direct to Taunton, MA dispatch (508) 880-0580.</span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="emName">Your Name *</label>
+                <input id="emName" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="emPhone">Phone *</label>
+                <input id="emPhone" type="tel" required placeholder="(508) 555-0190" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="emEmail">Email Address *</label>
+              <input id="emEmail" type="email" required placeholder="name@company.com" />
+            </div>
+            <div class="field">
+              <label for="emNotes">Project or Issue Details</label>
+              <textarea id="emNotes" placeholder="Address, equipment type, or project timeline..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-copper" style="width:100%;">Prepare Dispatch Request</button>
+          </form>
+
+          <div class="confirm-box" id="emConfirm">
+            <strong>Request ready for Emond Plumbing &amp; Heating.</strong>
+            <p style="margin:6px 0 10px;" id="emConfirmText"></p>
+            <a id="emMailto" class="btn btn-navy" style="width:100%;" href="mailto:info@emondplumbing.net">Send Directly to info@emondplumbing.net</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="divisions">
+      <div class="container">
+        <div class="sec-kicker">Core Mechanical Capabilities</div>
+        <h2 class="sec-title">Three Specialized Divisions Under One Roof</h2>
+        <p class="sec-lead">Whether engineering a multi-residential podium project or answering a midnight heating call in South Coast Massachusetts, every job is backed by in-house OSHA and code training.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Multi-Residential &amp; Commercial Construction</h3>
+            <p>Full mechanical engineering, piping, HVAC, and sheet metal fabrication tailored to schedule and budget.</p>
+            <ul class="check-list">
+              <li>New construction, podium &amp; post-tension</li>
+              <li>Design-build &amp; historic mill renovations</li>
+              <li>Office, retail &amp; commercial mechanicals</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Residential Equipment Installation</h3>
+            <p>Dedicated sales and installation teams for existing homes, renovations, and new residential construction.</p>
+            <ul class="check-list">
+              <li>High-efficiency HVAC &amp; heating upgrades</li>
+              <li>Plumbing system replacements</li>
+              <li>Energy-efficient equipment &amp; financing options</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>24/7 Service &amp; Preventative Maintenance</h3>
+            <p>Round-the-clock residential and light commercial dispatch across Taunton, South Coast, and South Shore, MA.</p>
+            <ul class="check-list">
+              <li>24-hour emergency service center</li>
+              <li>Preventative maintenance plans</li>
+              <li>Fast diagnostics &amp; code-compliant repairs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="heritage">
+      <div class="container">
+        <div class="sec-kicker">Built on Safety &amp; Longevity</div>
+        <h2 class="sec-title">Why Developers &amp; Homeowners Trust Emond</h2>
+        <p class="sec-lead">Featured in <em>Construction in Focus</em> magazine as one of New England&rsquo;s largest open-shop plumbing, HVAC, and sheet metal contractors.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Dedicated In-House Training Facility</h3>
+            <p>Ongoing OSHA safety, first aid, latest plumbing codes, and installation innovation training for all 180+ employees.</p>
+          </div>
+          <div class="card">
+            <h3>Single-Truck Roots to Regional Scale</h3>
+            <p>Started by Don Emond Jr. over 30 years ago and celebrating 40 years of craftsmanship without losing direct accountability.</p>
+          </div>
+          <div class="card">
+            <h3>Licensed Across Four States</h3>
+            <p>Stationed crews across Massachusetts, Rhode Island, Eastern Connecticut, and Southern New Hampshire keep timelines on track.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="offices">
+      <div class="container">
+        <div class="sec-kicker">Regional Locations</div>
+        <h2 class="sec-title">Direct Dispatch Offices in MA, CT &amp; RI</h2>
+        <p class="sec-lead">Office hours Monday&ndash;Friday, 8:00 AM &ndash; 4:00 PM. 24-hour emergency service center available daily.</p>
+        <div class="grid-3">
+          <div class="office-card">
+            <div class="office-state">Massachusetts HQ</div>
+            <h3>Taunton, MA</h3>
+            <p style="margin:0 0 8px;color:var(--muted);">555 Winthrop Street<br />Taunton, MA 02780</p>
+            <a class="office-phone" href="tel:+15088800580">(508) 880-0580</a>
+          </div>
+          <div class="office-card">
+            <div class="office-state">Connecticut Office</div>
+            <h3>Newington, CT</h3>
+            <p style="margin:0 0 8px;color:var(--muted);">705 North Mountain Rd, Ste A-105<br />Newington, CT 06111</p>
+            <a class="office-phone" href="tel:+18603724474">(860) 372-4474</a>
+          </div>
+          <div class="office-card">
+            <div class="office-state">Rhode Island Office</div>
+            <h3>Warwick, RI</h3>
+            <p style="margin:0 0 8px;color:var(--muted);">3970 Post Road<br />Warwick, RI 02886</p>
+            <a class="office-phone" href="tel:+14019430051">(401) 943-0051</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Emond Plumbing &amp; Heating, Inc.</h4>
+          <p style="margin:0;max-width:44ch;">Licensed Plumbing, HVAC &amp; Sheet Metal contractor serving Massachusetts, Rhode Island, Eastern Connecticut, and Southern New Hampshire.</p>
+        </div>
+        <div>
+          <h4>Emergency &amp; Office Dispatch</h4>
+          <div><a href="tel:+15088800580">MA / 24-Hr Emergency: (508) 880-0580</a></div>
+          <div><a href="mailto:info@emondplumbing.net">Email: info@emondplumbing.net</a></div>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p style="margin:0;">Office: Mon&ndash;Fri, 8:00 AM &ndash; 4:00 PM<br />Emergency Service Center: 24/7</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Emond Plumbing &amp; Heating, Inc. &mdash; Redesign Concept Preview</span>
+        <span>Verified public info from emondplumbingandheating.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick actions">
+    <a class="ms-call" href="tel:+15088800580">Call (508) 880-0580</a>
+    <a class="ms-quote" href="#estimator">Request Service</a>
+  </div>
+
+  <script>
+    (function () {
+      let currentDiv = '24/7 Service & Repair';
+      const btns = document.querySelectorAll('.seg-btn');
+      const stateEl = document.getElementById('emState');
+      const tradeEl = document.getElementById('emTrade');
+      const sumEl = document.getElementById('emSummaryText');
+
+      function updateSummary() {
+        sumEl.textContent = currentDiv + ' \u00B7 ' + tradeEl.value + ' \u00B7 Routed to ' + stateEl.value + '.';
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          btns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          currentDiv = b.getAttribute('data-div');
+          updateSummary();
+        });
+      });
+      stateEl.addEventListener('change', updateSummary);
+      tradeEl.addEventListener('change', updateSummary);
+
+      document.getElementById('emForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('emName').value.trim();
+        const phone = document.getElementById('emPhone').value.trim();
+        const email = document.getElementById('emEmail').value.trim();
+        const notes = document.getElementById('emNotes').value.trim() || 'No additional notes provided.';
+        const subj = encodeURIComponent('[' + currentDiv + '] ' + tradeEl.value + ' Request - ' + name);
+        const body = encodeURIComponent(
+          'Division: ' + currentDiv + '\nRegion: ' + stateEl.value + '\nTrade: ' + tradeEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\nDetails: ' + notes
+        );
+        document.getElementById('emConfirmText').textContent = 'Prepared ' + currentDiv + ' request for ' + name + ' (' + stateEl.value + ').';
+        document.getElementById('emMailto').href = 'mailto:info@emondplumbing.net?subject=' + subj + '&body=' + body;
+        document.getElementById('emConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

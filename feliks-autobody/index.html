@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23181A1F'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='bold' fill='%23D9383E' font-family='Arial'>F</text></svg>" />
+  <title>Feliks Auto Body Ltd. | Calgary Collision Repair &amp; Painting Since 1980</title>
+  <meta name="description" content="Family-owned Calgary collision &amp; dent repair shop since 1980 at 1928 27 Ave NE. Insurance-approved, lifetime ownership warranty, 2 paint bays, 3 body bays &amp; frame machine. Call 403-250-9039." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --graphite: #181A1F;
+      --graphite-2: #242830;
+      --crimson: #B82025;
+      --crimson-dark: #92181C;
+      --steel: #F4F5F7;
+      --paper: #FFFFFF;
+      --ink: #16181D;
+      --muted: #525864;
+      --border: #DCDFE6;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--steel);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--crimson); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--graphite); color: #D7DCE3; font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #FF8C90; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-emblem { width: 44px; height: 44px; border-radius: 8px; background: var(--crimson); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; flex-shrink: 0; }
+    .brand-name { font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700; color: var(--graphite); line-height: 1.1; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #2B303A; white-space: nowrap; }
+    .nav a:hover { color: var(--crimson); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-crimson { background: var(--crimson); color: #FFFFFF; }
+    .btn-crimson:hover { background: var(--crimson-dark); color: #FFFFFF; }
+    .btn-dark { background: var(--graphite); color: #FFFFFF; }
+    .btn-dark:hover { background: var(--graphite-2); color: #FFFFFF; }
+    .btn-outline-w { background: transparent; border-color: rgba(255,255,255,0.4); color: #FFFFFF; }
+    .btn-outline-w:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #121418 0%, #1D2129 68%, #2E171A 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 38px; align-items: start; }
+    .eyebrow {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(184,32,37,0.24); border: 1px solid rgba(255,140,144,0.4); color: #FFB3B6;
+      font-size: 13px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.07; margin: 0 0 16px; letter-spacing: -0.025em; }
+    .hero-lead { font-size: 16.5px; color: #D2D7DF; max-width: 55ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+    .stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); }
+    .stat-v { font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700; color: #FFFFFF; }
+    .stat-l { font-size: 13px; color: #B4BCC8; }
+
+    .est-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 50px rgba(0,0,0,0.32); }
+    .est-card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: var(--graphite); margin: 0 0 4px; }
+    .est-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .claim-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .claim-btn {
+      min-height: 44px; padding: 8px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--steel); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer;
+    }
+    .claim-btn.active { background: var(--crimson); color: #FFFFFF; border-color: var(--crimson); }
+    .panel-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .panel-chip {
+      min-height: 44px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--paper); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .panel-chip.selected { background: var(--graphite); color: #FFFFFF; border-color: var(--graphite); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #262C36; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C8CDD6; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .scope-box { background: #F8EFF0; border-left: 4px solid var(--crimson); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #3D1214; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--crimson); margin-bottom: 6px; }
+    .sec-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(26px, 3.5vw, 38px); color: var(--graphite); margin: 0 0 12px; line-height: 1.12; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-white .card { background: var(--steel); }
+    .card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 19px; color: var(--graphite); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #3D4450; margin: 0; }
+    .bay-num { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--crimson); line-height: 1; margin-bottom: 6px; }
+
+    footer { background: var(--graphite); color: #CBD1DA; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #FF8C90; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #959EAB; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--graphite); border-top: 2px solid var(--crimson); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--crimson); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--graphite); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .grid-3, .grid-4, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">1928 27 Ave NE, Calgary, AB T2E 7A5 &nbsp;&middot;&nbsp; Mon&ndash;Fri 8:00 AM &ndash; 5:00 PM</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+14032509039">403-250-9039</a>
+        <a href="mailto:info@feliksautobody.com">info@feliksautobody.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-emblem" aria-hidden="true">FA</div>
+        <div>
+          <div class="brand-name">Feliks Auto Body Ltd.</div>
+          <div class="brand-sub">Calgary Family Collision Shop &middot; Est. 1980</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#facility">Our Facility</a>
+        <a href="#warranty">Lifetime Warranty</a>
+        <a class="btn btn-crimson" href="#estimate">Free Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Calgary Family-Owned Since 1980 &middot; Preferred Insurance Shop</div>
+          <h1>Showroom-Standard Collision &amp; Dent Repairs Backed for Life.</h1>
+          <p class="hero-lead">
+            For over 45 years at 1928 27 Ave NE, Feliks Auto Body Ltd. has restored all makes and models with honest estimates, insurance claim setup, full vehicle cleaning upon completion, and a warranty for as long as you own your car.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-crimson" href="tel:+14032509039">Call 403-250-9039</a>
+            <a class="btn btn-outline-w" href="#facility">Tour Our 6-Bay Shop</a>
+          </div>
+          <div class="stat-row">
+            <div>
+              <div class="stat-v">45+ Yrs</div>
+              <div class="stat-l">Serving Calgary Since 1980</div>
+            </div>
+            <div>
+              <div class="stat-v">Lifetime</div>
+              <div class="stat-l">Ownership Repair Warranty</div>
+            </div>
+            <div>
+              <div class="stat-v">All Makes</div>
+              <div class="stat-l">Insurance Claim Approved</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="est-card" id="estimate" aria-label="Book free collision estimate">
+          <h2>Book Your Free Estimate</h2>
+          <p class="est-sub">Tell us how you&rsquo;re paying and which areas need work&mdash;we help set up insurance claims too.</p>
+
+          <div class="claim-toggle" role="group" aria-label="Claim type">
+            <button type="button" class="claim-btn active" data-claim="Insurance Claim">Insurance Claim</button>
+            <button type="button" class="claim-btn" data-claim="Out-of-Pocket / Private">Private / Out-of-Pocket</button>
+          </div>
+
+          <div class="field">
+            <label>Affected Areas (Tap to select)</label>
+            <div class="panel-grid">
+              <button type="button" class="panel-chip selected" data-p="Front Bumper / Hood">Front / Bumper</button>
+              <button type="button" class="panel-chip" data-p="Doors / Side Panel">Side / Doors</button>
+              <button type="button" class="panel-chip" data-p="Rear Bumper / Quarter">Rear / Quarter</button>
+              <button type="button" class="panel-chip" data-p="Paint / Scratches">Paint &amp; Scratches</button>
+            </div>
+          </div>
+
+          <div class="scope-box" id="fkScope">
+            <strong>Estimate Summary:</strong> Insurance Claim &middot; Front Bumper / Hood &middot; Free appointment at 1928 27 Ave NE.
+          </div>
+
+          <form id="fkForm">
+            <div class="field">
+              <label for="fkCar">Vehicle Year, Make &amp; Model *</label>
+              <input id="fkCar" type="text" required placeholder="e.g., 2022 Toyota RAV4" />
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="fkName">Your Name *</label>
+                <input id="fkName" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="fkPhone">Phone *</label>
+                <input id="fkPhone" type="tel" required placeholder="403-555-0182" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fkEmail">Email *</label>
+              <input id="fkEmail" type="email" required placeholder="you@example.ca" />
+            </div>
+            <button type="submit" class="btn btn-crimson" style="width:100%;">Schedule Estimate Appointment</button>
+          </form>
+
+          <div class="confirm-box" id="fkConfirm">
+            <strong>Estimate appointment ready for Feliks Auto Body Ltd.</strong>
+            <p style="margin:6px 0 10px;" id="fkConfirmText"></p>
+            <a id="fkMailto" class="btn btn-dark" style="width:100%;" href="mailto:info@feliksautobody.com">Send to info@feliksautobody.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">One-Stop Calgary Collision Shop</div>
+        <h2 class="sec-title">Complete Structural &amp; Cosmetic Restoration</h2>
+        <p class="sec-lead">We go the extra mile to get necessary repairs approved, avoid unnecessary work, and return every vehicle clean and ready for the road.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Collision &amp; Frame Repair</h3>
+            <p>Dedicated frame straightening machine and full vehicle hoist allow our experienced technicians to restore structural accuracy top to bottom.</p>
+          </article>
+          <article class="card">
+            <h3>Auto Body Refinishing &amp; Dents</h3>
+            <p>Factory-matched painting across two dedicated paint bays for scratches, dents, hail, and panel replacements on all makes and models.</p>
+          </article>
+          <article class="card">
+            <h3>Insurance Claim Assistance</h3>
+            <p>Approved and preferred repair shop for auto insurance claims&mdash;we help set up your claim and keep repairs stress-free from drop-off to pickup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="facility">
+      <div class="container">
+        <div class="sec-kicker">Built for Fast Turnaround</div>
+        <h2 class="sec-title">Inside Our Northeast Calgary Facility</h2>
+        <p class="sec-lead">Family-friendly waiting area (with colouring pages for children) paired with specialized collision equipment.</p>
+        <div class="grid-4">
+          <div class="card">
+            <div class="bay-num">2</div>
+            <h3>Dedicated Paint Bays</h3>
+            <p>Clean, controlled refinishing for durable showroom gloss.</p>
+          </div>
+          <div class="card">
+            <div class="bay-num">3</div>
+            <h3>Body Shop Bays</h3>
+            <p>Dedicated structural and dent repair space to keep wait times low.</p>
+          </div>
+          <div class="card">
+            <div class="bay-num">1</div>
+            <h3>In-House Wash Bay</h3>
+            <p>Every repair includes vehicle cleaning upon completion.</p>
+          </div>
+          <div class="card" id="warranty">
+            <div class="bay-num">100%</div>
+            <h3>Ownership Warranty</h3>
+            <p>Guaranteed workmanship for as long as you own your vehicle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Feliks Auto Body Ltd.</h4>
+          <p style="margin:0;">1928 27 Ave NE, Calgary, AB T2E 7A5<br />Family-owned and operated in Calgary since 1980.</p>
+        </div>
+        <div>
+          <h4>Shop Hours</h4>
+          <p style="margin:0;">Monday &ndash; Friday: 8:00 AM &ndash; 5:00 PM<br />Free estimates by appointment.</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div><a href="tel:+14032509039">Phone: 403-250-9039</a></div>
+          <div><a href="mailto:info@feliksautobody.com">info@feliksautobody.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Feliks Auto Body Ltd. &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on feliksautobody.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+14032509039">Call 403-250-9039</a>
+    <a class="ms-book" href="#estimate">Free Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      let claim = 'Insurance Claim';
+      const selectedPanels = new Set(['Front Bumper / Hood']);
+      const claimBtns = document.querySelectorAll('.claim-btn');
+      const panelBtns = document.querySelectorAll('.panel-chip');
+      const scopeEl = document.getElementById('fkScope');
+
+      function updateScope() {
+        const list = selectedPanels.size ? Array.from(selectedPanels).join(', ') : 'General Inspection';
+        scopeEl.innerHTML = '<strong>Estimate Summary:</strong> ' + claim + ' &middot; ' + list + ' &middot; Free appointment at 1928 27 Ave NE.';
+      }
+      claimBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          claimBtns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          claim = b.getAttribute('data-claim');
+          updateScope();
+        });
+      });
+      panelBtns.forEach(function (p) {
+        p.addEventListener('click', function () {
+          const val = p.getAttribute('data-p');
+          if (selectedPanels.has(val)) {
+            selectedPanels.delete(val);
+            p.classList.remove('selected');
+          } else {
+            selectedPanels.add(val);
+            p.classList.add('selected');
+          }
+          updateScope();
+        });
+      });
+
+      document.getElementById('fkForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const car = document.getElementById('fkCar').value.trim();
+        const name = document.getElementById('fkName').value.trim();
+        const phone = document.getElementById('fkPhone').value.trim();
+        const email = document.getElementById('fkEmail').value.trim();
+        const areas = selectedPanels.size ? Array.from(selectedPanels).join(', ') : 'General Inspection';
+        const subj = encodeURIComponent('Free Estimate Appointment: ' + car + ' (' + claim + ')');
+        const body = encodeURIComponent(
+          'Claim Type: ' + claim + '\nVehicle: ' + car + '\nAffected Areas: ' + areas +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email
+        );
+        document.getElementById('fkConfirmText').textContent = 'Prepared ' + claim + ' estimate brief for ' + name + ' (' + car + ').';
+        document.getElementById('fkMailto').href = 'mailto:info@feliksautobody.com?subject=' + subj + '&body=' + body;
+        document.getElementById('fkConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

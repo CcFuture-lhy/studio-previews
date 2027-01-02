@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231A3A2E'/><path d='M4 18L16 8l12 10h-4v8H8v-8H4z' fill='%23D48753'/></svg>" />
+  <title>Sanderson Roofing | Ottawa&rsquo;s Fourth-Generation Roofing Contractors Since 1895</title>
+  <meta name="description" content="Serving Ottawa, Kanata, Nepean, Orleans &amp; West Carleton since 1895. Residential shingle, commercial flat roofing, storm repairs, and snow &amp; ice removal. Call 613-233-9369." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --pine: #1A3A2E;
+      --pine-deep: #11271F;
+      --cedar: #A85426;
+      --cedar-dark: #87411C;
+      --stone: #F6F5F1;
+      --paper: #FFFFFF;
+      --ink: #19211E;
+      --muted: #4E5B55;
+      --border: #DCD9CF;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--stone);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--cedar); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--pine-deep); color: #D7E2DC; font-size: 13px; }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #F0B088; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-badge { width: 44px; height: 44px; border-radius: 6px; background: var(--pine); color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .brand-name { font-family: 'Libre Baskerville', Georgia, serif; font-size: 18px; color: var(--pine); line-height: 1.15; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #2A3832; white-space: nowrap; }
+    .nav a:hover { color: var(--cedar); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-cedar { background: var(--cedar); color: #FFFFFF; }
+    .btn-cedar:hover { background: var(--cedar-dark); color: #FFFFFF; }
+    .btn-pine { background: var(--pine); color: #FFFFFF; }
+    .btn-pine:hover { background: var(--pine-deep); color: #FFFFFF; }
+    .btn-ghost { background: transparent; border-color: rgba(255,255,255,0.42); color: #FFFFFF; }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #11271F 0%, #1A3A2E 65%, #23493B 100%); color: #FFFFFF; padding: 58px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 38px; align-items: start; }
+    .heritage-tag {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(212,135,83,0.18); border: 1px solid rgba(240,176,136,0.42); color: #F5C3A2;
+      font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(30px, 4vw, 46px); line-height: 1.15; margin: 0 0 16px; }
+    .hero-lead { font-size: 16.5px; color: #D7E4DD; max-width: 55ch; margin: 0 0 26px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+    .proof-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.16); }
+    .proof-val { font-family: 'Libre Baskerville', Georgia, serif; font-size: 22px; color: #FFFFFF; }
+    .proof-lbl { font-size: 12.5px; color: #BDD0C6; margin-top: 2px; }
+
+    .quote-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 48px rgba(0,0,0,0.28); }
+    .quote-card h2 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 21px; color: var(--pine); margin: 0 0 4px; }
+    .quote-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .type-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .type-btn {
+      min-height: 44px; padding: 8px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--stone); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer;
+    }
+    .type-btn.active { background: var(--pine); color: #FFFFFF; border-color: var(--pine); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #24322C; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C8CECA; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field textarea { min-height: 64px; resize: vertical; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .scope-bar { background: #EEF4F1; border-left: 4px solid var(--cedar); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #193026; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cedar); margin-bottom: 6px; }
+    .sec-title { font-family: 'Libre Baskerville', Georgia, serif; font-size: clamp(24px, 3.2vw, 34px); color: var(--pine); margin: 0 0 12px; line-height: 1.2; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 66ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-white .card { background: var(--stone); }
+    .card h3 { font-family: 'Libre Baskerville', Georgia, serif; font-size: 18px; color: var(--pine); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #36443E; margin: 0; }
+
+    .award-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+    .award-item { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 18px; font-size: 14px; font-weight: 600; color: var(--pine); }
+
+    footer { background: var(--pine-deep); color: #CBD8D1; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #F0B088; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #9CB4A7; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--pine-deep); border-top: 2px solid var(--cedar); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--cedar); color: #FFFFFF; }
+    .ms-quote { background: #FFFFFF; color: var(--pine-deep); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .award-bar, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">5350 Canotek Rd, Unit 7, Ottawa, ON K1J 9C9 &nbsp;&middot;&nbsp; Mon&ndash;Thu 8:00 AM&ndash;4:30 PM &bull; Fri 8:00 AM&ndash;2:00 PM</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+16132339369">613-233-9369</a>
+        <a href="mailto:info@sandersonroofing.com">info@sandersonroofing.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 13L12 5l9 8h-3v7H6v-7H3z" stroke="#F0B088" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="brand-name">Sanderson Roofing</div>
+          <div class="brand-sub">Ottawa&rsquo;s Trusted Roofers Since 1895</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Roofing Services</a>
+        <a href="#problems">Common Repairs</a>
+        <a href="#credentials">130-Year Legacy</a>
+        <a class="btn btn-cedar" href="#quote">Get a Free Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="heritage-tag">Fourth-Generation Family Business &middot; Est. 1895</div>
+          <h1>Ottawa&rsquo;s Most Respected Residential &amp; Commercial Flat Roofing Team.</h1>
+          <p class="hero-lead">
+            For over 125 years, Sanderson Roofing has protected homes and commercial buildings across Ottawa, Kanata, Nepean, Orleans, and West Carleton with fibreglass architectural shingles, modified bitumen flat roofs, and industry-leading warranties.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-cedar" href="tel:+16132339369">Call 613-233-9369</a>
+            <a class="btn btn-ghost" href="#services">Explore Roofing Services</a>
+          </div>
+          <div class="proof-grid">
+            <div>
+              <div class="proof-val">Since 1895</div>
+              <div class="proof-lbl">Oldest Ottawa Roofer</div>
+            </div>
+            <div>
+              <div class="proof-val">BBB Torch</div>
+              <div class="proof-lbl">Multi-Time Award Winner</div>
+            </div>
+            <div>
+              <div class="proof-val">4th Gen</div>
+              <div class="proof-lbl">Fully Insured Crews</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="quote-card" id="quote" aria-label="Free Ottawa Roofing Quote">
+          <h2>Request a Free Ottawa Roof Quote</h2>
+          <p class="quote-sub">Peak season runs April&ndash;November. Book your inspection or repair estimate early.</p>
+
+          <div class="type-row" role="group" aria-label="Property type">
+            <button type="button" class="type-btn active" data-prop="Residential Roofing">Residential Home</button>
+            <button type="button" class="type-btn" data-prop="Commercial / Flat Roofing">Commercial / Flat Roof</button>
+          </div>
+
+          <form id="srForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="srService">Roofing Need</label>
+                <select id="srService">
+                  <option value="Full Roof Replacement">Full Roof Replacement</option>
+                  <option value="Flat Roof Repair / Ponding Water">Flat Roof / Ponding Water</option>
+                  <option value="Shingle Leak or Storm Blow-Off">Leak / Severe Wind Blow-Off</option>
+                  <option value="Routine Roof Maintenance">Routine Maintenance</option>
+                  <option value="Snow & Ice Removal">Snow &amp; Ice Removal</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="srArea">Ottawa Area</label>
+                <select id="srArea">
+                  <option value="Central Ottawa">Central Ottawa</option>
+                  <option value="Kanata">Kanata</option>
+                  <option value="Nepean">Nepean</option>
+                  <option value="Orleans">Orleans</option>
+                  <option value="West Carleton">West Carleton</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="scope-bar" id="srScope">
+              <strong>Quote Brief:</strong> Residential Roofing &middot; Full Roof Replacement in Central Ottawa.
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="srName">Full Name *</label>
+                <input id="srName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="srPhone">Phone *</label>
+                <input id="srPhone" type="tel" required placeholder="613-555-0192" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="srEmail">Email *</label>
+              <input id="srEmail" type="email" required placeholder="you@example.ca" />
+            </div>
+            <div class="field">
+              <label for="srNotes">Roof Details or Street Address</label>
+              <textarea id="srNotes" placeholder="Tell us about leaks, roof age, or flat/shingle system..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-cedar" style="width:100%;">Prepare Free Quote Request</button>
+          </form>
+
+          <div class="confirm-box" id="srConfirm">
+            <strong>Quote request ready for Sanderson Roofing.</strong>
+            <p style="margin:6px 0 10px;" id="srConfirmText"></p>
+            <a id="srMailto" class="btn btn-pine" style="width:100%;" href="mailto:info@sandersonroofing.com">Send to info@sandersonroofing.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">Full-Service Roofing</div>
+        <h2 class="sec-title">Built for Ottawa&rsquo;s Toughest Winters &amp; Windstorms</h2>
+        <p class="sec-lead">Payment accepted via Visa, MasterCard, Cash, Cheque, e-Transfer, and PayPal.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Residential Shingle &amp; Replacement</h3>
+            <p>Fibreglass architectural shingles, leak diagnostics, and full tear-off replacements installed with hands-on care across Ottawa.</p>
+          </article>
+          <article class="card">
+            <h3>Commercial &amp; Flat Roofing</h3>
+            <p>Modified bitumen flat roof installation, ponding-water drainage remediation, and scheduled commercial preventative maintenance.</p>
+          </article>
+          <article class="card">
+            <h3>Storm Repair &amp; Snow / Ice Removal</h3>
+            <p>Prompt repair for severe windstorm blow-offs, leaking flashings, and seasonal winter snow &amp; ice buildup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="problems">
+      <div class="container">
+        <div class="sec-kicker">When to Call Us</div>
+        <h2 class="sec-title">Common Ottawa Roofing Issues We Solve Fast</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Leaky Roofs &amp; Damp Walls</h3>
+            <p>Early moisture detection stops insulation rot and costly interior drywall damage before water spreads.</p>
+          </div>
+          <div class="card">
+            <h3>Severe Wind Blow-Offs</h3>
+            <p>Missing shingles or lifted flat-roof seams after high winds? Schedule an inspection to seal your envelope fast.</p>
+          </div>
+          <div class="card">
+            <h3>Ponding Water on Flat Roofs</h3>
+            <p>Standing water from obstructed drainage or uneven decking accelerates membrane wear&mdash;fixed cleanly with targeted maintenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="sec-kicker">Recognized Industry Leadership</div>
+        <h2 class="sec-title">Founding Member &amp; Award-Winning Heritage</h2>
+        <p class="sec-lead">The only roofing company in Ottawa to earn the Better Business Bureau Torch Award multiple times.</p>
+        <div class="award-bar">
+          <div class="award-item">Founding Member &mdash; Better Business Bureau of Ottawa</div>
+          <div class="award-item">Founding Member &mdash; Ontario Industrial Roofing Contractors Assoc.</div>
+          <div class="award-item">Founding Member &mdash; Canadian Roofing Contractors Assoc.</div>
+          <div class="award-item">Safety Awards &mdash; Construction Safety Assoc. of Ontario</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Sanderson Roofing</h4>
+          <p style="margin:0;">5350 Canotek Rd, Unit 7, Ottawa, ON K1J 9C9, Canada<br />Serving Ottawa, Kanata, Nepean, Orleans &amp; West Carleton.</p>
+        </div>
+        <div>
+          <h4>Office Hours</h4>
+          <p style="margin:0;">Mon&ndash;Thu: 8:00 AM &ndash; 4:30 PM<br />Friday: 8:00 AM &ndash; 2:00 PM<br />Sat &amp; Sun: Closed</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div><a href="tel:+16132339369">Tel: 613-233-9369</a></div>
+          <div><a href="mailto:info@sandersonroofing.com">info@sandersonroofing.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Sanderson Roofing &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on sandersonroofing.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+16132339369">Call 613-233-9369</a>
+    <a class="ms-quote" href="#quote">Free Quote</a>
+  </div>
+
+  <script>
+    (function () {
+      let prop = 'Residential Roofing';
+      const btns = document.querySelectorAll('.type-btn');
+      const svcEl = document.getElementById('srService');
+      const areaEl = document.getElementById('srArea');
+      const scopeEl = document.getElementById('srScope');
+
+      function syncScope() {
+        scopeEl.innerHTML = '<strong>Quote Brief:</strong> ' + prop + ' &middot; ' + svcEl.value + ' in ' + areaEl.value + '.';
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          btns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          prop = b.getAttribute('data-prop');
+          syncScope();
+        });
+      });
+      svcEl.addEventListener('change', syncScope);
+      areaEl.addEventListener('change', syncScope);
+
+      document.getElementById('srForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('srName').value.trim();
+        const phone = document.getElementById('srPhone').value.trim();
+        const email = document.getElementById('srEmail').value.trim();
+        const notes = document.getElementById('srNotes').value.trim() || 'Requested free quote.';
+        const subj = encodeURIComponent('Free Quote: ' + prop + ' - ' + areaEl.value + ' (' + name + ')');
+        const body = encodeURIComponent(
+          'Property Type: ' + prop + '\nService: ' + svcEl.value + '\nArea: ' + areaEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\nDetails: ' + notes
+        );
+        document.getElementById('srConfirmText').textContent = 'Ready to send your ' + prop + ' quote request for ' + areaEl.value + '.';
+        document.getElementById('srMailto').href = 'mailto:info@sandersonroofing.com?subject=' + subj + '&body=' + body;
+        document.getElementById('srConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%236E1624'/><text x='16' y='22' text-anchor='middle' font-size='16' font-weight='bold' fill='%23E8C882' font-family='Georgia'>FH</text></svg>" />
+  <title>Forest Hill Auto Body Co. Ltd. | Toronto &amp; Richmond Hill Collision Repair Since 1947</title>
+  <meta name="description" content="Pacitti family collision repair in Toronto (2829 Dufferin St) and Richmond Hill (89 Newkirk Rd). Serving the GTA since 1947. Approved by 24+ insurers, I-CAR &amp; CAA accredited, lifetime warranty." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --burgundy: #6E1624;
+      --burgundy-deep: #4A0D17;
+      --gold: #9A7024;
+      --gold-light: #E8C882;
+      --linen: #FBF9F6;
+      --paper: #FFFFFF;
+      --ink: #1B1819;
+      --muted: #585053;
+      --border: #E5DED9;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--linen);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--burgundy); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--burgundy-deep); color: #F0E3E5; font-size: 13px; }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: var(--gold-light); }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .monogram { width: 44px; height: 44px; border-radius: 8px; background: var(--burgundy); color: var(--gold-light); display: flex; align-items: center; justify-content: center; font-family: 'Newsreader', Georgia, serif; font-size: 20px; font-weight: 700; flex-shrink: 0; }
+    .brand-name { font-family: 'Newsreader', Georgia, serif; font-size: 21px; font-weight: 700; color: var(--burgundy); line-height: 1.1; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #362C2E; white-space: nowrap; }
+    .nav a:hover { color: var(--burgundy); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-burg { background: var(--burgundy); color: #FFFFFF; }
+    .btn-burg:hover { background: var(--burgundy-deep); color: #FFFFFF; }
+    .btn-gold { background: var(--gold); color: #FFFFFF; }
+    .btn-gold:hover { background: #7D591A; color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.4); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #340810 0%, #58111D 62%, #6E1624 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 38px; align-items: start; }
+    .badge {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(232,200,130,0.16); border: 1px solid rgba(232,200,130,0.45); color: var(--gold-light);
+      font-size: 13px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Newsreader', Georgia, serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; margin: 0 0 16px; }
+    .hero-lead { font-size: 16.5px; color: #EFE1E3; max-width: 55ch; margin: 0 0 24px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+    .lang-strip { font-size: 13px; color: #E2CDD1; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.16); }
+    .lang-strip strong { color: var(--gold-light); }
+
+    .concierge-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 50px rgba(0,0,0,0.3); }
+    .concierge-card h2 { font-family: 'Newsreader', Georgia, serif; font-size: 24px; color: var(--burgundy); margin: 0 0 4px; }
+    .c-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; }
+    .loc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .loc-btn {
+      min-height: 44px; padding: 8px 6px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--linen); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .loc-btn.active { background: var(--burgundy); color: #FFFFFF; border-color: var(--burgundy); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #312729; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #D3C9C4; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .route-box { background: #FBF4E7; border-left: 4px solid var(--gold); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #3C2B0C; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 6px; }
+    .sec-title { font-family: 'Newsreader', Georgia, serif; font-size: clamp(26px, 3.5vw, 38px); color: var(--burgundy); margin: 0 0 12px; line-height: 1.15; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-white .card { background: var(--linen); }
+    .card h3 { font-family: 'Newsreader', Georgia, serif; font-size: 21px; color: var(--burgundy); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #43393B; margin: 0; }
+
+    footer { background: var(--burgundy-deep); color: #E4D5D8; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: var(--gold-light); }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #C2AAB0; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--burgundy-deep); border-top: 2px solid var(--gold-light); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--gold); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--burgundy-deep); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">I-CAR&reg; &middot; CAA Accredited &middot; Collision Solutions Network &middot; Approved by 24+ Insurers</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+14167891253">Toronto: 416-789-1253</a>
+        <a href="tel:+19057809254">Richmond Hill: 905-780-9254</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="monogram" aria-hidden="true">FH</div>
+        <div>
+          <div class="brand-name">Forest Hill Auto Body Co. Ltd.</div>
+          <div class="brand-sub">Pacitti Family Legacy &middot; Toronto Since 1947</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Collision Services</a>
+        <a href="#locations">Two GTA Shops</a>
+        <a href="#heritage">Pacitti Family</a>
+        <a class="btn btn-burg" href="#estimate">Book Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Toronto Staple Since 1947 &middot; Lifetime Collision Warranty</div>
+          <h1>Certified GTA Collision Repair, Fibre-Optic Paint Matching &amp; On-Site Rentals.</h1>
+          <p class="hero-lead">
+            Run by Luigi and Florinda Pacitti and serving the Greater Toronto Area from North York and Richmond Hill, Forest Hill Auto Body combines eco-friendly collision facilities, Mitchell &amp; Audatex estimating, and approval by over 24 insurance companies.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="tel:+14167891253">Toronto: 416-789-1253</a>
+            <a class="btn btn-outline" href="tel:+19057809254">Richmond Hill: 905-780-9254</a>
+          </div>
+          <div class="lang-strip">
+            <strong>6 Languages Spoken On-Site:</strong> English &bull; Italian &bull; Portuguese &bull; Cantonese &bull; Mandarin &bull; Spanish
+          </div>
+        </div>
+
+        <aside class="concierge-card" id="estimate" aria-label="Dual-location repair estimate request">
+          <h2>Schedule Your Repair Estimate</h2>
+          <p class="c-sub">Choose your preferred shop and language&mdash;we respond within one business day.</p>
+
+          <div class="loc-row" role="group" aria-label="Shop location">
+            <button type="button" class="loc-btn active" data-loc="Richmond Hill (89 Newkirk Rd)" data-email="luigi@foresthillautobody.ca">Richmond Hill (North)</button>
+            <button type="button" class="loc-btn" data-loc="Toronto (2829 Dufferin St)" data-email="luigi@foresthillautobody.ca">Toronto (Dufferin St)</button>
+          </div>
+
+          <form id="fhForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="fhLang">Preferred Language</label>
+                <select id="fhLang">
+                  <option value="English">English</option>
+                  <option value="Italian">Italian</option>
+                  <option value="Portuguese">Portuguese</option>
+                  <option value="Cantonese">Cantonese</option>
+                  <option value="Mandarin">Mandarin</option>
+                  <option value="Spanish">Spanish</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fhMobility">Courtesy Mobility</label>
+                <select id="fhMobility">
+                  <option value="On-Site Car Rental Needed">On-Site Car Rental</option>
+                  <option value="Free Shuttle Service">Free Shuttle Service</option>
+                  <option value="No Rental / Shuttle Needed">Not Needed</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="route-box" id="fhRoute">
+              <strong>Shop Routing:</strong> Richmond Hill (89 Newkirk Rd) &middot; English &middot; On-Site Car Rental Needed.
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="fhName">Your Name *</label>
+                <input id="fhName" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="fhPhone">Phone *</label>
+                <input id="fhPhone" type="tel" required placeholder="416-555-0194" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="fhEmail">Email *</label>
+              <input id="fhEmail" type="email" required placeholder="you@example.ca" />
+            </div>
+            <div class="field">
+              <label for="fhDetails">Vehicle &amp; Damage Notes</label>
+              <textarea id="fhDetails" placeholder="Vehicle make/model, insurer name (if applicable), and damage notes..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-burg" style="width:100%;">Prepare Estimate Request</button>
+          </form>
+
+          <div class="confirm-box" id="fhConfirm">
+            <strong>Estimate request ready for Forest Hill Auto Body.</strong>
+            <p style="margin:6px 0 10px;" id="fhConfirmText"></p>
+            <a id="fhMailto" class="btn btn-gold" style="width:100%;" href="mailto:luigi@foresthillautobody.ca">Send to luigi@foresthillautobody.ca</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">All-Inclusive Collision Facility</div>
+        <h2 class="sec-title">Precision Equipment, Eco-Friendly Refinishing &amp; Detailing</h2>
+        <p class="sec-lead">Backed by hassle-free lifetime collision warranties (non-transferrable guarantee; rust repairs excluded) and CAA-accredited technicians.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Frame, Unibody &amp; Wheel Alignment</h3>
+            <p>Modern unibody straightening, precision welding, urethane coating, fibreglass repair, and accurate wheel alignment on-site.</p>
+          </article>
+          <article class="card">
+            <h3>Fibre-Optic Paint &amp; Digital Estimates</h3>
+            <p>Fibre-optic colour matching paired with Mitchell and Audatex estimating software accepted by over 24 major insurance companies.</p>
+          </article>
+          <article class="card">
+            <h3>Full Detailing, Shuttle &amp; Rentals</h3>
+            <p>Interior &amp; engine shampooing, polishing, waxing, complimentary shuttle service, and convenient on-site rental vehicles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="locations">
+      <div class="container">
+        <div class="sec-kicker">Two Convenient GTA Locations</div>
+        <h2 class="sec-title">North York &amp; Richmond Hill &mdash; Open Mon&ndash;Fri 8:00 AM to 5:30 PM</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Forest Hill Auto Body (Toronto)</h3>
+            <p style="margin-bottom:10px;">2829 Dufferin Street, Toronto, ON M6B 3R9<br />Mon&ndash;Fri: 8:00 AM &ndash; 5:30 PM &middot; Fax: 416-789-9689</p>
+            <a class="btn btn-burg" href="tel:+14167891253">Call 416-789-1253</a>
+          </div>
+          <div class="card">
+            <h3>Forest Hill North Auto Collision (Richmond Hill)</h3>
+            <p style="margin-bottom:10px;">89 Newkirk Road, Richmond Hill, ON L4C 2C6<br />Mon&ndash;Fri: 8:00 AM &ndash; 5:30 PM &middot; Fax: 905-780-9256</p>
+            <a class="btn btn-burg" href="tel:+19057809254">Call 905-780-9254</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="heritage">
+      <div class="container">
+        <div class="sec-kicker">Family Owned &amp; Operated</div>
+        <h2 class="sec-title">In the Pacitti Family Since 1971</h2>
+        <p class="sec-lead">Purchased in 1971 by Italian immigrants Domenic and Marisa Pacitti and led today by Luigi and Florinda Pacitti, Forest Hill Auto Body sponsors local youth hockey and remains committed to honest, eco-friendly service across Toronto.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Forest Hill Auto Body Co. Ltd.</h4>
+          <p style="margin:0;">Serving Toronto, North York &amp; Richmond Hill since 1947.<br />Collision Solutions Network &middot; I-CAR&reg; &middot; CAA Accredited.</p>
+        </div>
+        <div>
+          <h4>Direct Phone Lines</h4>
+          <div><a href="tel:+14167891253">Toronto: 416-789-1253</a></div>
+          <div><a href="tel:+19057809254">Richmond Hill: 905-780-9254</a></div>
+        </div>
+        <div>
+          <h4>Email Dispatch</h4>
+          <div><a href="mailto:luigi@foresthillautobody.ca">luigi@foresthillautobody.ca</a></div>
+          <div><a href="mailto:forest.hill.south@bellnet.ca">forest.hill.south@bellnet.ca</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Forest Hill Auto Body Co. Ltd. &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on foresthillautobody.ca</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+14167891253">Call 416-789-1253</a>
+    <a class="ms-book" href="#estimate">Book Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      let loc = 'Richmond Hill (89 Newkirk Rd)';
+      let targetEmail = 'luigi@foresthillautobody.ca';
+      const locBtns = document.querySelectorAll('.loc-btn');
+      const langEl = document.getElementById('fhLang');
+      const mobEl = document.getElementById('fhMobility');
+      const routeEl = document.getElementById('fhRoute');
+
+      function updateRoute() {
+        routeEl.innerHTML = '<strong>Shop Routing:</strong> ' + loc + ' &middot; ' + langEl.value + ' &middot; ' + mobEl.value + '.';
+      }
+      locBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          locBtns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          loc = b.getAttribute('data-loc');
+          targetEmail = b.getAttribute('data-email');
+          updateRoute();
+        });
+      });
+      langEl.addEventListener('change', updateRoute);
+      mobEl.addEventListener('change', updateRoute);
+
+      document.getElementById('fhForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('fhName').value.trim();
+        const phone = document.getElementById('fhPhone').value.trim();
+        const email = document.getElementById('fhEmail').value.trim();
+        const details = document.getElementById('fhDetails').value.trim() || 'Collision estimate request.';
+        const subj = encodeURIComponent('Estimate Request - ' + loc + ' (' + name + ')');
+        const body = encodeURIComponent(
+          'Location: ' + loc + '\nPreferred Language: ' + langEl.value + '\nMobility: ' + mobEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email + '\nVehicle/Notes: ' + details
+        );
+        document.getElementById('fhConfirmText').textContent = 'Ready to send ' + loc + ' estimate request (' + langEl.value + ') for ' + name + '.';
+        document.getElementById('fhMailto').href = 'mailto:' + targetEmail + '?subject=' + subj + '&body=' + body;
+        document.getElementById('fhConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111317'/><text x='16' y='22' text-anchor='middle' font-size='16' font-weight='bold' fill='%233B82F6' font-family='Arial'>EC</text></svg>" />
+  <title>Exclusive Collision Centre Inc. | North York &amp; Toronto Certified Collision, PPF &amp; Restoration</title>
+  <meta name="description" content="Toronto's one-stop collision, PDR, 3M PPF, ceramic coating, rim refinishing, and vintage restoration centre at 228 Milvan Dr, North York. 45-min pickup &amp; drop-off valet. Call 416-741-9090." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --onyx: #111317;
+      --onyx-2: #1B1F27;
+      --cobalt: #1D4ED8;
+      --cobalt-dark: #163CA8;
+      --bg: #F6F7FA;
+      --paper: #FFFFFF;
+      --ink: #111317;
+      --muted: #525967;
+      --border: #DEE2EA;
+      --max-w: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--onyx); color: #D4DAE4; font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #93C5FD; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 8px; background: var(--onyx); color: #60A5FA; display: flex; align-items: center; justify-content: center; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 18px; flex-shrink: 0; }
+    .brand-name { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; color: var(--onyx); line-height: 1.1; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: #2D333E; white-space: nowrap; }
+    .nav a:hover { color: var(--cobalt); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 6px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-cobalt { background: var(--cobalt); color: #FFFFFF; }
+    .btn-cobalt:hover { background: var(--cobalt-dark); color: #FFFFFF; }
+    .btn-onyx { background: var(--onyx); color: #FFFFFF; }
+    .btn-onyx:hover { background: var(--onyx-2); color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.38); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #0A0C10 0%, #141923 68%, #102347 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 38px; align-items: start; }
+    .kicker {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(29,78,216,0.25); border: 1px solid rgba(147,197,253,0.45); color: #BFDBFE;
+      font-size: 13px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(32px, 4.2vw, 50px); line-height: 1.08; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .hero-lead { font-size: 16.5px; color: #D3DBE7; max-width: 55ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; }
+    .meta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); }
+    .meta-v { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; color: #FFFFFF; }
+    .meta-l { font-size: 13px; color: #B4C0D4; }
+
+    .config-card { background: var(--paper); color: var(--ink); border-radius: 10px; padding: 26px; box-shadow: 0 22px 50px rgba(0,0,0,0.34); }
+    .config-card h2 { font-family: 'Syne', sans-serif; font-size: 21px; color: var(--onyx); margin: 0 0 4px; }
+    .cfg-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+    .svc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .svc-btn {
+      min-height: 44px; padding: 8px 6px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .svc-btn.active { background: var(--cobalt); color: #FFFFFF; border-color: var(--cobalt); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #242A34; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #C8D0DC; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .valet-note { background: #EEF4FF; border-left: 4px solid var(--cobalt); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #162E63; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cobalt); margin-bottom: 6px; }
+    .sec-title { font-family: 'Syne', sans-serif; font-size: clamp(25px, 3.4vw, 36px); color: var(--onyx); margin: 0 0 12px; line-height: 1.15; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+    .section-white .card { background: var(--bg); }
+    .card h3 { font-family: 'Syne', sans-serif; font-size: 18px; color: var(--onyx); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #3D4552; margin: 0; }
+
+    footer { background: var(--onyx); color: #C9D1DD; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #93C5FD; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.12); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #8F9AAD; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--onyx); border-top: 2px solid var(--cobalt); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--cobalt); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--onyx); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">228 Milvan Dr, Toronto, ON M9L 2A5 &nbsp;&middot;&nbsp; Mon&ndash;Fri 7:30 AM &ndash; 4:30 PM &middot; Sat by Appt</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+14167419090">416-741-9090</a>
+        <a href="mailto:service@exclusivecollision.com">service@exclusivecollision.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">EC</div>
+        <div>
+          <div class="brand-name">Exclusive Collision Centre Inc.</div>
+          <div class="brand-sub">North York &amp; Greater Toronto &middot; Collision, PPF &amp; Restoration</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Repair Services</a>
+        <a href="#protection">PPF &amp; Detailing</a>
+        <a href="#valet">Valet Service</a>
+        <a class="btn btn-cobalt" href="#quote">Start Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">North York&rsquo;s One-Stop Collision &amp; Protection Studio</div>
+          <h1>Collision Repair, 3M PPF, Ceramic Coating &amp; Concierge Valet.</h1>
+          <p class="hero-lead">
+            Located at 228 Milvan Dr in Toronto, Exclusive Collision Centre Inc. goes far beyond standard bodywork&mdash;combining structural collision repair, paintless dent removal, rim refinishing, vehicle &amp; motorcycle wrapping, vintage restoration, and 45-minute radius pickup &amp; drop-off valet.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-cobalt" href="tel:+14167419090">Call 416-741-9090</a>
+            <a class="btn btn-outline" href="#services">View All 14 Services</a>
+          </div>
+          <div class="meta-grid">
+            <div>
+              <div class="meta-v">45 Min</div>
+              <div class="meta-l">Pickup &amp; Drop-Off Valet Radius</div>
+            </div>
+            <div>
+              <div class="meta-v">One-Stop</div>
+              <div class="meta-l">Body, Glass, Rims &amp; Mechanical</div>
+            </div>
+            <div>
+              <div class="meta-v">Mon&ndash;Sat</div>
+              <div class="meta-l">7:30 AM&ndash;4:30 PM (Sat by Appt)</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="config-card" id="quote" aria-label="Collision and detailing quote configurator">
+          <h2>Talk With an Exclusive Representative</h2>
+          <p class="cfg-sub">Configure your service scope and valet preference for direct routing to our service desk.</p>
+
+          <div class="svc-grid" role="group" aria-label="Primary service">
+            <button type="button" class="svc-btn active" data-s="Collision & Paint Refinishing">Collision &amp; Paint</button>
+            <button type="button" class="svc-btn" data-s="3M PPF / Ceramic / Wrapping">PPF, Wrap &amp; Ceramic</button>
+            <button type="button" class="svc-btn" data-s="PDR, Glass & Rim Refinish">PDR / Glass / Rims</button>
+            <button type="button" class="svc-btn" data-s="Vintage Vehicle Restoration">Vintage Restoration</button>
+          </div>
+
+          <form id="ecForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="ecValet">Valet &amp; Rental Option</label>
+                <select id="ecValet">
+                  <option value="Pickup & Drop-Off Valet (Within 45 Min)">Pickup &amp; Drop-Off Valet (45 Min)</option>
+                  <option value="Car Rental Coordination">Car Rental Assistance</option>
+                  <option value="Self Drop-Off at 228 Milvan Dr">Self Drop-Off (228 Milvan Dr)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ecDay">Preferred Visit</label>
+                <select id="ecDay">
+                  <option value="Weekday (Mon-Fri 7:30 AM - 4:30 PM)">Weekday (7:30 AM &ndash; 4:30 PM)</option>
+                  <option value="Saturday (By Appointment)">Saturday (By Appointment)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="valet-note" id="ecBrief">
+              <strong>Selected Scope:</strong> Collision &amp; Paint Refinishing &middot; Pickup &amp; Drop-Off Valet (Within 45 Min).
+            </div>
+
+            <div class="field">
+              <label for="ecVehicle">Vehicle / Motorcycle Year, Make &amp; Model *</label>
+              <input id="ecVehicle" type="text" required placeholder="e.g., 2024 BMW X5" />
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="ecName">Your Name *</label>
+                <input id="ecName" type="text" required placeholder="Full name" />
+              </div>
+              <div class="field">
+                <label for="ecPhone">Phone *</label>
+                <input id="ecPhone" type="tel" required placeholder="416-555-0133" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="ecEmail">Email *</label>
+              <input id="ecEmail" type="email" required placeholder="you@example.ca" />
+            </div>
+            <button type="submit" class="btn btn-cobalt" style="width:100%;">Prepare Service Request</button>
+          </form>
+
+          <div class="confirm-box" id="ecConfirm">
+            <strong>Service brief ready for Exclusive Collision Centre.</strong>
+            <p style="margin:6px 0 10px;" id="ecConfirmText"></p>
+            <a id="ecMailto" class="btn btn-onyx" style="width:100%;" href="mailto:service@exclusivecollision.com">Send to service@exclusivecollision.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">Complete Automotive Capabilities</div>
+        <h2 class="sec-title">Collision, Mechanical, Protection &amp; Restoration Under One Roof</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Collision &amp; Accident Mechanical</h3>
+            <p>Full collision repair, factory paint refinishing, windshield &amp; glass replacement, and on-site accident-related mechanical work.</p>
+          </article>
+          <article class="card" id="protection">
+            <h3>3M PPF, Ceramic &amp; Wrapping</h3>
+            <p>3M Paint Protection Film, window tinting, wet sand &amp; polish with ceramic coating, interior/exterior detailing packages, and vehicle or motorcycle wraps.</p>
+          </article>
+          <article class="card" id="valet">
+            <h3>PDR, Rims, Vintage &amp; Valet</h3>
+            <p>Paintless dent removal, rim repair &amp; refinish + tires, vintage restoration, car rental coordination, and 45-minute radius pickup &amp; drop-off.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Exclusive Collision Centre Inc.</h4>
+          <p style="margin:0;">228 Milvan Dr, Toronto, ON M9L 2A5<br />Serving Toronto &amp; GTA (Pickup/Drop-Off up to 45 minutes out).</p>
+        </div>
+        <div>
+          <h4>Hours of Operation</h4>
+          <p style="margin:0;">Mon&ndash;Fri: 7:30 AM &ndash; 4:30 PM<br />Saturday: By Appointment Only<br />Sunday &amp; Major Holidays: Closed</p>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div><a href="tel:+14167419090">Phone: 416-741-9090</a></div>
+          <div><a href="mailto:service@exclusivecollision.com">service@exclusivecollision.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; Exclusive Collision Centre Inc. &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on exclusivecollision.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+14167419090">Call 416-741-9090</a>
+    <a class="ms-book" href="#quote">Start Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      let svc = 'Collision & Paint Refinishing';
+      const btns = document.querySelectorAll('.svc-btn');
+      const valetEl = document.getElementById('ecValet');
+      const dayEl = document.getElementById('ecDay');
+      const briefEl = document.getElementById('ecBrief');
+
+      function updateBrief() {
+        briefEl.innerHTML = '<strong>Selected Scope:</strong> ' + svc + ' &middot; ' + valetEl.value + ' &middot; ' + dayEl.value + '.';
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          btns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          svc = b.getAttribute('data-s');
+          updateBrief();
+        });
+      });
+      valetEl.addEventListener('change', updateBrief);
+      dayEl.addEventListener('change', updateBrief);
+
+      document.getElementById('ecForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const veh = document.getElementById('ecVehicle').value.trim();
+        const name = document.getElementById('ecName').value.trim();
+        const phone = document.getElementById('ecPhone').value.trim();
+        const email = document.getElementById('ecEmail').value.trim();
+        const subj = encodeURIComponent(svc + ' Quote - ' + veh + ' (' + name + ')');
+        const body = encodeURIComponent(
+          'Service: ' + svc + '\nValet/Mobility: ' + valetEl.value + '\nPreferred Time: ' + dayEl.value +
+          '\nVehicle: ' + veh + '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email
+        );
+        document.getElementById('ecConfirmText').textContent = 'Prepared ' + svc + ' request for ' + name + ' (' + veh + ').';
+        document.getElementById('ecMailto').href = 'mailto:service@exclusivecollision.com?subject=' + subj + '&body=' + body;
+        document.getElementById('ecConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>

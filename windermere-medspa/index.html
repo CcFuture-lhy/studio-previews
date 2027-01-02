@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232C1E26'/><text x='16' y='22' text-anchor='middle' font-size='17' font-weight='bold' fill='%23E3BFA8' font-family='Georgia'>W</text></svg>" />
+  <title>Windermere Medical Spa &amp; Laser Institute | Orlando &amp; Winter Park, FL</title>
+  <meta name="description" content="Home of The Princess Injectors® across Windermere (9005 Taborfield Ave) and Winter Park (2600 Temple Dr). Botox®, Dysport®, Sculptra, dermal fillers, laser rejuvenation &amp; longevity care. Call (321) 445-1115." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --plum: #2C1E26;
+      --plum-deep: #1E1319;
+      --rose: #946249;
+      --rose-dark: #754B36;
+      --silk: #FBF8F5;
+      --paper: #FFFFFF;
+      --ink: #22191E;
+      --muted: #5F5359;
+      --border: #E8DFD8;
+      --max-w: 1160px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--silk);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    .top-bar { background: var(--plum-deep); color: #EAE0DA; font-size: 13px; }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; flex-wrap: wrap; }
+    .top-bar a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FFFFFF; font-weight: 600; }
+    .top-bar a:hover { color: #E8C5B0; }
+
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 50%; background: var(--plum); color: #E8C5B0; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; font-size: 21px; font-weight: 700; flex-shrink: 0; }
+    .brand-name { font-family: 'Playfair Display', Georgia, serif; font-size: 19px; font-weight: 700; color: var(--plum); line-height: 1.1; }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; align-items: center; gap: 20px; }
+    .nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; font-size: 15px; font-weight: 500; color: var(--plum); white-space: nowrap; }
+    .nav a:hover { color: var(--rose); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; min-width: 44px; padding: 0 22px; border-radius: 8px;
+      font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer;
+      white-space: nowrap; transition: background 0.15s;
+    }
+    .btn-plum { background: var(--plum); color: #FFFFFF; }
+    .btn-plum:hover { background: var(--plum-deep); color: #FFFFFF; }
+    .btn-rose { background: var(--rose); color: #FFFFFF; }
+    .btn-rose:hover { background: var(--rose-dark); color: #FFFFFF; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.42); color: #FFFFFF; }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+    .hero { background: linear-gradient(135deg, #1E1319 0%, #31202A 65%, #4A302B 100%); color: #FFFFFF; padding: 56px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 38px; align-items: start; }
+    .pill {
+      display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px;
+      background: rgba(232,197,176,0.16); border: 1px solid rgba(232,197,176,0.42); color: #F2D6C5;
+      font-size: 13px; font-weight: 600; margin-bottom: 18px;
+    }
+    .hero h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.1; margin: 0 0 16px; }
+    .hero-lead { font-size: 16.5px; color: #EAE0DA; max-width: 55ch; margin: 0 0 26px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px; }
+    .proof-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.16); }
+    .p-val { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; font-weight: 700; color: #FFFFFF; }
+    .p-lbl { font-size: 13px; color: #D8C9C0; }
+
+    .plan-card { background: var(--paper); color: var(--ink); border-radius: 12px; padding: 26px; box-shadow: 0 22px 50px rgba(0,0,0,0.32); }
+    .plan-card h2 { font-family: 'Playfair Display', Georgia, serif; font-size: 24px; color: var(--plum); margin: 0 0 4px; }
+    .p-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; }
+    .loc-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .loc-btn {
+      min-height: 44px; padding: 8px 6px; border-radius: 6px; border: 1px solid var(--border);
+      background: var(--silk); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer;
+    }
+    .loc-btn.active { background: var(--plum); color: #FFFFFF; border-color: var(--plum); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; color: #362930; }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #D8CBC2; border-radius: 6px;
+      font-size: 15px; background: #FFFFFF; color: var(--ink);
+    }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .plan-summary { background: #FAF2EC; border-left: 4px solid var(--rose); padding: 11px 14px; border-radius: 6px; font-size: 13.5px; color: #3E261B; margin: 12px 0; }
+    .confirm-box { display: none; margin-top: 14px; padding: 16px; border-radius: 8px; background: #ECF7F0; border: 1px solid #A8DBC0; color: #11422A; font-size: 14px; }
+    .confirm-box.show { display: block; }
+
+    .section { padding: 64px 0; }
+    .section-white { background: var(--paper); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-kicker { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--rose); margin-bottom: 6px; }
+    .sec-title { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3.5vw, 38px); color: var(--plum); margin: 0 0 12px; line-height: 1.15; }
+    .sec-lead { font-size: 16px; color: var(--muted); max-width: 65ch; margin: 0 0 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .card { background: var(--paper); border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
+    .section-white .card { background: var(--silk); }
+    .card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 21px; color: var(--plum); margin: 0 0 8px; }
+    .card p { font-size: 14.5px; color: #4A3E44; margin: 0; }
+
+    footer { background: var(--plum-deep); color: #DFD3CC; padding: 44px 0 36px; font-size: 14px; }
+    footer h4 { color: #FFFFFF; margin: 0 0 10px; font-size: 15px; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; color: #FFFFFF; }
+    footer a:hover { color: #E8C5B0; }
+    .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; margin-bottom: 24px; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.14); padding-top: 16px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; color: #B8A69D; }
+
+    .mobile-sticky {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--plum-deep); border-top: 2px solid #E8C5B0; padding: 10px 14px; gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; font-weight: 700; font-size: 14px; }
+    .ms-call { background: var(--rose); color: #FFFFFF; }
+    .ms-book { background: #FFFFFF; color: var(--plum-deep); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .grid-3, .grid-2, .footer-grid { grid-template-columns: 1fr; }
+      .nav a:not(.btn) { display: none; }
+    }
+    @media (max-width: 768px) {
+      body { padding-bottom: 72px; }
+      .mobile-sticky { display: flex; }
+      .field-row { grid-template-columns: 1fr; }
+      .top-hide { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="top-hide">Windermere &amp; Winter Park, FL &nbsp;&middot;&nbsp; Home of The Princess Injectors&reg;</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+13214451115">(321) 445-1115</a>
+        <a href="mailto:support@windermeremedicalspa.com">support@windermeremedicalspa.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="brand-mark" aria-hidden="true">W</div>
+        <div>
+          <div class="brand-name">Windermere Medical Spa</div>
+          <div class="brand-sub">&amp; Laser Institute &middot; Orlando &amp; Winter Park</div>
+        </div>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Treatments</a>
+        <a href="#locations">Locations</a>
+        <a class="btn btn-plum" href="#consult">Book Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Home of The Princess Injectors&reg; &middot; 600+ Five-Star Reviews</div>
+          <h1>Personalized Injectables, Sculptra &amp; Laser Rejuvenation in Central Florida.</h1>
+          <p class="hero-lead">
+            Serving Orlando, Windermere, Winter Park, and Lake Nona across two luxury clinics, our Princess Injectors&reg; and Skin Princesses build individualized aesthetic, laser, and longevity plans tailored to Central Florida skin.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-rose" href="tel:+13214451115">Call (321) 445-1115</a>
+            <a class="btn btn-outline" href="#locations">View Both Locations</a>
+          </div>
+          <div class="proof-row">
+            <div>
+              <div class="p-val">600+</div>
+              <div class="p-lbl">Five-Star Client Reviews</div>
+            </div>
+            <div>
+              <div class="p-val">2 Clinics</div>
+              <div class="p-lbl">Windermere &amp; Winter Park</div>
+            </div>
+            <div>
+              <div class="p-val">Sculptra</div>
+              <div class="p-lbl">Top US Destination</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="plan-card" id="consult" aria-label="Aesthetic consultation planner">
+          <h2>Request a Consultation</h2>
+          <p class="p-sub">Choose your preferred Central Florida clinic and treatment goal.</p>
+
+          <div class="loc-tabs" role="group" aria-label="Clinic location">
+            <button type="button" class="loc-btn active" data-loc="Windermere (9005 Taborfield Ave, Orlando)">Windermere</button>
+            <button type="button" class="loc-btn" data-loc="Winter Park (2600 Temple Dr, Winter Park)">Winter Park</button>
+          </div>
+
+          <form id="wmForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="wmGoal">Treatment Focus</label>
+                <select id="wmGoal">
+                  <option value="Botox & Dysport Injectables">Botox&reg; &amp; Dysport&reg;</option>
+                  <option value="Sculptra & Regenerative Aesthetics">Sculptra / Regenerative</option>
+                  <option value="Dermal Fillers & Facial Balance">Dermal Fillers</option>
+                  <option value="Laser Skin Rejuvenation">Laser Rejuvenation</option>
+                  <option value="Facials, Peels & Longevity">Facials, Peels &amp; Longevity</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="wmVisit">Client Status</label>
+                <select id="wmVisit">
+                  <option value="New Client Consultation">New Client</option>
+                  <option value="Returning Client">Returning Client</option>
+                  <option value="Beauty Bank / Membership">Beauty Bank Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="plan-summary" id="wmSummary">
+              <strong>Consultation Plan:</strong> Botox&reg; &amp; Dysport&reg; Injectables &middot; Windermere (9005 Taborfield Ave, Orlando).
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="wmName">Full Name *</label>
+                <input id="wmName" type="text" required placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="wmPhone">Phone *</label>
+                <input id="wmPhone" type="tel" required placeholder="(321) 555-0194" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="wmEmail">Email *</label>
+              <input id="wmEmail" type="email" required placeholder="you@example.com" />
+            </div>
+            <button type="submit" class="btn btn-plum" style="width:100%;">Prepare Consultation Request</button>
+          </form>
+
+          <div class="confirm-box" id="wmConfirm">
+            <strong>Consultation brief ready for Windermere Medical Spa.</strong>
+            <p style="margin:6px 0 10px;" id="wmConfirmText"></p>
+            <a id="wmMailto" class="btn btn-rose" style="width:100%;" href="mailto:support@windermeremedicalspa.com">Send to support@windermeremedicalspa.com</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-kicker">Personalized Aesthetic &amp; Laser Medicine</div>
+        <h2 class="sec-title">Tailored Care for Skin, Face &amp; Longevity</h2>
+        <p class="sec-lead">Designed for Central Florida&rsquo;s year-round UV climate&mdash;addressing fine lines, uneven texture, volume loss, and dark spots through consultative medical aesthetics.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Botox&reg;, Dysport&reg; &amp; Fillers</h3>
+            <p>Precision neuromodulators and facial balancing administered by The Princess Injectors&reg; to soften expression lines while preserving natural movement.</p>
+          </article>
+          <article class="card">
+            <h3>Sculptra &amp; Regenerative</h3>
+            <p>Recognized as a premier U.S. destination for Sculptra collagen biostimulation and gradual, natural-looking volume restoration.</p>
+          </article>
+          <article class="card">
+            <h3>Laser Rejuvenation, Facials &amp; Wellness</h3>
+            <p>Targeted laser resurfacing, medical-grade peels, corrective facials, and longevity wellness guided by our Skin Princesses.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="locations">
+      <div class="container">
+        <div class="sec-kicker">Central Florida Clinics</div>
+        <h2 class="sec-title">Two Convenient Orlando &amp; Winter Park Locations</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Windermere Location</h3>
+            <p style="margin-bottom:12px;">9005 Taborfield Ave, Orlando, FL 32836<br />Serving Windermere, Orlando &amp; Lake Nona.</p>
+            <a class="btn btn-plum" href="tel:+13214451115">Call (321) 445-1115</a>
+          </div>
+          <div class="card">
+            <h3>Winter Park Location</h3>
+            <p style="margin-bottom:12px;">2600 Temple Drive, Winter Park, FL 32789<br />Full injectables, laser &amp; skin health menu.</p>
+            <a class="btn btn-plum" href="tel:+13214451115">Call (321) 445-1115</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Windermere Medical Spa &amp; Laser Institute</h4>
+          <p style="margin:0;">&ldquo;The Princess Injectors&reg;&rdquo; is a registered trademark of Windermere Medical Spa &amp; Laser Institute.</p>
+        </div>
+        <div>
+          <h4>Clinics</h4>
+          <p style="margin:0;">9005 Taborfield Ave, Orlando, FL 32836<br />2600 Temple Drive, Winter Park, FL 32789</p>
+        </div>
+        <div>
+          <h4>Direct Concierge</h4>
+          <div><a href="tel:+13214451115">Phone: (321) 445-1115</a></div>
+          <div><a href="mailto:support@windermeremedicalspa.com">support@windermeremedicalspa.com</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Windermere Medical Spa &amp; Laser Institute &mdash; Redesign Concept Preview</span>
+        <span>Built from verified public info on windermeremedicalspa.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" role="region" aria-label="Quick contact">
+    <a class="ms-call" href="tel:+13214451115">Call (321) 445-1115</a>
+    <a class="ms-book" href="#consult">Book Consult</a>
+  </div>
+
+  <script>
+    (function () {
+      let loc = 'Windermere (9005 Taborfield Ave, Orlando)';
+      const locBtns = document.querySelectorAll('.loc-btn');
+      const goalEl = document.getElementById('wmGoal');
+      const visitEl = document.getElementById('wmVisit');
+      const sumEl = document.getElementById('wmSummary');
+
+      function updateSum() {
+        sumEl.innerHTML = '<strong>Consultation Plan:</strong> ' + goalEl.value + ' (' + visitEl.value + ') &middot; ' + loc + '.';
+      }
+      locBtns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          locBtns.forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          loc = b.getAttribute('data-loc');
+          updateSum();
+        });
+      });
+      goalEl.addEventListener('change', updateSum);
+      visitEl.addEventListener('change', updateSum);
+
+      document.getElementById('wmForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('wmName').value.trim();
+        const phone = document.getElementById('wmPhone').value.trim();
+        const email = document.getElementById('wmEmail').value.trim();
+        const subj = encodeURIComponent('Consultation Request: ' + goalEl.value + ' - ' + loc);
+        const body = encodeURIComponent(
+          'Location: ' + loc + '\nTreatment Focus: ' + goalEl.value + '\nClient Status: ' + visitEl.value +
+          '\nName: ' + name + '\nPhone: ' + phone + '\nEmail: ' + email
+        );
+        document.getElementById('wmConfirmText').textContent = 'Ready to send ' + goalEl.value + ' consultation request (' + loc + ') for ' + name + '.';
+        document.getElementById('wmMailto').href = 'mailto:support@windermeremedicalspa.com?subject=' + subj + '&body=' + body;
+        document.getElementById('wmConfirm').classList.add('show');
+      });
+    })();
+  </script>
+</body>
+</html>
